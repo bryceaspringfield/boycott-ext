@@ -105,7 +105,8 @@ def entries_for(key, cfg, brands):
             e = dict(e)
             if e['kind'] in DIVEST_KINDS and not b:
                 base = legal_base(e['name'])
-                e['domains'] = domains.get(e['source_url'], {}).get('domains', [])
+                d = domains.get(e['source_url'], {})  # a name-search match ships only once marked confirmed
+                e['domains'] = d.get('domains', []) if d.get('method') == 'wikidata ticker' or d.get('confirmed') else []
                 e['brands'] = [base] if len(base) >= 4 else []
                 e['brands_derived'] = True
             else:

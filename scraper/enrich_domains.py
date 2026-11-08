@@ -55,11 +55,12 @@ def tickers(page):
 
 def by_ticker(syms):
     vals = ' '.join('"%s"' % s.replace('"', '') for s in syms)
-    q = 'SELECT ?item ?sym ?site WHERE { VALUES ?sym { %s } ?item p:P414 ?st . ?st pq:P249 ?sym . ?item wdt:P856 ?site }' % vals
+    q = ('SELECT ?item ?sym ?site ?lab WHERE { VALUES ?sym { %s } ?item p:P414 ?st . ?st pq:P249 ?sym . ?item wdt:P856 ?site . '
+         'OPTIONAL { ?item rdfs:label ?lab FILTER(lang(?lab) = "en") } }' % vals)
     d = json.loads(get('https://query.wikidata.org/sparql?format=json&query=' + urllib.parse.quote(q), 'application/sparql-results+json'))
     out = {}
     for b in d['results']['bindings']:
-        out.setdefault(b['sym']['value'], set()).add(host(b['site']['value']))
+        out.setdefault(b['sym']['value'], []).append((b.get('lab', {}).get('value', ''), host(b['site']['value'])))
     return out
 
 
@@ -78,6 +79,15 @@ def by_name(name):
         if sites:
             return sites, r['id'], r.get('description', '')
     return set(), None, ''
+
+
+def words(name):
+    stop = {'the', 'of', 'and', 'group', 'holdings', 'international', 'company', 'corporation', 'inc', 'ltd', 'corp', 'co', 'plc', 'sa'}
+    return {w for w in re.findall(r'[a-z0-9]+', name.lower()) if len(w) > 2 and w not in stop}
+
+
+def same_company(label, name):
+    return bool(words(label) & words(name))
 
 
 def main():
@@ -110,8 +120,8 @@ def main():
             continue
         c = cache[u]
         doms = set()
-        for _, s in c['tickers']:
-            doms |= found.get(s, set())
+        for _, s in c['tickers']:  # one symbol can list different companies on different exchanges: the names must share a word
+            doms |= {h for lab, h in found.get(s, []) if same_company(lab, c['name'])}
         if doms:
             c.update(domains=sorted(doms), method='wikidata ticker')
         else:
