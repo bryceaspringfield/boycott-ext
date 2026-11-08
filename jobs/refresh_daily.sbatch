@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH -J bx_lists_daily
+#SBATCH -J boycott_daily
 #SBATCH -c 1
 #SBATCH --mem=2G
 #SBATCH -t 30
@@ -16,7 +16,7 @@ $PY -I scraper/refresh.py; rc=$?
 $PY -I scraper/enrich_domains.py || echo "domain lookup failed; cached domains kept"
 [ $rc -eq 0 ] || stamp "refresh exit $rc (a source failed or shrank by half; previous list kept)"
 $PY -I build.py > /dev/null || { stamp "build failed"; exit 1; }
-if git diff --quiet -- data; then
+if [ -z "$(git status --porcelain -- data)" ]; then  # untracked files count as changes
   [ $rc -eq 0 ] && stamp "no list changed"
   find $R/jobs/logs -name 'daily_*.out' -mtime +14 -delete
   exit 0
