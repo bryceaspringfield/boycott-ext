@@ -1,13 +1,13 @@
 // On each page: a banner on a listed or named site, and a blur over product cards naming a listed brand. Nothing leaves the browser.
 (async () => {
   const db = await BX.loadDb();
-  const st = await BX.settings();
-  const c = BX.classify(location.href, db);
+  const st = await BX.settings(db);
+  const c = BX.classify(location.href, db, st);
 
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
   const link = (href, text) => { const a = el('a', null, text); a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; };
 
-  if (st.banner && c && BX.wantsBanner(c, db) && window.top === window) {
+  if (st.banner && c && BX.wantsBanner(c, db, st) && window.top === window) {
     const bar = el('div', 'bx-banner bx-' + c.level);
     const it = c.item;
     bar.append(el('strong', null, BX.label(c, db) + ': ' + it.name + '. '));
@@ -28,14 +28,29 @@
   const SEL = db.config.card_selectors.join(',');
   const seen = new WeakSet();
 
-  function blur(card, r) {
+  const PRODUCT_PAGE = db.config.product_page_selectors.join(',');
+  function origin(text, country) {
+    const c = country.toLowerCase();
+    const re = (pat) => new RegExp(pat.replace(/COUNTRY/g, c), 'i');
+    if (re('(made|manufactured|produced|product|produce|assembled) (in|of) COUNTRY|hecho en COUNTRY|country of origin\\W{0,4}COUNTRY|origin\\W{0,4}COUNTRY').test(text)) return 'match';
+    if (/(made|manufactured|produced|product) (in|of) (the )?(usa|u\.s\.a?\.?|united states|canada)|country of origin\W{0,4}(usa|u\.s\.|united states|canada)/i.test(text)) return 'other';
+    return 'unknown';
+  }
+  function flag(card, r) {
+    if (getComputedStyle(card).position === 'static') card.style.position = 'relative';
+    const f = el('div', 'bx-flag', (r.entry.short || r.entry.name) + ': ' + (r.entry.note || 'check the label'));
+    f.title = db.kind_labels[r.entry.kind];
+    card.append(f);
+  }
+
+  function blur(card, r, o) {
     card.classList.add('bx-blurred');
     if (getComputedStyle(card).position === 'static') card.style.position = 'relative';
     const ov = el('div', 'bx-overlay');
     ov.append(el('div', 'bx-ov-title', db.kind_labels[r.entry.kind]));
     const nm = r.entry.short || r.entry.name;
     ov.append(el('div', 'bx-ov-name', nm + (nm.toLowerCase().includes(r.term.toLowerCase()) ? '' : ' (' + r.term + ')')));
-    if (r.entry.note) ov.append(el('div', 'bx-ov-note', r.entry.note));
+    if (r.entry.note) ov.append(el('div', 'bx-ov-note', o === 'match' ? 'The page states it was made in ' + r.entry.origin + '.' : r.entry.note));
     const row = el('div', 'bx-ov-row');
     if (r.entry.source_url) row.append(link(r.entry.source_url, 'Source'));
     const alt = (r.entry.alternatives || [])[0];
@@ -54,8 +69,14 @@
       if (!text.trim()) continue;
       seen.add(card);
       if (card.closest('.bx-blurred')) continue;
-      const r = BX.matchText(text, db);
-      if (r) blur(card, r);
+      const r = BX.matchText(text, db, st);
+      if (!r) continue;
+      if (!r.entry.origin) { blur(card, r); continue; }
+      // An entry limited to one country of manufacture: blur when the card (or, on a product page, the page) states that
+      // country; skip when it states another; flag without a blur when it states none, unless the user asked to blur those too.
+      const o = origin(card.matches(PRODUCT_PAGE) ? document.body.innerText : text, r.entry.origin_pattern || r.entry.origin);
+      if (o === 'match' || (o === 'unknown' && st.origin_unknown_blur)) blur(card, r, o);
+      else if (o === 'unknown') flag(card, r);
     }
   }
 

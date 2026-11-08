@@ -4,10 +4,14 @@
   const $ = id => document.getElementById(id);
   $('title').textContent = db.title;
   $('date').textContent = db.generated;
-  const st = await BX.settings();
-  for (const k of ['banner', 'blur']) { $(k).checked = st[k]; $(k).onchange = () => BX.api.storage.local.set({ [k]: $(k).checked }); }
+  const st = await BX.settings(db);
+  for (const o of db.config.options || []) {
+    const l = document.createElement('label'), i = document.createElement('input');
+    i.type = 'checkbox'; i.id = o.key; l.append(i, ' ' + o.label); $('options').append(l);
+  }
+  for (const k of Object.keys(st)) { $(k).checked = st[k]; $(k).onchange = () => BX.api.storage.local.set({ [k]: $(k).checked }); }
   const [tab] = await new Promise(r => BX.api.tabs.query({ active: true, currentWindow: true }, r));
-  const c = tab && BX.classify(tab.url, db);
+  const c = tab && BX.classify(tab.url, db, st);
   const s = $('status');
   if (!c) { s.textContent = 'This site is on none of the lists.'; s.className = 'none'; return; }
   const it = c.item;

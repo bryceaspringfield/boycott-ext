@@ -14,24 +14,31 @@
   BX.hostMatches = (host, d) => host === d || host.endsWith('.' + d);
 
   function prepare(db) {
-    // One regular expression per brand term: short all-caps terms (HP, AXA) match case-sensitively, the rest ignore case.
+    // One regular expression per brand term. Short all-caps terms (HP, AXA) and names derived from a company's legal name
+    // match case-sensitively; the rest ignore case.
     db.brandRules = [];
     for (const e of db.entries) {
-      if (!db.config.blur_kinds.includes(e.kind)) continue;
       for (const b of e.brands || []) {
         const esc = b.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        const cs = b.length <= 4 && b === b.toUpperCase();
+        const cs = e.brands_derived || (b.length <= 4 && b === b.toUpperCase());
         db.brandRules.push({ re: new RegExp('(^|[^\\p{L}\\p{N}])' + esc + '($|[^\\p{L}\\p{N}])', cs ? 'u' : 'iu'), entry: e, term: b });
       }
     }
     return db;
   }
 
+  // Settings: banner and blur switch both features on or off. Each optional kind (pressure, divest) names the setting which
+  // adds its banner and blur; a kind in db.config.gated_kinds (the full AFSC database) is matched only while its setting is on.
+  BX.defaults = db => Object.assign({ banner: true, blur: true }, ...(db.config.options || []).map(o => ({ [o.key]: false })));
+  BX.settings = db => new Promise(res => api.storage.local.get(BX.defaults(db), res));
+  BX.kindOn = (kind, db, st) => !(kind in (db.config.gated_kinds || {})) || !!st[db.config.gated_kinds[kind]];
+  BX.kindActs = (kind, list, db, st) => db.config[list].includes(kind) || !!st[(db.config.optional_kinds || {})[kind]];
+
   // The site's standing, in order of precedence: a supportive site, a listed company's own site, a named organization or outlet, any .il site.
-  BX.classify = (url, db) => {
+  BX.classify = (url, db, st) => {
     let host;
     try { const u = new URL(url); if (!/^https?:$/.test(u.protocol)) return null; host = BX.normHost(u.hostname); } catch (e) { return null; }
-    const hit = list => list.find(o => (o.domains || []).some(d => BX.hostMatches(host, d)));
+    const hit = list => list.find(o => (!o.kind || BX.kindOn(o.kind, db, st)) && (o.domains || []).some(d => BX.hostMatches(host, d)));
     let o = hit(db.orgs.support || []); if (o) return { level: 'support', item: o, host };
     o = hit(db.entries); if (o) return { level: 'target', item: o, host };
     o = hit(db.orgs.warn || []); if (o) return { level: 'warn', item: o, host };
@@ -41,14 +48,14 @@
 
   // The label of a classification: a listed company's label follows its kind (consumer boycott, divestment, ...).
   BX.label = (c, db) => c.level === 'target' ? db.kind_labels[c.item.kind] || db.labels.target : db.labels[c.level];
-  BX.wantsBanner = (c, db) => c.level === 'warn' || (c.level === 'target' && db.config.banner_kinds.includes(c.item.kind));
+  BX.wantsBanner = (c, db, st) => c.level === 'warn' || (c.level === 'target' && BX.kindActs(c.item.kind, 'banner_kinds', db, st));
 
-  BX.matchText = (text, db) => {
-    for (const r of db.brandRules) if (r.re.test(text)) return r;
+  BX.matchText = (text, db, st) => {
+    for (const r of db.brandRules) {
+      if (BX.kindOn(r.entry.kind, db, st) && BX.kindActs(r.entry.kind, 'blur_kinds', db, st) && r.re.test(text)) return r;
+    }
     return null;
   };
-
-  BX.settings = () => new Promise(res => api.storage.local.get({ banner: true, blur: true }, res));
 
   g.BX = BX;
 })(globalThis);

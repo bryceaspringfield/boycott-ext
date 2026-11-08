@@ -8,6 +8,7 @@ The version is the date of the lists (YYYY.M.D), so each daily refresh which cha
 import datetime as dt
 import json
 import os
+import re
 import shutil
 import struct
 import sys
@@ -36,10 +37,18 @@ LISTS = {
     'bds': {
         'title': 'BDS Boycott Helper',
         'description': 'Flags BDS boycott, pressure, and divestment targets, named organizations, and .il sites, and suggests alternatives. All matching runs in the browser.',
-        'sources': [('bds', 'BDS movement, Guide to BDS Boycott'), ('afsc', 'AFSC Investigate, BDS divestment shortlist')],
+        'sources': [('bds', 'BDS movement, Guide to BDS Boycott'), ('afsc', 'AFSC Investigate, BDS divestment shortlist'),
+                    ('afsc_all', 'AFSC Investigate, full company database')],
         'orgs': 'named_orgs_bds.json',
         'kind_labels': {'boycott': 'BDS consumer boycott target', 'organic': 'BDS-supported grassroots boycott',
-                        'pressure': 'BDS pressure target', 'divest': 'BDS divestment target (AFSC)'},
+                        'pressure': 'BDS pressure target', 'divest': 'BDS divestment target (AFSC)',
+                        'divest_db': 'In AFSC\'s company database'},
+        # Popup options, off by default: each adds the banner and blur to a kind, or (gated) matches the kind at all.
+        'options': [('pressure', 'Also banner and blur pressure targets (e.g., Google, Amazon, GitHub)'),
+                    ('divest', 'Also banner and blur divestment targets'),
+                    ('divest_db', 'Include AFSC\'s full company database ({n_divest_db} more companies)')],
+        'optional_kinds': {'pressure': 'pressure', 'divest': 'divest', 'divest_db': 'divest'},
+        'gated_kinds': {'divest_db': 'divest_db'},
         'banner_kinds': ['boycott', 'organic'],
         'blur_kinds': ['boycott', 'organic'],
         'warn_il': True,
@@ -51,6 +60,8 @@ LISTS = {
         'sources': [('aflcio', 'AFL-CIO Boycott List')],
         'orgs': 'named_orgs_labor.json',
         'kind_labels': {'labor': 'AFL-CIO boycott'},
+        'options': [('origin_unknown_blur', 'Blur Nabisco snacks when the page does not say where they were made')],
+        'optional_kinds': {}, 'gated_kinds': {},
         'banner_kinds': ['labor'],
         'blur_kinds': ['labor'],
         'warn_il': False,
@@ -58,6 +69,8 @@ LISTS = {
     },
 }
 LABELS = {'target': 'Listed company', 'warn': 'Warning', 'support': 'Supportive site'}
+PRODUCT_PAGE_SELECTORS = ['#ppd', '#centerCol', '[data-test="product-details"]', '[data-testid="product-title"]']
+DIVEST_KINDS = ('divest', 'divest_db')
 IL_ITEM = {'name': 'Israeli (.il) website', 'reason': 'The site uses the Israeli country domain.', 'domains': []}
 
 
@@ -69,15 +82,43 @@ def default_brands(name):
     return [name] if len(name) > 3 else []
 
 
+SUFFIX = re.compile(r'\s*(\(\d{4}\)|\b(inc|corp|co|ltd|plc|ag|sa|s\.a\.|spa|nv|se|asa|bm|lp|a/s|ab|oyj|sab de cv|holdings?|hldgs|'
+                    r'corporation|company|limited|group))\.?$', re.I)
+
+
+def legal_base(name):
+    """A company's name less its legal suffixes: "Caterpillar Inc" gives "Caterpillar"."""
+    while SUFFIX.search(name):
+        name = SUFFIX.sub('', name).strip(' ,-')
+    return name
+
+
 def entries_for(key, cfg, brands):
-    out = []
+    out, seen = [], set()
+    domains = json.load(open(os.path.join(DATA, 'company_domains.json'))) if os.path.exists(os.path.join(DATA, 'company_domains.json')) else {}
     for src, _ in cfg['sources']:
         for e in json.load(open(os.path.join(DATA, 'source_%s.json' % src)))['entries']:
+            if e['kind'] == 'divest_db' and e['name'] in seen:
+                continue  # the shortlist's companies keep their shortlist entry
+            seen.add(e['name'])
             b = brands.get(e['name'])
             e = dict(e)
-            e['domains'] = b['domains'] if b else []
-            e['brands'] = b['brands'] if b else ([] if e['kind'] == 'divest' else default_brands(e['name']))
+            if e['kind'] in DIVEST_KINDS and not b:
+                base = legal_base(e['name'])
+                e['domains'] = domains.get(e['source_url'], {}).get('domains', [])
+                e['brands'] = [base] if len(base) >= 4 else []
+                e['brands_derived'] = True
+            else:
+                e['domains'] = b['domains'] if b else []
+                e['brands'] = b['brands'] if b else default_brands(e['name'])
             e['alternatives'] = (b or {}).get('alternatives', [])
+            for k in ('origin', 'origin_pattern'):
+                if b and b.get(k):
+                    e[k] = b[k]
+            if b and b.get('pressure_split'):
+                ps = b['pressure_split']
+                out.append(dict(e, kind='pressure', name=ps['name'], short=ps['name'], domains=ps['domains'], brands=ps['brands'],
+                                alternatives=ps.get('alternatives', []), note=''))
             if b and b.get('short'):
                 e['short'] = b['short']
             if b and b.get('note'):
@@ -148,8 +189,12 @@ def main():
             'orgs': {'warn': keep(orgs['warn']), 'support': keep(orgs['support'])},
             'labels': LABELS, 'kind_labels': cfg['kind_labels'],
             'config': {'warn_il': cfg['warn_il'], 'il_item': IL_ITEM, 'banner_kinds': cfg['banner_kinds'],
-                       'blur_kinds': cfg['blur_kinds'], 'card_selectors': CARD_SELECTORS},
+                       'blur_kinds': cfg['blur_kinds'], 'card_selectors': CARD_SELECTORS,
+                       'product_page_selectors': PRODUCT_PAGE_SELECTORS, 'optional_kinds': cfg['optional_kinds'],
+                       'gated_kinds': cfg['gated_kinds']},
         }
+        n = {'n_divest_db': sum(e['kind'] == 'divest_db' for e in db['entries'])}
+        db['config']['options'] = [{'key': k, 'label': label.format(**n)} for k, label in cfg['options']]
         for browser in ('firefox', 'chrome'):
             out = os.path.join(DIST, '%s-%s' % (key, browser))
             shutil.rmtree(out, ignore_errors=True)

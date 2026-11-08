@@ -22,6 +22,7 @@ SOURCES = {
     'bds': 'https://bdsmovement.net/Guide-to-BDS-Boycott',
     'afsc': 'https://investigate.afsc.org/divest',
     'aflcio': 'https://aflcio.org/boycott',
+    'afsc_all': 'https://investigate.afsc.org/all-companies',
 }
 TODAY = dt.date.today().isoformat()
 
@@ -67,9 +68,9 @@ def parse_bds(t, url):
     return out
 
 
-def parse_afsc(t, url):
+def parse_afsc(t, url, whole=False):
     out = []
-    i = t.find('BDS divestment shortlist </div>')
+    i = 0 if whole else t.find('BDS divestment shortlist </div>')
     if i < 0:
         i = t.find('list-of-companies')
     for row in t[i:].split('<div class="views-row">')[1:]:
@@ -86,6 +87,14 @@ def parse_afsc(t, url):
         if e['name'] not in seen:
             seen.add(e['name']); uniq.append(e)
     return uniq
+
+
+def parse_afsc_all(t, url):
+    """AFSC's full company database, one page listing every company; the shortlist's companies appear here too."""
+    out = parse_afsc(t, url, whole=True)
+    for e in out:
+        e['kind'] = 'divest_db'
+    return out
 
 
 def parse_aflcio(t, url):
@@ -129,7 +138,7 @@ def parse_aflcio(t, url):
     return out
 
 
-PARSERS = {'bds': parse_bds, 'afsc': parse_afsc, 'aflcio': parse_aflcio}
+PARSERS = {'bds': parse_bds, 'afsc': parse_afsc, 'aflcio': parse_aflcio, 'afsc_all': parse_afsc_all}
 
 
 def main():

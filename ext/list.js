@@ -5,7 +5,8 @@
   $('title').textContent = db.title;
   document.title = db.title;
   $('meta').textContent = 'Lists as of ' + db.generated + '. Sources: ' + db.sources.map(s => s.name + ' (' + s.fetched + ')').join(', ') + '.';
-  const groups = Object.keys(db.kind_labels).map(k => [db.kind_labels[k], db.entries.filter(e => e.kind === k)]).filter(g => g[1].length);
+  const st = await BX.settings(db);
+  const groups = Object.keys(db.kind_labels).filter(k => BX.kindOn(k, db, st)).map(k => [db.kind_labels[k], db.entries.filter(e => e.kind === k)]).filter(g => g[1].length);
   if ((db.orgs.warn || []).length) groups.push([db.labels.warn, db.orgs.warn]);
   if ((db.orgs.support || []).length) groups.push([db.labels.support, db.orgs.support]);
   function render(q) {

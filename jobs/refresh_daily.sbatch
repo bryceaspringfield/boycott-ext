@@ -2,7 +2,7 @@
 #SBATCH -J bx_lists_daily
 #SBATCH -c 1
 #SBATCH --mem=2G
-#SBATCH -t 20
+#SBATCH -t 30
 #SBATCH -o /home/baspring/projects/independent/boycott_ext/jobs/logs/daily_%j.out
 # The daily list refresh: fetches the three source lists, rebuilds the four extension packages, tests them, and commits and
 # pushes when a list changed; re-arms itself for 06:00 ET the next day first. Writes one status line to jobs/logs/status.txt.
@@ -13,6 +13,7 @@ cd $R || exit 1
 bash /home/baspring/.claude/skills/efficiency/autosub.sh --begin=tomorrow-06:00 $R/jobs/refresh_daily.sbatch > /dev/null
 stamp() { echo "$(date '+%F %H:%M ET') job $SLURM_JOB_ID: $*" > $R/jobs/logs/status.txt; }
 $PY -I scraper/refresh.py; rc=$?
+$PY -I scraper/enrich_domains.py || echo "domain lookup failed; cached domains kept"
 [ $rc -eq 0 ] || stamp "refresh exit $rc (a source failed or shrank by half; previous list kept)"
 $PY -I build.py > /dev/null || { stamp "build failed"; exit 1; }
 if git diff --quiet -- data; then

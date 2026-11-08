@@ -10,7 +10,7 @@ const BADGE = {
 async function update(tabId, url) {
   if (!url) return;
   const db = await BX.loadDb();
-  const c = BX.classify(url, db);
+  const c = BX.classify(url, db, await BX.settings(db));
   const a = BX.api.action;
   if (!c) {
     a.setBadgeText({ tabId, text: '' });
@@ -28,7 +28,9 @@ BX.api.tabs.onUpdated.addListener((tabId, info, tab) => {
   if (info.url || info.status === 'loading') update(tabId, info.url || tab.url);
 });
 BX.api.tabs.onActivated.addListener(({ tabId }) => BX.api.tabs.get(tabId, t => t && update(tabId, t.url)));
-BX.api.runtime.onInstalled.addListener(() => BX.api.tabs.query({}, ts => ts.forEach(t => update(t.id, t.url))));
+const updateAll = () => BX.api.tabs.query({}, ts => ts.forEach(t => update(t.id, t.url)));
+BX.api.runtime.onInstalled.addListener(updateAll);
+BX.api.storage.onChanged.addListener(updateAll);
 
 let raw = null;
 BX.api.runtime.onMessage.addListener((msg, sender, reply) => {

@@ -1,5 +1,5 @@
 {
- "_note": "Editable. Each key is an entry name exactly as its source prints it. domains: sites that get the badge and banner; brands: words that blur a product card naming them on the kinds listed in blur_kinds; alternatives: suggestions shown with the entry. An entry absent here gets no domain and its own name as its only brand. short: a display name for overlays.",
+ "_note": "Editable. Each key is an entry name exactly as its source prints it. domains: sites that get the badge (and the banner, for the kinds shown by default or turned on in the popup); brands: words whose presence in a product card blurs it; alternatives: suggestions shown with the entry; short: a display name for overlays; origin: blur only products the page states were made in that country (origin_pattern: the regular expression for it); pressure_split: a second entry of kind pressure for the company's other sites and brands. An entry absent here gets no domain and its own name as its only brand (for divestment entries, the name less its legal suffix, matched with its capitalization, and the domains in company_domains.json).",
  "bds": {
   "Chevron (including Caltex and Texaco brands)": {
    "domains": [
@@ -76,9 +76,6 @@
     {
      "name": "Miele",
      "url": "https://www.miele.com"
-    },
-    {
-     "name": "Bosch appliances are made by BSH, which also makes Siemens appliances; check the brand"
     }
    ]
   },
@@ -114,39 +111,90 @@
   },
   "Microsoft": {
    "domains": [
-    "microsoft.com",
     "xbox.com",
-    "bing.com",
-    "office.com",
-    "live.com",
-    "outlook.com",
-    "msn.com",
-    "microsoft365.com",
-    "azure.com"
+    "minecraft.net",
+    "activision.com",
+    "blizzard.com",
+    "battle.net",
+    "callofduty.com",
+    "bethesda.net",
+    "king.com",
+    "candycrushsaga.com"
    ],
    "brands": [
-    "Microsoft",
-    "Xbox"
+    "Xbox",
+    "Minecraft",
+    "Call of Duty",
+    "Activision",
+    "Blizzard Entertainment",
+    "Bethesda",
+    "World of Warcraft",
+    "Overwatch",
+    "Diablo IV",
+    "Candy Crush",
+    "Forza",
+    "Halo Infinite",
+    "Starfield",
+    "Elder Scrolls",
+    "Fallout 76"
    ],
    "alternatives": [
     {
-     "name": "LibreOffice",
-     "url": "https://www.libreoffice.org"
+     "name": "Independent game studios",
+     "url": "https://itch.io"
     },
     {
-     "name": "Proton Mail",
-     "url": "https://proton.me/mail"
-    },
-    {
-     "name": "DuckDuckGo",
-     "url": "https://duckduckgo.com"
-    },
-    {
-     "name": "Linux",
-     "url": "https://ubuntu.com"
+     "name": "Nintendo Switch or PlayStation in place of Xbox"
     }
    ],
-   "note": "github.com and linkedin.com (Microsoft subsidiaries) are left out; add them here to warn on them too"
+   "note": "The consumer boycott covers Xbox and Microsoft gaming; other Microsoft sites carry the pressure label",
+   "pressure_split": {
+    "name": "Microsoft (beyond Xbox and gaming)",
+    "domains": [
+     "microsoft.com",
+     "bing.com",
+     "office.com",
+     "live.com",
+     "outlook.com",
+     "msn.com",
+     "microsoft365.com",
+     "azure.com",
+     "github.com",
+     "linkedin.com",
+     "skype.com",
+     "teams.microsoft.com",
+     "copilot.microsoft.com",
+     "sharepoint.com",
+     "onedrive.com"
+    ],
+    "brands": [
+     "Microsoft",
+     "Microsoft Surface",
+     "Microsoft 365"
+    ],
+    "alternatives": [
+     {
+      "name": "LibreOffice",
+      "url": "https://www.libreoffice.org"
+     },
+     {
+      "name": "Proton Mail",
+      "url": "https://proton.me/mail"
+     },
+     {
+      "name": "DuckDuckGo",
+      "url": "https://duckduckgo.com"
+     },
+     {
+      "name": "Codeberg (for GitHub)",
+      "url": "https://codeberg.org"
+     },
+     {
+      "name": "Linux",
+      "url": "https://ubuntu.com"
+     }
+    ]
+   }
   },
   "Carrefour": {
    "domains": [
@@ -409,6 +457,8 @@
   "Google and Amazon (US)": {
    "domains": [
     "google.com",
+    "youtube.com",
+    "gmail.com",
     "amazon.com",
     "amazon.co.uk",
     "amazon.ca",
@@ -416,11 +466,22 @@
     "amazon.fr",
     "amazon.in",
     "amazon.co.jp",
-    "ring.com"
+    "ring.com",
+    "audible.com",
+    "wholefoodsmarket.com"
    ],
    "brands": [
+    "Google Pixel",
+    "Google Nest",
+    "Chromecast",
+    "Fitbit",
+    "Amazon Basics",
+    "Echo Dot",
+    "Amazon Echo",
+    "Kindle",
+    "Fire TV",
     "Ring Video Doorbell",
-    "Amazon Basics"
+    "Blink Outdoor"
    ],
    "alternatives": [
     {
@@ -442,7 +503,12 @@
     "airbnb.com",
     "expedia.com",
     "airbnb.co.uk",
-    "airbnb.ca"
+    "airbnb.ca",
+    "priceline.com",
+    "kayak.com",
+    "agoda.com",
+    "hotels.com",
+    "vrbo.com"
    ],
    "brands": [],
    "alternatives": [
@@ -472,7 +538,11 @@
     "caterpillar.com",
     "cat.com"
    ],
-   "brands": []
+   "brands": [
+    "Caterpillar Inc",
+    "Cat Footwear",
+    "CAT Footwear"
+   ]
   },
   "Boeing Co": {
    "domains": [
@@ -556,8 +626,10 @@
     "Chips Ahoy",
     "Ritz"
    ],
-   "note": "The boycott covers only snack foods made in Mexico; check the package",
-   "short": "Nabisco"
+   "note": "The boycott covers Nabisco snacks made in Mexico; check the package for \"Made in Mexico\"",
+   "short": "Nabisco",
+   "origin": "Mexico",
+   "origin_pattern": "m[eé]xico"
   },
   "Reynolds American Inc": {
    "domains": [

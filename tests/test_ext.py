@@ -27,16 +27,24 @@ STDCXX = '/home/baspring/.cache/local_llm/stdcxx'
 CARDS = {
     'bds': ['HP DeskJet 2755e Wireless Printer', 'Brother HL-L2350DW Laser Printer', 'SodaStream Terra Sparkling Water Maker',
             'Medjool Dates 1 lb, Product of Israel', 'Boat motor, 25 hp outboard', 'Coca-Cola Classic, 12 pack',
-            'Gaza Cola, 24 cans', 'Puma Suede Classic sneakers'],
+            'Gaza Cola, 24 cans', 'Puma Suede Classic sneakers', 'Google Pixel 9 Pro', 'Canon PIXMA TS3520 printer',
+            'Caterpillar Inc. 320 excavator scale model', 'Microsoft Surface Laptop 7'],
     'labor': ['Vuse Alto Power Unit', 'Hilton Long Beach, 701 W Ocean Blvd', 'Hilton Boston Back Bay', 'T-Mobile prepaid SIM kit',
-              'Juul starter kit'],
+              'Juul starter kit', 'Nabisco Oreo Chocolate Sandwich Cookies. Made in Mexico', 'Nabisco Ritz Crackers',
+              'Nabisco Wheat Thins. Made in USA'],
 }
-EXPECT_BLUR = {'bds': {0, 2, 3, 5}, 'labor': {0, 1, 3}}
+EXPECT_BLUR = {'bds': {0, 2, 3, 5}, 'labor': {0, 1, 3, 5}}
+EXPECT_FLAG = {'bds': [], 'labor': [6]}
+# Chrome only: the popup options turned on, then the shop page and sites again.
+OPTIONS = {'bds': {'pressure': True, 'divest': True, 'divest_db': True}, 'labor': {'origin_unknown_blur': True}}
+EXPECT_BLUR_OPT = {'bds': {0, 2, 3, 5, 8, 9, 10, 11}, 'labor': {0, 1, 3, 5, 6}}
+SITES_OPT = {'bds': [('github.com', '!', True), ('www.google.com', '!', True)], 'labor': []}
 # host, expected badge, expected banner
 SITES = {
     'bds': [('www.sodastream.com', '!', True), ('www.gov.il', '!', True), ('news.example.co.il', '!', True),
             ('www.democracynow.org', '✓', False), ('www.google.com', '!', False), ('www.example.com', '', False),
-            ('www.adl.org', '!', True), ('www.jvpaction.org', '✓', False), ('investor.chevron.com', '!', True)],
+            ('www.adl.org', '!', True), ('www.jvpaction.org', '✓', False), ('investor.chevron.com', '!', True),
+            ('github.com', '!', False), ('www.microsoft.com', '!', False), ('www.xbox.com', '!', True)],
     'labor': [('www.t-mobile.com', '!', True), ('www.example.com', '', False), ('www.gov.il', '', False)],
 }
 
@@ -47,7 +55,7 @@ class H(BaseHTTPRequestHandler):
         path = self.path.split(host, 1)[-1] if '://' in self.path else self.path
         if path.startswith('/shop'):
             lst = path.split('/')[-1]
-            body = '<h1>Shop</h1>' + ''.join('<div class="product-card" id="c%d" style="width:300px;height:80px;border:1px solid #999;margin:6px">'
+            body = '<h1>Shop</h1>' + ''.join('<div class="product-card" id="c%d" style="width:300px;height:110px;border:1px solid #999;margin:6px">'
                                              '<h3>%s</h3><p>$19.99</p></div>' % (i, t) for i, t in enumerate(CARDS[lst]))
         else:
             body = '<h1>%s</h1><p>Test page.</p>' % host
@@ -65,7 +73,8 @@ class H(BaseHTTPRequestHandler):
 async def page_state(page):
     return await page.evaluate('''() => ({
         banner: !!document.querySelector('.bx-banner'),
-        blurred: [...document.querySelectorAll('.bx-blurred')].map(e => +e.id.slice(1)).filter(n => !isNaN(n)).sort((a,b)=>a-b)})''')
+        blurred: [...document.querySelectorAll('.bx-blurred')].map(e => +e.id.slice(1)).filter(n => !isNaN(n)).sort((a,b)=>a-b),
+        flagged: [...document.querySelectorAll('.bx-flag')].map(e => +e.parentElement.id.slice(1)).sort((a,b)=>a-b)})''')
 
 
 rows = []
@@ -84,18 +93,30 @@ async def run_chrome(pw, lst):
         args=['--disable-extensions-except=' + ext, '--load-extension=' + ext])
     sw = ctx.service_workers[0] if ctx.service_workers else await ctx.wait_for_event('serviceworker', timeout=20000)
     page = await ctx.new_page()
-    for host, badge, banner in SITES[lst]:
-        await page.goto('http://%s/' % host)
-        await page.wait_for_timeout(1200)
-        st = await page_state(page)
-        b = await sw.evaluate('''async (h) => { const [t] = await chrome.tabs.query({url: 'http://' + h + '/*'});
-                                   return t ? chrome.action.getBadgeText({tabId: t.id}) : 'no tab'; }''', host)
-        check('chrome', lst, host + ' badge', b, badge)
-        check('chrome', lst, host + ' banner', st['banner'], banner)
+    async def sites(lst_sites, tag):
+        for host, badge, banner in lst_sites:
+            await page.goto('http://%s/' % host)
+            await page.wait_for_timeout(1200)
+            st = await page_state(page)
+            b = await sw.evaluate('''async (h) => { const [t] = await chrome.tabs.query({url: 'http://' + h + '/*'});
+                                       return t ? chrome.action.getBadgeText({tabId: t.id}) : 'no tab'; }''', host)
+            check('chrome', lst, host + ' badge' + tag, b, badge)
+            check('chrome', lst, host + ' banner' + tag, st['banner'], banner)
+
+    await sites(SITES[lst], '')
     await page.goto('http://shop.example.com/shop/' + lst)
     await page.wait_for_timeout(1500)
     st = await page_state(page)
     check('chrome', lst, 'shop blur', st['blurred'], sorted(EXPECT_BLUR[lst]))
+    check('chrome', lst, 'shop flag', st['flagged'], EXPECT_FLAG[lst])
+    await sw.evaluate('(o) => chrome.storage.local.set(o)', OPTIONS[lst])
+    await sites(SITES_OPT[lst], ' (options on)')
+    await page.goto('http://shop.example.com/shop/' + lst)
+    await page.wait_for_timeout(1500)
+    st = await page_state(page)
+    check('chrome', lst, 'shop blur (options on)', st['blurred'], sorted(EXPECT_BLUR_OPT[lst]))
+    await page.screenshot(path=os.path.join(OUT, 'shop_%s_chrome_options.png' % lst), full_page=True)
+    await sw.evaluate('() => chrome.storage.local.clear()')
     await page.screenshot(path=os.path.join(OUT, 'shop_%s_chrome.png' % lst), full_page=True)
     await page.goto('http://www.sodastream.com/' if lst == 'bds' else 'http://www.t-mobile.com/')
     await page.wait_for_timeout(1000)
@@ -107,6 +128,9 @@ async def run_chrome(pw, lst):
     await page.goto('chrome-extension://%s/popup.html' % ext_id)
     await page.wait_for_timeout(800)
     check('chrome', lst, 'popup title', await page.evaluate("document.getElementById('title').textContent.length > 0"), True)
+    check('chrome', lst, 'popup options', await page.evaluate("document.querySelectorAll('input[type=checkbox]').length"),
+          2 + len(OPTIONS[lst]))
+    await page.screenshot(path=os.path.join(OUT, 'popup_%s_chrome.png' % lst))
     await ctx.close()
 
 
@@ -142,7 +166,8 @@ async def run_firefox(pw, lst):
         env=dict(os.environ, LD_LIBRARY_PATH=STDCXX + ':' + os.environ.get('LD_LIBRARY_PATH', '')),
         firefox_user_prefs={'devtools.debugger.remote-enabled': True, 'devtools.debugger.prompt-connection': False,
                             'devtools.chrome.enabled': True, 'extensions.manifestV3.enabled': True,
-                            'network.proxy.allow_hijacking_localhost': True})
+                            'network.proxy.allow_hijacking_localhost': True,
+                            'network.stricttransportsecurity.preloadlist': False, 'dom.security.https_first': False})
     res = None
     for _ in range(20):
         try:
@@ -160,6 +185,7 @@ async def run_firefox(pw, lst):
     await page.wait_for_timeout(2000)
     st = await page_state(page)
     check('firefox', lst, 'shop blur', st['blurred'], sorted(EXPECT_BLUR[lst]))
+    check('firefox', lst, 'shop flag', st['flagged'], EXPECT_FLAG[lst])
     await page.screenshot(path=os.path.join(OUT, 'shop_%s_firefox.png' % lst), full_page=True)
     await ctx.close()
 
