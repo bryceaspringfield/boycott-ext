@@ -1,0 +1,3695 @@
+{
+ "https://investigate.afsc.org/company/IAI": {
+  "name": "Israel Aerospace Industries Ltd",
+  "tickers": [],
+  "domains": [
+   "iai.co.il"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q876017",
+  "wikidata_description": "aerospace and defense manufacturer",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/abb": {
+  "name": "ABB Ltd",
+  "tickers": [
+   [
+    "SWX",
+    "ABBN"
+   ]
+  ],
+  "domains": [
+   "global.abb"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/adama": {
+  "name": "Adama Ltd",
+  "tickers": [
+   [
+    "SHENZHEN",
+    "000553"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/adani-enterprises": {
+  "name": "Adani Enterprises Ltd",
+  "tickers": [
+   [
+    "BOM",
+    "512599"
+   ]
+  ],
+  "domains": [
+   "adanienterprises.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/afcon-holdings": {
+  "name": "Afcon Holdings Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "AFHL"
+   ]
+  ],
+  "domains": [
+   "afcon.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/agilite": {
+  "name": "Agilite",
+  "tickers": [],
+  "domains": [
+   "agilitegear.com",
+   "agiliteinternational.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q136488756",
+  "wikidata_description": "A private Israeli manufacturer of tactical gear and body armor",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/aig": {
+  "name": "American International Group Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "AIG"
+   ]
+  ],
+  "domains": [
+   "aig.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/aimpoint": {
+  "name": "Aimpoint AB",
+  "tickers": [],
+  "domains": [
+   "aimpoint.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q2348496",
+  "wikidata_description": "Swedish manufacturer of gun sights",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/air-products-chemicals": {
+  "name": "Air Products & Chemicals Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "APD"
+   ]
+  ],
+  "domains": [
+   "airproducts.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/airbnb": {
+  "name": "Airbnb Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "ABNB"
+   ]
+  ],
+  "domains": [
+   "airbnb.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/allianz": {
+  "name": "Allianz SE",
+  "tickers": [
+   [
+    "FWB",
+    "ALV"
+   ],
+   [
+    "XETRA",
+    "ALV"
+   ]
+  ],
+  "domains": [
+   "allianz.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/allison-transmission": {
+  "name": "Allison Transmission Holdings Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "ALSN"
+   ]
+  ],
+  "domains": [
+   "allisontransmission.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/alony-hetz": {
+  "name": "Alony-Hetz Properties & Investments Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "ALHE"
+   ]
+  ],
+  "domains": [
+   "alony-hetz.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/alphabet": {
+  "name": "Alphabet Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "GOOG"
+   ]
+  ],
+  "domains": [
+   "abc.xyz"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/alstom": {
+  "name": "Alstom SA",
+  "tickers": [
+   [
+    "PAR",
+    "ALO"
+   ]
+  ],
+  "domains": [
+   "alstom.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q309084",
+  "wikidata_description": "French rolling stock manufacturer",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/altice": {
+  "name": "Altice International Sà rl",
+  "tickers": [],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/am-general": {
+  "name": "AM General",
+  "tickers": [],
+  "domains": [
+   "amgeneral.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q295481",
+  "wikidata_description": "American heavy vehicle manufacturer",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/amanet-management": {
+  "name": "Amanet Management & Systems Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "AMAN"
+   ]
+  ],
+  "domains": [
+   "amanet.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/amazon": {
+  "name": "Amazon.com Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "AMZN"
+   ]
+  ],
+  "domains": [
+   "amazon.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/amir-marketing-inv": {
+  "name": "Amir Marketing & Investments In Agriculture Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "AMRK"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/amot-investments": {
+  "name": "Amot Investments Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "AMOT"
+   ]
+  ],
+  "domains": [
+   "amot.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/apollo-asset-management": {
+  "name": "Apollo Asset Management Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "APO"
+   ]
+  ],
+  "domains": [
+   "apollo.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/ashot-ashkelon": {
+  "name": "Ashot- Ashkelon Industries Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "ASHO"
+   ]
+  ],
+  "domains": [
+   "ashot.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/ashtrom-group": {
+  "name": "Ashtrom Group Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "ASHG"
+   ]
+  ],
+  "domains": [
+   "ashtrom.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/asseco-poland": {
+  "name": "Asseco Poland SA",
+  "tickers": [
+   [
+    "WAR",
+    "ACP"
+   ]
+  ],
+  "domains": [
+   "asseco.pl"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/atlas-air": {
+  "name": "Atlas Air Inc",
+  "tickers": [],
+  "domains": [
+   "atlasair.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q757135",
+  "wikidata_description": "charter airline in the United States",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/atlas-copco": {
+  "name": "Atlas Copco AB",
+  "tickers": [
+   [
+    "STO",
+    "ATCO A"
+   ]
+  ],
+  "domains": [
+   "atlascopco.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q757164",
+  "wikidata_description": "Swedish industrial company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/aviva": {
+  "name": "Aviva plc",
+  "tickers": [
+   [
+    "LSE",
+    "AV."
+   ]
+  ],
+  "domains": [
+   "aviva.co.uk",
+   "aviva.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/axa": {
+  "name": "AXA S.A.",
+  "tickers": [
+   [
+    "ENXTPA",
+    "CS"
+   ]
+  ],
+  "domains": [
+   "axa.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/axon": {
+  "name": "Axon Enterprise Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "AXON"
+   ]
+  ],
+  "domains": [
+   "axon.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/azrieli-group": {
+  "name": "Azrieli Group Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "AZRG"
+   ]
+  ],
+  "domains": [
+   "azrieligroup.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/b-gaon-holdings": {
+  "name": "B Gaon Holdings Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "GAON-M"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/bae-systems": {
+  "name": "BAE Systems PLC",
+  "tickers": [
+   [
+    "LSE",
+    "BA"
+   ],
+   [
+    "OTCMKTS",
+    "BAESF"
+   ]
+  ],
+  "domains": [
+   "baesystems.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q739416",
+  "wikidata_description": "defense, security and aerospace company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/bank-hapoalim": {
+  "name": "Bank Hapoalim BM",
+  "tickers": [
+   [
+    "TASE",
+    "POLI"
+   ]
+  ],
+  "domains": [
+   "bankhapoalim.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/bank-jerusalem": {
+  "name": "Bank of Jerusalem Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "JBNK"
+   ],
+   [
+    "TASE",
+    "EXPO"
+   ]
+  ],
+  "domains": [
+   "bankjerusalem.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/bank-leumi-le-israel": {
+  "name": "Bank Leumi Le-Israel BM",
+  "tickers": [
+   [
+    "TASE",
+    "LUMI"
+   ],
+   [
+    "OTC",
+    "BLMIF"
+   ]
+  ],
+  "domains": [
+   "leumi.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/baran-group": {
+  "name": "Baran Group Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "BRAN"
+   ]
+  ],
+  "domains": [
+   "barangroup.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/bet-shemesh-engines": {
+  "name": "Bet Shemesh Engines Holdings (1997) Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "BSEN"
+   ]
+  ],
+  "domains": [
+   "bsel.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/bezeq-israeli-telecom": {
+  "name": "Bezeq The Israeli Telecommunication Corp Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "BEZQ"
+   ],
+   [
+    "TASE",
+    "BCOM"
+   ],
+   [
+    "TASE",
+    "IGLD"
+   ]
+  ],
+  "domains": [
+   "bezeq.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/boeing": {
+  "name": "Boeing Co",
+  "tickers": [
+   [
+    "NYSE",
+    "BA"
+   ]
+  ],
+  "domains": [
+   "boeing.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/booking-holdings": {
+  "name": "Booking Holdings Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "BKNG"
+   ]
+  ],
+  "domains": [
+   "bookingholdings.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/bp": {
+  "name": "BP PLC",
+  "tickers": [
+   [
+    "LSE",
+    "BP."
+   ],
+   [
+    "NYSE",
+    "BP"
+   ]
+  ],
+  "domains": [
+   "bp.co.za",
+   "bp.com",
+   "bp.com.au",
+   "bp.com.tr",
+   "bp.nl",
+   "bp.pl",
+   "mybpstation.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q152057",
+  "wikidata_description": "British multinational oil and gas company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/bright-dairy-food-co": {
+  "name": "Bright Dairy & Food Co Ltd",
+  "tickers": [
+   [
+    "SHA",
+    "600597"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/brp": {
+  "name": "BRP Inc",
+  "tickers": [
+   [
+    "TSX",
+    "DOO"
+   ]
+  ],
+  "domains": [
+   "brp.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q891797",
+  "wikidata_description": "Canadian manufacturer of recreational vehicles",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/c-mer-industries": {
+  "name": "C Mer Industries Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "CMER"
+   ]
+  ],
+  "domains": [
+   "mer-group.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/cadre-hldgs": {
+  "name": "Cadre Holdings Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "CDRE"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/caf": {
+  "name": "Construcciones y Auxiliar de Ferrocarriles SA",
+  "tickers": [
+   [
+    "BME",
+    "CAF"
+   ]
+  ],
+  "domains": [
+   "cafmobility.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q838212",
+  "wikidata_description": "Spanish railway and bus manufacturing company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/canon": {
+  "name": "Canon Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "CAJ"
+   ],
+   [
+    "TYO",
+    "7751"
+   ]
+  ],
+  "domains": [
+   "global.canon"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/capital-point": {
+  "name": "Capital Point Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "CPTP"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/carrefour": {
+  "name": "Carrefour",
+  "tickers": [
+   [
+    "PAR",
+    "CA"
+   ]
+  ],
+  "domains": [
+   "carrefour.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/castro-model": {
+  "name": "Castro Model Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "CAST"
+   ]
+  ],
+  "domains": [
+   "castro.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/caterpillar": {
+  "name": "Caterpillar Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "CAT"
+   ]
+  ],
+  "domains": [
+   "caterpillar.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/cellcom-israel": {
+  "name": "Cellcom Israel Ltd",
+  "tickers": [
+   [
+    "NYSE",
+    "CEL"
+   ],
+   [
+    "TASE",
+    "CEL"
+   ],
+   [
+    "FRA",
+    "F5U"
+   ],
+   [
+    "ETR",
+    "F5U"
+   ]
+  ],
+  "domains": [
+   "cellcom.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/cellebrite": {
+  "name": "Cellebrite DI Ltd",
+  "tickers": [
+   [
+    "NASDAQ",
+    "CLBT"
+   ],
+   [
+    "JASDAQ",
+    "6736"
+   ],
+   [
+    "OTC",
+    "SNCPF"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/cemex": {
+  "name": "Cemex SAB de CV",
+  "tickers": [
+   [
+    "NYSE",
+    "CX"
+   ],
+   [
+    "MEX",
+    "CEMEXCPO"
+   ]
+  ],
+  "domains": [
+   "cemex.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/chevron": {
+  "name": "Chevron Corp",
+  "tickers": [
+   [
+    "NYSE",
+    "CVX"
+   ]
+  ],
+  "domains": [
+   "chevron.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/childrens-place": {
+  "name": "Children's Place Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "PLCE"
+   ]
+  ],
+  "domains": [
+   "childrensplace.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/chubb": {
+  "name": "Chubb Ltd",
+  "tickers": [
+   [
+    "NYSE",
+    "CB"
+   ]
+  ],
+  "domains": [
+   "chubb.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/cisco": {
+  "name": "Cisco Systems Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "CSCO"
+   ]
+  ],
+  "domains": [
+   "cisco.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/clal-insurance": {
+  "name": "Clal Insurance Enterprises Holdings Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "CLIS"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/cnh-industrial": {
+  "name": "CNH Industrial NV",
+  "tickers": [
+   [
+    "NYSE",
+    "CNHI"
+   ]
+  ],
+  "domains": [
+   "cnh.com",
+   "cnhindustrial.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/coca-cola": {
+  "name": "Coca-Cola Co",
+  "tickers": [
+   [
+    "NYSE",
+    "KO"
+   ]
+  ],
+  "domains": [
+   "coca-colacompany.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/colt": {
+  "name": "Colt CZ Group SE",
+  "tickers": [
+   [
+    "PSE",
+    "CZG"
+   ]
+  ],
+  "domains": [
+   "coltczgroup.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/combined-systems": {
+  "name": "Combined Systems Inc",
+  "tickers": [],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/corsight": {
+  "name": "Corsight AI",
+  "tickers": [],
+  "domains": [
+   "corsight.ai"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q136678146",
+  "wikidata_description": "Israeli computer vision and survellance company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/dana-petroleum": {
+  "name": "Dana Petroleum Ltd",
+  "tickers": [],
+  "domains": [
+   "dana-petroleum.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q3013278",
+  "wikidata_description": "oil and gas company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/danya-cebus": {
+  "name": "Danya Cebus Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "DNYA"
+   ]
+  ],
+  "domains": [
+   "denya-group.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/day-zimmermann": {
+  "name": "Day & Zimmermann",
+  "tickers": [],
+  "domains": [
+   "dayzim.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q5242792",
+  "wikidata_description": "American private construction company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/delek-group": {
+  "name": "Delek Group Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "DLEKG"
+   ]
+  ],
+  "domains": [
+   "delek.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/dell-technologies": {
+  "name": "Dell Technologies Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "DELL"
+   ]
+  ],
+  "domains": [
+   "dell.com",
+   "delltechnologies.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/delta-galil-industries": {
+  "name": "Delta Galil Industries Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "DELG"
+   ]
+  ],
+  "domains": [
+   "deltagalil.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q2912754",
+  "wikidata_description": "Israeli textile firm",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/dji": {
+  "name": "SZ DJI Technology Co Ltd",
+  "tickers": [],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/doosan": {
+  "name": "Doosan Corp",
+  "tickers": [
+   [
+    "KRX",
+    "150"
+   ]
+  ],
+  "domains": [
+   "doosan.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q486002",
+  "wikidata_description": "South Korean conglomerate company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/doosan-bobcat": {
+  "name": "Doosan Bobcat Inc",
+  "tickers": [
+   [
+    "KRX",
+    "241560"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/doosan-enerbility": {
+  "name": "Doosan Enerbility Co Ltd",
+  "tickers": [
+   [
+    "KRX",
+    "34020"
+   ]
+  ],
+  "domains": [
+   "doosanenerbility.com",
+   "doosanheavy.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q492581",
+  "wikidata_description": "company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/dor-alon-energy": {
+  "name": "Dor Alon Energy In Israel",
+  "tickers": [
+   [
+    "TASE",
+    "DRAL"
+   ]
+  ],
+  "domains": [
+   "doralon.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/duke-robotics": {
+  "name": "DUKE Robotics Corp",
+  "tickers": [
+   [
+    "OTCQB",
+    "DUKR"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/edreams-odigeo": {
+  "name": "Edreams Odigeo SA",
+  "tickers": [
+   [
+    "BME",
+    "EDR"
+   ]
+  ],
+  "domains": [
+   "edreamsodigeo.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q17072396",
+  "wikidata_description": "online travel company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/elbit-systems": {
+  "name": "Elbit Systems Ltd",
+  "tickers": [
+   [
+    "NASDAQ",
+    "ESLT"
+   ],
+   [
+    "TASE",
+    "ESLT"
+   ],
+   [
+    "FRA",
+    "EB2"
+   ]
+  ],
+  "domains": [
+   "elbitsystems.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/elco": {
+  "name": "Elco Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "ELCO"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/electra": {
+  "name": "Electra Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "ELTR"
+   ]
+  ],
+  "domains": [
+   "electra.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/emtan": {
+  "name": "Emtan Karmiel",
+  "tickers": [],
+  "domains": [
+   "emtan.co.il"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q107482039",
+  "wikidata_description": "Israeli weapons company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/energix": {
+  "name": "Energix-Renewable Energies Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "ENRG"
+   ]
+  ],
+  "domains": [
+   "energix-group.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/eni": {
+  "name": "Eni SpA",
+  "tickers": [
+   [
+    "MIL",
+    "ENI"
+   ]
+  ],
+  "domains": [
+   "eni.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/enlight-renewable-energy": {
+  "name": "Enlight Renewable Energy Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "ENLT"
+   ]
+  ],
+  "domains": [
+   "enlightenergy.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/expedia-group": {
+  "name": "Expedia Group Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "EXPE"
+   ],
+   [
+    "NASDAQ",
+    "LEXEA"
+   ]
+  ],
+  "domains": [
+   "expediagroup.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/export-investment": {
+  "name": "Export Investment Corp Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "EXPO"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/exxon-mobil": {
+  "name": "Exxon Mobil Corp",
+  "tickers": [
+   [
+    "NYSE",
+    "XOM"
+   ]
+  ],
+  "domains": [
+   "corporate.exxonmobil.com",
+   "essoymobil.com.co",
+   "exxonmobil.com",
+   "exxonmobil.no",
+   "exxonmobilstations.com",
+   "mobil.com.mx"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q156238",
+  "wikidata_description": "American multinational oil and gas corporation",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/f-i-b-i-holding": {
+  "name": "F I B I Holding Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "FIBIH"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/fanuc": {
+  "name": "Fanuc Corp",
+  "tickers": [
+   [
+    "TKS",
+    "6954"
+   ]
+  ],
+  "domains": [
+   "fanuc.co.jp",
+   "fanucamerica.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/fedex": {
+  "name": "FedEx Corp",
+  "tickers": [
+   [
+    "NYSE",
+    "FDX"
+   ]
+  ],
+  "domains": [
+   "fedex.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/first-intl-bank-israel": {
+  "name": "First International Bank of Israel Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "FTIN"
+   ],
+   [
+    "TASE",
+    "FIBI"
+   ]
+  ],
+  "domains": [
+   "fibi.co.il",
+   "online.fibi.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/first-solar": {
+  "name": "First Solar Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "FSLR"
+   ]
+  ],
+  "domains": [
+   "firstsolar.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/flyer-defense": {
+  "name": "Flyer Defense LLC",
+  "tickers": [],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/fn-browning": {
+  "name": "FN Browning Group",
+  "tickers": [],
+  "domains": [
+   "fnbrowninggroup.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q11709679",
+  "wikidata_description": "Belgium defence company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/foot-locker": {
+  "name": "Foot Locker Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "FL"
+   ]
+  ],
+  "domains": [
+   "footlocker-inc.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/ford": {
+  "name": "Ford Motor Co",
+  "tickers": [
+   [
+    "NYSE",
+    "F"
+   ]
+  ],
+  "domains": [
+   "ford.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/formula-sys-1985": {
+  "name": "Formula Systems (1985) Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "FORT"
+   ],
+   [
+    "TASE",
+    "MTRX"
+   ],
+   [
+    "ETR",
+    "FSY"
+   ],
+   [
+    "NASDAQ",
+    "FORTY"
+   ],
+   [
+    "FRA",
+    "FSY"
+   ]
+  ],
+  "domains": [
+   "formulasystems.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/fosun-international": {
+  "name": "Fosun International Ltd",
+  "tickers": [
+   [
+    "SEHK",
+    "0656"
+   ]
+  ],
+  "domains": [
+   "fosun.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/fox-wizel": {
+  "name": "Fox-Wizel Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "FOX"
+   ]
+  ],
+  "domains": [
+   "fox.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08",
+  "note": "the ticker query also matched Fox Corporation; corrected by hand"
+ },
+ "https://investigate.afsc.org/company/g1-secure-solutions": {
+  "name": "G1 Secure Solutions Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "GOSS"
+   ]
+  ],
+  "domains": [
+   "g1-group.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/ge-aero": {
+  "name": "GE Aerospace",
+  "tickers": [
+   [
+    "NYSE",
+    "GE"
+   ]
+  ],
+  "domains": [
+   "geaerospace.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/genasys": {
+  "name": "Genasys Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "LRAD"
+   ],
+   [
+    "NASDAQ",
+    "GNSS"
+   ]
+  ],
+  "domains": [
+   "lradx.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/general-dynamics": {
+  "name": "General Dynamics Corp",
+  "tickers": [
+   [
+    "NYSE",
+    "GD"
+   ],
+   [
+    "STU",
+    "GDX.SG"
+   ],
+   [
+    "FRA",
+    "GDX.F"
+   ],
+   [
+    "LSE",
+    "0IUC.L"
+   ]
+  ],
+  "domains": [
+   "gd.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/general-motors": {
+  "name": "General Motors Co",
+  "tickers": [
+   [
+    "NYSE",
+    "GM"
+   ]
+  ],
+  "domains": [
+   "gm.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/hamat-group": {
+  "name": "Hamat Group Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "HAMAT"
+   ]
+  ],
+  "domains": [
+   "hamat.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/hangzhou-hik-vision": {
+  "name": "Hangzhou Hik-Vision Digital Technology Co Ltd",
+  "tickers": [
+   [
+    "SHE",
+    "002415"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/harel-insurance-inv": {
+  "name": "Harel Insurance Investments and Financial Services Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "HARL"
+   ]
+  ],
+  "domains": [
+   "harel-group.co.il",
+   "harel-group.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/hd-hyundai": {
+  "name": "HD Hyundai",
+  "tickers": [
+   [
+    "KRX",
+    "267250"
+   ]
+  ],
+  "domains": [
+   "hd.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/hd-hyundai-heavy": {
+  "name": "HD Hyundai Heavy Industries",
+  "tickers": [
+   [
+    "KRX",
+    "329180"
+   ]
+  ],
+  "domains": [
+   "english.hhi.co.kr",
+   "hhi.co.kr"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q483231",
+  "wikidata_description": "South Korean shipbuilding manufacturer",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/hd-korea-shipbuilding": {
+  "name": "HD Korea Shipbuilding & Offshore Engineering",
+  "tickers": [
+   [
+    "KRX",
+    "9540"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/heidelberg-materials": {
+  "name": "Heidelberg Materials AG",
+  "tickers": [
+   [
+    "FRA",
+    "HEI"
+   ]
+  ],
+  "domains": [
+   "heidelbergmaterials.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/hewlett-packard": {
+  "name": "Hewlett Packard Enterprise Co",
+  "tickers": [
+   [
+    "NYSE",
+    "HPE"
+   ]
+  ],
+  "domains": [
+   "hpe.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/hilan": {
+  "name": "Hilan Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "HLAN"
+   ]
+  ],
+  "domains": [
+   "hilan.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/hitachi": {
+  "name": "Hitachi Ltd",
+  "tickers": [
+   [
+    "TYO",
+    "6501"
+   ],
+   [
+    "TYO",
+    "6305"
+   ]
+  ],
+  "domains": [
+   "hitachi.com",
+   "hitachicm.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/honeywell": {
+  "name": "Honeywell Aerospace Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "HONA"
+   ]
+  ],
+  "domains": [
+   "honeywellaerospace.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q5893992",
+  "wikidata_description": "company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/hoplite-group": {
+  "name": "Hoplite Group LLC",
+  "tickers": [],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/ibm": {
+  "name": "International Business Machines Corp",
+  "tickers": [
+   [
+    "NYSE",
+    "IBM"
+   ]
+  ],
+  "domains": [
+   "ibm.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q37156",
+  "wikidata_description": "American multinational technology company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/icl-group": {
+  "name": "ICL Group Ltd",
+  "tickers": [
+   [
+    "NYSE",
+    "ICL"
+   ]
+  ],
+  "domains": [
+   "icl-group.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/indorama-ventures": {
+  "name": "Indorama Ventures PCL",
+  "tickers": [
+   [
+    "BKK",
+    "IVL"
+   ],
+   [
+    "TASE",
+    "AVGL"
+   ]
+  ],
+  "domains": [
+   "indorama.net"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/infinidome": {
+  "name": "infiniDome",
+  "tickers": [],
+  "domains": [
+   "infinidome.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q136488792",
+  "wikidata_description": "Israeli manufacturer of GPS protection and navigation systems",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/intact-financial": {
+  "name": "Intact Financial Corp",
+  "tickers": [
+   [
+    "TSE",
+    "IFC"
+   ]
+  ],
+  "domains": [
+   "intactfc.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q3152974",
+  "wikidata_description": "Canadian insurance company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/intel": {
+  "name": "Intel Corp",
+  "tickers": [
+   [
+    "NASDAQ",
+    "INTC"
+   ]
+  ],
+  "domains": [
+   "intel.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/israel-discount-bank": {
+  "name": "Israel Discount Bank Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "DSCT"
+   ],
+   [
+    "NASDAQ",
+    "ISDAY"
+   ]
+  ],
+  "domains": [
+   "discountbank.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/ja-solar-technology": {
+  "name": "JA Solar Technology Co Ltd",
+  "tickers": [
+   [
+    "SHENZHEN",
+    "002459"
+   ],
+   [
+    "NASDAQ",
+    "JASO"
+   ]
+  ],
+  "domains": [
+   "jasolar.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/jain-irrigation-systems": {
+  "name": "Jain Irrigation Systems Ltd",
+  "tickers": [
+   [
+    "BOM",
+    "500219"
+   ]
+  ],
+  "domains": [
+   "jains.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q12982969",
+  "wikidata_description": "Indian multinational conglomerate",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/jcb": {
+  "name": "JC Bamford Excavators Limited",
+  "tickers": [],
+  "domains": [
+   "jcb.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q1542317",
+  "wikidata_description": "British equipment manufacturer",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/kalitta-air": {
+  "name": "Kalitta Air",
+  "tickers": [],
+  "domains": [
+   "kalittaair.us"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q1368443",
+  "wikidata_description": "American cargo airline",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/kardan": {
+  "name": "Kardan NV",
+  "tickers": [
+   [
+    "TASE",
+    "KRNV-M"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/kongsberg-gruppen": {
+  "name": "Kongsberg Gruppen ASA",
+  "tickers": [
+   [
+    "OSE",
+    "KOG"
+   ]
+  ],
+  "domains": [
+   "kongsberg.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/l3harris": {
+  "name": "L3Harris Technologies Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "LHX"
+   ]
+  ],
+  "domains": [
+   "l3harris.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/lapidoth-capital": {
+  "name": "Lapidoth Capital Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "LAPD"
+   ],
+   [
+    "TASE",
+    "AFRE"
+   ]
+  ],
+  "domains": [
+   "lapidoth.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/leonardo": {
+  "name": "Leonardo SpA",
+  "tickers": [
+   [
+    "MIL",
+    "LDO"
+   ],
+   [
+    "NASDAQ",
+    "DRS"
+   ],
+   [
+    "TASE",
+    "DRS"
+   ]
+  ],
+  "domains": [
+   "leonardo.com",
+   "leonardodrs.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/lesico": {
+  "name": "Lesico Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "LSCO"
+   ]
+  ],
+  "domains": [
+   "lesico.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/leupold-stevens": {
+  "name": "Leupold & Stevens Inc",
+  "tickers": [],
+  "domains": [
+   "leupold.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q6534605",
+  "wikidata_description": "American manufacturer of sport optics",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/liberty-mutual": {
+  "name": "Liberty Mutual Group",
+  "tickers": [],
+  "domains": [
+   "libertymutual.com",
+   "libertymutualgroup.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q1516450",
+  "wikidata_description": "9th Largest global property and casualty insurer 2025 gross written premium",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/liberty-tripadvisor-hldgs": {
+  "name": "Liberty TripAdvisor Holdings Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "LTRPA"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/libi-construction": {
+  "name": "Libi Construction and Infrastructure Ltd",
+  "tickers": [],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/lig-defense-aerospace": {
+  "name": "LIG Defense & Aerospace Co Ltd",
+  "tickers": [
+   [
+    "KRX",
+    "79550"
+   ]
+  ],
+  "domains": [
+   "lignex1.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q6458668",
+  "wikidata_description": "South Korean aerospace manufacturer and defense company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/lockheed-martin": {
+  "name": "Lockheed Martin Corp",
+  "tickers": [
+   [
+    "NYSE ",
+    "LMT"
+   ]
+  ],
+  "domains": [
+   "lockheedmartin.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/logitech": {
+  "name": "Logitech International SA",
+  "tickers": [
+   [
+    "SWX",
+    "LOGN"
+   ],
+   [
+    "NASDAQ",
+    "LOGI"
+   ]
+  ],
+  "domains": [
+   "logitech.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/maersk": {
+  "name": "A. P. Moller Maersk A/S",
+  "tickers": [
+   [
+    "STO",
+    "MAERSK B"
+   ]
+  ],
+  "domains": [
+   "maersk.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/malam-team": {
+  "name": "Malam-Team Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "MLTM"
+   ]
+  ],
+  "domains": [
+   "malamteam.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/manitou-bf": {
+  "name": "Manitou BF SA",
+  "tickers": [
+   [
+    "EPA",
+    "MTU"
+   ],
+   [
+    "ETR",
+    "3MU"
+   ],
+   [
+    "Euronext",
+    "MTU"
+   ]
+  ],
+  "domains": [
+   "manitou-group.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/matrix-it": {
+  "name": "Matrix IT Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "MTRX"
+   ]
+  ],
+  "domains": [
+   "matrix.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/mdt-armor": {
+  "name": "MDT Armor",
+  "tickers": [],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/mega-or-holdings": {
+  "name": "Mega Or Holdings Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "MGOR"
+   ]
+  ],
+  "domains": [
+   "megaor.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/mehadrin": {
+  "name": "Mehadrin Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "MEDN"
+   ]
+  ],
+  "domains": [
+   "mehadrin.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/mekorot": {
+  "name": "Mekorot Water Company Ltd",
+  "tickers": [],
+  "domains": [
+   "mekorot.co.il"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q2915148",
+  "wikidata_description": "water supply company in Tel Aviv, Israel",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/menorah-mivtachim-holdings": {
+  "name": "Menora Mivtachim Holdings Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "MMHD"
+   ]
+  ],
+  "domains": [
+   "menoramivt.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/mercedes-benz-group": {
+  "name": "Mercedes-Benz Group AG",
+  "tickers": [
+   [
+    "XETRA",
+    "MBG"
+   ]
+  ],
+  "domains": [
+   "group.mercedes-benz.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/meshulam-levinstein": {
+  "name": "Meshulam Levinstein Contracting & Engineering Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "LEVI"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/meta-platforms": {
+  "name": "Meta Platforms Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "Meta"
+   ]
+  ],
+  "domains": [
+   "meta.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q380",
+  "wikidata_description": "American technology company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/microsoft": {
+  "name": "Microsoft Corp",
+  "tickers": [
+   [
+    "NASDAQ",
+    "MSFT"
+   ]
+  ],
+  "domains": [
+   "microsoft.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/migdal-insurance-finl": {
+  "name": "Migdal Insurance & Financial Holdings Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "MGDL"
+   ]
+  ],
+  "domains": [
+   "migdalholdings.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/minerals-technologies": {
+  "name": "Minerals Technologies Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "MTX"
+   ]
+  ],
+  "domains": [
+   "mineralstech.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q76486914",
+  "wikidata_description": "a New York Based international minerals supplier",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/mitsubishi": {
+  "name": "Mitsubishi Corp",
+  "tickers": [
+   [
+    "TKS",
+    "7211"
+   ],
+   [
+    "TKS",
+    "8058"
+   ]
+  ],
+  "domains": [
+   "mitsubishicorp.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08",
+  "note": "the ticker query also matched Mitsubishi Motors; corrected by hand"
+ },
+ "https://investigate.afsc.org/company/mivne-real-estate-kd": {
+  "name": "Mivne Real Estate (K.D) Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "MVNE"
+   ],
+   [
+    "TASE",
+    "IBLD"
+   ],
+   [
+    "TASE",
+    "ECJM"
+   ]
+  ],
+  "domains": [
+   "mivnegroup.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/mizrahi-tefahot-bank": {
+  "name": "Mizrahi Tefahot Bank Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "MZTF"
+   ]
+  ],
+  "domains": [
+   "mizrahi-tefahot.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/mordechai-aviv-taasiot": {
+  "name": "Mordechai Aviv Taasiot Beniyah (1973) Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "AVIV"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/motorola-solns": {
+  "name": "Motorola Solutions Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "MSI"
+   ],
+   [
+    "FRA",
+    "MTLA"
+   ],
+   [
+    "ETR",
+    "MTLA"
+   ]
+  ],
+  "domains": [
+   "motorolasolutions.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/nammo": {
+  "name": "Nordic Ammunition Company",
+  "tickers": [],
+  "domains": [
+   "nammo.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q1964355",
+  "wikidata_description": "Norwegian-Finnish defence company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/national-airlines": {
+  "name": "National Airlines",
+  "tickers": [],
+  "domains": [
+   "nationalairlines.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q899774",
+  "wikidata_description": "airline of the United States",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/natuzzi": {
+  "name": "Natuzzi SPA",
+  "tickers": [
+   [
+    "NYSE",
+    "NTZ"
+   ]
+  ],
+  "domains": [
+   "natuzzi.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/newmed-energy": {
+  "name": "NewMed Energy LP",
+  "tickers": [
+   [
+    "TASE",
+    "NWMD"
+   ]
+  ],
+  "domains": [
+   "delekdrilling.co.il",
+   "newmedenergy.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/nextcom": {
+  "name": "Nextcom Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "NXTM"
+   ]
+  ],
+  "domains": [
+   "nextcomgroup.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/nextvision": {
+  "name": "NextVision Stabilized Systems Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "NXSN"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/northrop-grumman": {
+  "name": "Northrop Grumman Corp",
+  "tickers": [
+   [
+    "NYSE",
+    "NOC"
+   ]
+  ],
+  "domains": [
+   "northropgrumman.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/nvidia": {
+  "name": "NVIDIA Corp",
+  "tickers": [
+   [
+    "NASDAQ",
+    "NVDA"
+   ]
+  ],
+  "domains": [
+   "nvidia.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/ondas": {
+  "name": "Ondas Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "ONDS"
+   ]
+  ],
+  "domains": [
+   "ondas.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/one-software-technologies": {
+  "name": "One Software Technologies Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "ONE"
+   ]
+  ],
+  "domains": [
+   "one1.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/orad": {
+  "name": "Orad Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "ORAD"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/orbia": {
+  "name": "Orbia Advance Corp SAB de CV",
+  "tickers": [
+   [
+    "MEX",
+    "ORBIA"
+   ]
+  ],
+  "domains": [
+   "mexichem.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q3307676",
+  "wikidata_description": "American Company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/oron-group": {
+  "name": "Oron Group Investments & Holdings Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "ORON"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/oshkosh": {
+  "name": "Oshkosh Corp",
+  "tickers": [
+   [
+    "NYSE",
+    "OSK"
+   ]
+  ],
+  "domains": [
+   "oshkoshcorp.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/osi-systems": {
+  "name": "OSI Systems Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "OSIS"
+   ]
+  ],
+  "domains": [
+   "osi-systems.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/ossa": {
+  "name": "OSSA Obras Subterráneas",
+  "tickers": [],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/overseas-shipholding-group": {
+  "name": "Overseas Shipholding Group Inc",
+  "tickers": [],
+  "domains": [
+   "osg.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q1775875",
+  "wikidata_description": "United States-flag shipping company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/palantir": {
+  "name": "Palantir Technologies Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "PLTR"
+   ]
+  ],
+  "domains": [
+   "palantir.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/partner-communications-co": {
+  "name": "Partner Communications Co Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "PTRR"
+   ],
+   [
+    "NASDAQ",
+    "PTNR"
+   ]
+  ],
+  "domains": [
+   "partner.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/paypal-holdings": {
+  "name": "PayPal Holdings Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "PYPL"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/paz": {
+  "name": "Paz Retail And Energy Ltd",
+  "tickers": [
+   [
+    "TASE ",
+    "PAZ"
+   ]
+  ],
+  "domains": [
+   "paz.co.il"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q2211731",
+  "wikidata_description": "Israeli energy company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/perrigo": {
+  "name": "Perrigo Co PLC",
+  "tickers": [
+   [
+    "NASDAQ",
+    "PRGO"
+   ],
+   [
+    "TASE",
+    "PRGO"
+   ]
+  ],
+  "domains": [
+   "perrigo.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/phoenix-financial": {
+  "name": "Phoenix Financial Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "PHOE"
+   ]
+  ],
+  "domains": [
+   "fnx.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/plasan": {
+  "name": "Plasan Sasa Ltd",
+  "tickers": [],
+  "domains": [
+   "plasansasa.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q744498",
+  "wikidata_description": "company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/polaris": {
+  "name": "Polaris Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "PII"
+   ]
+  ],
+  "domains": [
+   "polaris.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/qbe": {
+  "name": "QBE Insurance Group Ltd",
+  "tickers": [
+   [
+    "ASX",
+    "QBE"
+   ]
+  ],
+  "domains": [
+   "qbe.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/rafael": {
+  "name": "Rafael Advanced Defense Systems",
+  "tickers": [],
+  "domains": [
+   "rafael.co.il"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q154610",
+  "wikidata_description": "Israeli defense technology company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/rami-levi-chain-stores": {
+  "name": "Rami Levi Chain Stores Hashikma Marketing 2006 Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "RMLI"
+   ]
+  ],
+  "domains": [
+   "rami-levy.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/ratio-energies": {
+  "name": "Ratio Energies LP",
+  "tickers": [
+   [
+    "TASE",
+    "RATI.L"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/remax-hldgs": {
+  "name": "RE/MAX Holdings Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "RMAX"
+   ]
+  ],
+  "domains": [
+   "remax.ca",
+   "remax.co.za",
+   "remax.com",
+   "remax.com.br",
+   "remax.com.py",
+   "remax.com.tr",
+   "remax.fr",
+   "remax.it",
+   "remax.mn",
+   "remax.pe",
+   "remax.pt"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q965845",
+  "wikidata_description": "real estate brokerage company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/renk-group": {
+  "name": "RENK Group AG",
+  "tickers": [
+   [
+    "XMUN",
+    "R3NK"
+   ]
+  ],
+  "domains": [
+   "renk-ag.com",
+   "renk-group.com",
+   "renk.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q2144015",
+  "wikidata_description": "German defence company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/repkon": {
+  "name": "REPKON MAKİNA ve KALIP SANAYİ A.Ş.",
+  "tickers": [],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/reveal-technology": {
+  "name": "Reveal Technology",
+  "tickers": [],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/rheinmetall": {
+  "name": "Rheinmetall AG",
+  "tickers": [
+   [
+    "XETRA",
+    "RHM"
+   ],
+   [
+    "FRA",
+    "RHM"
+   ]
+  ],
+  "domains": [
+   "rheinmetall.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/roche-bobois": {
+  "name": "Roche Bobois SA",
+  "tickers": [
+   [
+    "PAR",
+    "RBO"
+   ]
+  ],
+  "domains": [
+   "roche-bobois.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q3437504",
+  "wikidata_description": "French multinational furniture company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/rolls-royce-hldgs": {
+  "name": "Rolls-Royce Holdings plc",
+  "tickers": [
+   [
+    "LSE",
+    "RR"
+   ],
+   [
+    "PINX",
+    "RYCEY"
+   ]
+  ],
+  "domains": [
+   "rolls-royce.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/roots-sustainable": {
+  "name": "Roots Sustainable Agricultural Technologies Ltd",
+  "tickers": [
+   [
+    "ASX",
+    "ROOO"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/rotshtein-realestate": {
+  "name": "Rotshtein Realestate Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "ROTS"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/rtx": {
+  "name": "RTX Corp",
+  "tickers": [
+   [
+    "NYSE",
+    "RTX"
+   ]
+  ],
+  "domains": [
+   "rtx.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/saildrone": {
+  "name": "Saildrone Inc",
+  "tickers": [],
+  "domains": [
+   "saildrone.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q110618244",
+  "wikidata_description": "American ocean drone company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/salomon-angel": {
+  "name": "Salomon A. Angel Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "ANGL"
+   ]
+  ],
+  "domains": [
+   "angel.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/shapir-eng-industry": {
+  "name": "Shapir Engineering and Industry Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "SPEN"
+   ]
+  ],
+  "domains": [
+   "shapir.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/shell": {
+  "name": "Shell PLC",
+  "tickers": [
+   [
+    "LSE",
+    "SHEL"
+   ]
+  ],
+  "domains": [
+   "shell.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/shield-ai": {
+  "name": "Shield AI",
+  "tickers": [],
+  "domains": [
+   "shield.ai"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q114658539",
+  "wikidata_description": "United States aerospace and defense technology company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/shikun-binui": {
+  "name": "Shikun & Binui Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "SKBN"
+   ]
+  ],
+  "domains": [
+   "shikunbinui.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/shufersal": {
+  "name": "Shufersal Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "SAE"
+   ]
+  ],
+  "domains": [
+   "shufersal.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/shunfeng-intl-clean": {
+  "name": "Shunfeng International Clean Energy Ltd",
+  "tickers": [
+   [
+    "HKG",
+    "1165"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/siemens": {
+  "name": "Siemens AG",
+  "tickers": [
+   [
+    "LSE",
+    "SIE"
+   ],
+   [
+    "NYSE",
+    "SI"
+   ],
+   [
+    "FWB",
+    "SIE"
+   ],
+   [
+    "ETR",
+    "SIE"
+   ],
+   [
+    "FRA",
+    "SIE"
+   ]
+  ],
+  "domains": [
+   "siemens.com",
+   "siemens.com.mx"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/sigmatech": {
+  "name": "Sigmatech Inc",
+  "tickers": [],
+  "domains": [
+   "sigmatech.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q64142634",
+  "wikidata_description": "company in Huntsville, United States",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/sk-group": {
+  "name": "SK Group",
+  "tickers": [],
+  "domains": [
+   "sk-g.net"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q10213576",
+  "wikidata_description": "Israeli defense and security holding company",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/skydio": {
+  "name": "Skydio",
+  "tickers": [],
+  "domains": [
+   "skydio.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q97321374",
+  "wikidata_description": "Largest commercial drone manufacturer in the US",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/sma-solar-tech": {
+  "name": "SMA Solar Technology AG",
+  "tickers": [
+   [
+    "ETR",
+    "S92"
+   ]
+  ],
+  "domains": [
+   "sma-italia.com",
+   "sma.de"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q463337",
+  "wikidata_description": "German solar energy equipment supplier",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/smartshooter": {
+  "name": "SMARTSHOOTER",
+  "tickers": [],
+  "domains": [
+   "smart-shooter.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q124054273",
+  "wikidata_description": "Israeli firm for the development and production of fire control systems for small arms",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/socar": {
+  "name": "State Oil Company of the Republic of Azerbaijan",
+  "tickers": [],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/solaredge-technologies": {
+  "name": "SolarEdge Technologies Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "SEDG"
+   ]
+  ],
+  "domains": [
+   "solaredge.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/solvay": {
+  "name": "Solvay SA",
+  "tickers": [
+   [
+    "BRU",
+    "SOLB"
+   ]
+  ],
+  "domains": [
+   "solvay.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/sony-group": {
+  "name": "Sony Group Corp",
+  "tickers": [
+   [
+    "TKS",
+    "6758"
+   ]
+  ],
+  "domains": [
+   "sony.co.in",
+   "sony.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/spearuav": {
+  "name": "SpearUAV",
+  "tickers": [],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/sturm-ruger-company": {
+  "name": "Sturm Ruger & Company Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "RGR"
+   ]
+  ],
+  "domains": [
+   "ruger.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/tamar-petroleum": {
+  "name": "Tamar Petroleum Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "TMRP"
+   ]
+  ],
+  "domains": [
+   "tamarpetroleum.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/taro-pharmaceutical-indus": {
+  "name": "Taro Pharmaceutical Industries Ltd",
+  "tickers": [
+   [
+    "NYSE",
+    "TARO"
+   ]
+  ],
+  "domains": [
+   "taro.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/tata-motors": {
+  "name": "Tata Motors Ltd",
+  "tickers": [
+   [
+    "NSE",
+    "TATAMOTORS"
+   ]
+  ],
+  "domains": [
+   "commercial-vehicles.buytrucknbus.tatamotors.com",
+   "tata.co.za",
+   "tatamotors.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q188514",
+  "wikidata_description": "Indian multinational commercial vehicle manufacturer",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/tera-light": {
+  "name": "Tera Light Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "TRLT"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/terex": {
+  "name": "Terex Corp",
+  "tickers": [
+   [
+    "NYSE",
+    "TEX"
+   ],
+   [
+    "FRA",
+    "TXG"
+   ]
+  ],
+  "domains": [
+   "terex.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/teva-pharmaceutical-indus": {
+  "name": "Teva Pharmaceutical Industries Ltd",
+  "tickers": [
+   [
+    "NASDAQ",
+    "TEVA"
+   ],
+   [
+    "TASE",
+    "TEVA"
+   ]
+  ],
+  "domains": [
+   "teva.co.il",
+   "tevapharm.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/textron": {
+  "name": "Textron Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "TXT"
+   ]
+  ],
+  "domains": [
+   "textron.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/themis-gren": {
+  "name": "Themis GREN Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "TMIS"
+   ]
+  ],
+  "domains": [
+   "b-yair.co.il"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/thyssenkrupp": {
+  "name": "thyssenkrupp AG",
+  "tickers": [
+   [
+    "ETR",
+    "TKA"
+   ]
+  ],
+  "domains": [
+   "thyssenkrupp.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/tigbur": {
+  "name": "Tigbur- Temporary Professional Personnel Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "TGBR"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/tkh": {
+  "name": "TKH Group NV",
+  "tickers": [
+   [
+    "AMS",
+    "TWEKA"
+   ]
+  ],
+  "domains": [
+   "tkhgroup.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q112914077",
+  "wikidata_description": "TKH is a leading innovative technology company. We create best-in-class technologies for Smart Vision systems, Smart Manufacturing systems, and Smart Connectivity systems.",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand"
+ },
+ "https://investigate.afsc.org/company/totalenergies": {
+  "name": "TotalEnergies SE",
+  "tickers": [
+   [
+    "PAR",
+    "TTE"
+   ]
+  ],
+  "domains": [
+   "totalenergies.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/toyota": {
+  "name": "Toyota Motor Corp",
+  "tickers": [
+   [
+    "TKS",
+    "7203"
+   ],
+   [
+    "NYSE",
+    "TM"
+   ],
+   [
+    "LSE",
+    "TYT"
+   ]
+  ],
+  "domains": [
+   "global.toyota"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/traton": {
+  "name": "Traton SE",
+  "tickers": [
+   [
+    "FWB",
+    "8TRA"
+   ]
+  ],
+  "domains": [
+   "traton.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/tripadvisor": {
+  "name": "TripAdvisor Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "TRIP"
+   ],
+   [
+    "NASDAQ",
+    "LTRPA"
+   ]
+  ],
+  "domains": [
+   "tripadvisor.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/valero-energy": {
+  "name": "Valero Energy Corp",
+  "tickers": [
+   [
+    "NYSE",
+    "VLO"
+   ]
+  ],
+  "domains": [
+   "valero.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/villar-international": {
+  "name": "Villar International Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "VILR"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/vinci": {
+  "name": "Vinci SA",
+  "tickers": [
+   [
+    "PAR",
+    "DG"
+   ]
+  ],
+  "domains": [
+   "vinci.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/volkswagen": {
+  "name": "Volkswagen AG",
+  "tickers": [
+   [
+    "ETR",
+    "VOW3"
+   ]
+  ],
+  "domains": [
+   "volkswagenag.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/volvo": {
+  "name": "Volvo AB",
+  "tickers": [
+   [
+    "STO",
+    "VOLV A"
+   ]
+  ],
+  "domains": [
+   "volvogroup.com"
+  ],
+  "method": "wikidata name search",
+  "wikidata": "Q215293",
+  "wikidata_description": "Swedish automobile manufacturer",
+  "checked": "2026-11-08",
+  "confirmed": "2026-11-08, reviewed by hand",
+  "note": "Wikidata name search found Volvo Cars, a separate company; corrected by hand"
+ },
+ "https://investigate.afsc.org/company/western-global-airlines": {
+  "name": "Western Global Airlines LLC",
+  "tickers": [],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/woodward": {
+  "name": "Woodward Inc",
+  "tickers": [
+   [
+    "NASDAQ",
+    "WWD"
+   ]
+  ],
+  "domains": [
+   "woodward.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/wsp-global": {
+  "name": "WSP Global Inc",
+  "tickers": [
+   [
+    "TSE",
+    "WSP"
+   ]
+  ],
+  "domains": [
+   "wsp.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/wyndham-hotels-resorts": {
+  "name": "Wyndham Hotels & Resorts Inc",
+  "tickers": [
+   [
+    "NYSE",
+    "WH"
+   ]
+  ],
+  "domains": [
+   "wyndhamhotels.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/xtend": {
+  "name": "XTEND Reality Expansion Ltd",
+  "tickers": [],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/yaacobi-brothers-group": {
+  "name": "Ya'Acobi Brothers Group (YSB) Ltd",
+  "tickers": [
+   [
+    "TASE",
+    "YAAC"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/zim": {
+  "name": "ZIM Integrated Shipping Services Ltd",
+  "tickers": [
+   [
+    "NYSE",
+    "ZIM"
+   ]
+  ],
+  "domains": [
+   "zim.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/zurich": {
+  "name": "Zurich Insurance Group AG",
+  "tickers": [
+   [
+    "SIX",
+    "ZURN"
+   ]
+  ],
+  "domains": [
+   "zurich.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-08"
+ }
+}
