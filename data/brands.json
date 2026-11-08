@@ -1,0 +1,593 @@
+{
+ "_note": "Editable. Each key is an entry name exactly as its source prints it. domains: sites that get the badge and banner; brands: words that blur a product card naming them on the kinds listed in blur_kinds; alternatives: suggestions shown with the entry. An entry absent here gets no domain and its own name as its only brand. short: a display name for overlays.",
+ "bds": {
+  "Chevron (including Caltex and Texaco brands)": {
+   "domains": [
+    "chevron.com",
+    "chevronwithtechron.com",
+    "caltex.com",
+    "texaco.com"
+   ],
+   "brands": [
+    "Chevron",
+    "Caltex",
+    "Texaco",
+    "Havoline",
+    "Delo"
+   ],
+   "alternatives": [
+    {
+     "name": "Any fuel station not branded Chevron, Caltex, or Texaco"
+    }
+   ],
+   "short": "Chevron"
+  },
+  "Intel": {
+   "domains": [
+    "intel.com"
+   ],
+   "brands": [
+    "Intel"
+   ],
+   "alternatives": [
+    {
+     "name": "AMD processors",
+     "url": "https://www.amd.com"
+    },
+    {
+     "name": "ARM-based computers"
+    }
+   ]
+  },
+  "DELL": {
+   "domains": [
+    "dell.com",
+    "alienware.com"
+   ],
+   "brands": [
+    "Dell",
+    "Alienware"
+   ],
+   "alternatives": [
+    {
+     "name": "Framework laptops",
+     "url": "https://frame.work"
+    },
+    {
+     "name": "Lenovo",
+     "url": "https://www.lenovo.com"
+    },
+    {
+     "name": "ASUS",
+     "url": "https://www.asus.com"
+    }
+   ]
+  },
+  "Siemens": {
+   "domains": [
+    "siemens.com",
+    "siemens-home.bsh-group.com",
+    "siemens-healthineers.com"
+   ],
+   "brands": [
+    "Siemens"
+   ],
+   "alternatives": [
+    {
+     "name": "Miele",
+     "url": "https://www.miele.com"
+    },
+    {
+     "name": "Bosch appliances are made by BSH, which also makes Siemens appliances; check the brand"
+    }
+   ]
+  },
+  "Hewlett Packard (HP)": {
+   "domains": [
+    "hp.com",
+    "hpe.com",
+    "hpsmart.com"
+   ],
+   "brands": [
+    "HP",
+    "HPE",
+    "Hewlett Packard",
+    "Hewlett-Packard",
+    "HP Inc",
+    "OMEN",
+    "HyperX"
+   ],
+   "alternatives": [
+    {
+     "name": "Brother printers",
+     "url": "https://www.brother-usa.com"
+    },
+    {
+     "name": "Epson printers",
+     "url": "https://epson.com"
+    },
+    {
+     "name": "Framework laptops",
+     "url": "https://frame.work"
+    }
+   ]
+  },
+  "Microsoft": {
+   "domains": [
+    "microsoft.com",
+    "xbox.com",
+    "bing.com",
+    "office.com",
+    "live.com",
+    "outlook.com",
+    "msn.com",
+    "microsoft365.com",
+    "azure.com"
+   ],
+   "brands": [
+    "Microsoft",
+    "Xbox"
+   ],
+   "alternatives": [
+    {
+     "name": "LibreOffice",
+     "url": "https://www.libreoffice.org"
+    },
+    {
+     "name": "Proton Mail",
+     "url": "https://proton.me/mail"
+    },
+    {
+     "name": "DuckDuckGo",
+     "url": "https://duckduckgo.com"
+    },
+    {
+     "name": "Linux",
+     "url": "https://ubuntu.com"
+    }
+   ],
+   "note": "github.com and linkedin.com (Microsoft subsidiaries) are left out; add them here to warn on them too"
+  },
+  "Carrefour": {
+   "domains": [
+    "carrefour.com",
+    "carrefour.fr",
+    "carrefour.es",
+    "carrefour.it",
+    "carrefour.be",
+    "carrefour.com.br",
+    "carrefouruae.com"
+   ],
+   "brands": [
+    "Carrefour"
+   ],
+   "alternatives": [
+    {
+     "name": "A local or cooperative grocer"
+    }
+   ]
+  },
+  "AXA": {
+   "domains": [
+    "axa.com",
+    "axa.fr",
+    "axa.co.uk",
+    "axa.de",
+    "axa.ch",
+    "axa.be",
+    "axa.it",
+    "axa.es",
+    "axaxl.com"
+   ],
+   "brands": [
+    "AXA"
+   ],
+   "alternatives": [
+    {
+     "name": "A mutual or cooperative insurer"
+    }
+   ]
+  },
+  "Reebok": {
+   "domains": [
+    "reebok.com"
+   ],
+   "brands": [
+    "Reebok"
+   ],
+   "alternatives": [
+    {
+     "name": "New Balance",
+     "url": "https://www.newbalance.com"
+    },
+    {
+     "name": "Brooks",
+     "url": "https://www.brooksrunning.com"
+    },
+    {
+     "name": "ASICS",
+     "url": "https://www.asics.com"
+    }
+   ]
+  },
+  "Disney+": {
+   "domains": [
+    "disneyplus.com"
+   ],
+   "brands": [
+    "Disney+",
+    "Disney Plus"
+   ],
+   "alternatives": [
+    {
+     "name": "Cancel the subscription"
+    },
+    {
+     "name": "Your public library's streaming services (Kanopy, Hoopla)",
+     "url": "https://www.kanopy.com"
+    }
+   ]
+  },
+  "Teva Pharmaceutical Industries": {
+   "domains": [
+    "tevapharm.com",
+    "tevausa.com",
+    "tevagenerics.com"
+   ],
+   "brands": [
+    "Teva"
+   ],
+   "alternatives": [
+    {
+     "name": "Ask the pharmacist for the same generic from another manufacturer"
+    }
+   ]
+  },
+  "SodaStream": {
+   "domains": [
+    "sodastream.com"
+   ],
+   "brands": [
+    "SodaStream",
+    "Soda Stream"
+   ],
+   "alternatives": [
+    {
+     "name": "Aarke",
+     "url": "https://aarke.com"
+    },
+    {
+     "name": "Drinkmate",
+     "url": "https://idrinkproducts.com"
+    }
+   ]
+  },
+  "RE/MAX": {
+   "domains": [
+    "remax.com",
+    "remax.ca",
+    "remax.net"
+   ],
+   "brands": [
+    "RE/MAX",
+    "REMAX"
+   ],
+   "alternatives": [
+    {
+     "name": "An independent real estate agent"
+    }
+   ]
+  },
+  "Israeli produce and other products in your supermarkets": {
+   "domains": [],
+   "brands": [
+    "Product of Israel",
+    "Made in Israel",
+    "Grown in Israel",
+    "Produce of Israel"
+   ],
+   "alternatives": [
+    {
+     "name": "Palestinian produce (e.g., Zaytoun dates and olive oil)",
+     "url": "https://www.zaytoun.org"
+    }
+   ],
+   "short": "Israeli produce"
+  },
+  "McDonald’s": {
+   "domains": [
+    "mcdonalds.com"
+   ],
+   "brands": [
+    "McDonald's",
+    "McDonald’s",
+    "McDonalds"
+   ],
+   "alternatives": [
+    {
+     "name": "A local restaurant"
+    }
+   ]
+  },
+  "Coca Cola": {
+   "domains": [
+    "coca-cola.com",
+    "coca-colacompany.com",
+    "coke.com"
+   ],
+   "brands": [
+    "Coca-Cola",
+    "Coca Cola",
+    "Coke Zero",
+    "Diet Coke"
+   ],
+   "alternatives": [
+    {
+     "name": "Gaza Cola",
+     "url": "https://gazacola.com"
+    }
+   ]
+  },
+  "Burger King": {
+   "domains": [
+    "bk.com",
+    "burgerking.com",
+    "burgerking.co.uk"
+   ],
+   "brands": [
+    "Burger King"
+   ],
+   "alternatives": [
+    {
+     "name": "A local restaurant"
+    }
+   ]
+  },
+  "Papa John’s": {
+   "domains": [
+    "papajohns.com"
+   ],
+   "brands": [
+    "Papa John's",
+    "Papa John’s",
+    "Papa Johns"
+   ],
+   "alternatives": [
+    {
+     "name": "A local pizzeria"
+    }
+   ]
+  },
+  "Pizza Hut": {
+   "domains": [
+    "pizzahut.com"
+   ],
+   "brands": [
+    "Pizza Hut"
+   ],
+   "alternatives": [
+    {
+     "name": "A local pizzeria"
+    }
+   ]
+  },
+  "Domino's Pizza": {
+   "domains": [
+    "dominos.com",
+    "dominos.co.uk",
+    "dominos.ca"
+   ],
+   "brands": [
+    "Domino's",
+    "Domino’s"
+   ],
+   "alternatives": [
+    {
+     "name": "A local pizzeria"
+    }
+   ]
+  },
+  "WIX": {
+   "domains": [
+    "wix.com",
+    "wixsite.com"
+   ],
+   "brands": [
+    "Wix"
+   ],
+   "alternatives": [
+    {
+     "name": "WordPress",
+     "url": "https://wordpress.org"
+    },
+    {
+     "name": "Squarespace",
+     "url": "https://www.squarespace.com"
+    }
+   ]
+  },
+  "Google and Amazon (US)": {
+   "domains": [
+    "google.com",
+    "amazon.com",
+    "amazon.co.uk",
+    "amazon.ca",
+    "amazon.de",
+    "amazon.fr",
+    "amazon.in",
+    "amazon.co.jp",
+    "ring.com"
+   ],
+   "brands": [
+    "Ring Video Doorbell",
+    "Amazon Basics"
+   ],
+   "alternatives": [
+    {
+     "name": "DuckDuckGo",
+     "url": "https://duckduckgo.com"
+    },
+    {
+     "name": "Bookshop.org",
+     "url": "https://bookshop.org"
+    },
+    {
+     "name": "Buy directly from the maker"
+    }
+   ]
+  },
+  "Booking/Airbnb/Expedia": {
+   "domains": [
+    "booking.com",
+    "airbnb.com",
+    "expedia.com",
+    "airbnb.co.uk",
+    "airbnb.ca"
+   ],
+   "brands": [],
+   "alternatives": [
+    {
+     "name": "Book directly with the hotel"
+    },
+    {
+     "name": "Fairbnb",
+     "url": "https://fairbnb.coop"
+    }
+   ]
+  },
+  "Amazon.com Inc": {
+   "domains": [
+    "amazon.com"
+   ],
+   "brands": []
+  },
+  "International Business Machines Corp": {
+   "domains": [
+    "ibm.com"
+   ],
+   "brands": []
+  },
+  "Caterpillar Inc": {
+   "domains": [
+    "caterpillar.com",
+    "cat.com"
+   ],
+   "brands": []
+  },
+  "Boeing Co": {
+   "domains": [
+    "boeing.com"
+   ],
+   "brands": []
+  },
+  "Palantir Technologies Inc": {
+   "domains": [
+    "palantir.com"
+   ],
+   "brands": []
+  },
+  "Valero Energy Corp": {
+   "domains": [
+    "valero.com"
+   ],
+   "brands": []
+  },
+  "Motorola Solutions Inc": {
+   "domains": [
+    "motorolasolutions.com"
+   ],
+   "brands": []
+  },
+  "Lockheed Martin Corp": {
+   "domains": [
+    "lockheedmartin.com"
+   ],
+   "brands": []
+  },
+  "Elbit Systems Ltd": {
+   "domains": [
+    "elbitsystems.com",
+    "elbitamerica.com"
+   ],
+   "brands": []
+  },
+  "Sturm Ruger & Company Inc": {
+   "domains": [
+    "ruger.com"
+   ],
+   "brands": []
+  },
+  "Axon Enterprise Inc": {
+   "domains": [
+    "axon.com"
+   ],
+   "brands": []
+  },
+  "Cemex SAB de CV": {
+   "domains": [
+    "cemex.com",
+    "cemexusa.com"
+   ],
+   "brands": []
+  },
+  "Honeywell Aerospace Inc": {
+   "domains": [
+    "honeywell.com"
+   ],
+   "brands": []
+  },
+  "Fosun International Ltd": {
+   "domains": [
+    "ahava.com",
+    "ahavaus.com"
+   ],
+   "brands": [
+    "AHAVA"
+   ],
+   "note": "AHAVA (Fosun) makes cosmetics in an illegal settlement"
+  }
+ },
+ "labor": {
+  "Mondelēz/Nabisco": {
+   "domains": [],
+   "brands": [
+    "Nabisco",
+    "Oreo",
+    "Chips Ahoy",
+    "Ritz"
+   ],
+   "note": "The boycott covers only snack foods made in Mexico; check the package",
+   "short": "Nabisco"
+  },
+  "Reynolds American Inc": {
+   "domains": [
+    "vuse.com"
+   ],
+   "brands": [
+    "Vuse"
+   ]
+  },
+  "Starbucks": {
+   "domains": [
+    "starbucks.com"
+   ],
+   "brands": [],
+   "note": "The boycott covers corporate stand-alone stores"
+  },
+  "Target": {
+   "domains": [
+    "target.com"
+   ],
+   "brands": [],
+   "note": "The boycott covers back-to-school and other school supplies"
+  },
+  "T-Mobile": {
+   "domains": [
+    "t-mobile.com"
+   ],
+   "brands": [
+    "T-Mobile"
+   ]
+  }
+ }
+}

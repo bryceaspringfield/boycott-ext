@@ -1,0 +1,393 @@
+{
+ "_note": "Editable. warn: badge \"!\" and a banner. support: a checkmark badge. Rows marked proposed await Bryce; set include_proposed to false to ship only the rows he named.",
+ "include_proposed": true,
+ "warn": [
+  {
+   "name": "J Street",
+   "domains": [
+    "jstreet.org"
+   ],
+   "reason": "Zionist lobby",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "The Times of Israel",
+   "domains": [
+    "timesofisrael.com"
+   ],
+   "reason": "Israeli news outlet",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "Israeli government",
+   "domains": [
+    "gov.il",
+    "idf.il",
+    "mfa.gov.il",
+    "israelinusa.org",
+    "embassies.gov.il"
+   ],
+   "reason": "Israeli government website",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "AIPAC",
+   "domains": [
+    "aipac.org",
+    "aipacorg.org",
+    "unitedemocracyproject.org"
+   ],
+   "reason": "Zionist lobby",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "World Zionist Organization",
+   "domains": [
+    "wzo.org.il"
+   ],
+   "reason": "Zionist organization",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "Friends of the IDF",
+   "domains": [
+    "fidf.org"
+   ],
+   "reason": "Friends of Israel group",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "Conservative Friends of Israel",
+   "domains": [
+    "cfoi.co.uk"
+   ],
+   "reason": "Friends of Israel group",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "Labour Friends of Israel",
+   "domains": [
+    "lfi.org.uk"
+   ],
+   "reason": "Friends of Israel group",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "The Friends of Israel Gospel Ministry",
+   "domains": [
+    "foi.org"
+   ],
+   "reason": "Friends of Israel group",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "Christians United for Israel",
+   "domains": [
+    "cufi.org"
+   ],
+   "reason": "Christian Zionist organization",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "The Daily Wire",
+   "domains": [
+    "dailywire.com"
+   ],
+   "reason": "Anti-Palestinian news outlet",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "Anti-Defamation League",
+   "domains": [
+    "adl.org"
+   ],
+   "reason": "Zionist organization",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "StandWithUs",
+   "domains": [
+    "standwithus.com"
+   ],
+   "reason": "Zionist advocacy group",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Zionist Organization of America",
+   "domains": [
+    "zoa.org"
+   ],
+   "reason": "Zionist organization",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Canary Mission",
+   "domains": [
+    "canarymission.org"
+   ],
+   "reason": "Doxxes pro-Palestinian students and faculty",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Jewish National Fund",
+   "domains": [
+    "jnf.org",
+    "kkl-jnf.org"
+   ],
+   "reason": "Funds settlement and land seizure",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "The Jewish Agency for Israel",
+   "domains": [
+    "jewishagency.org"
+   ],
+   "reason": "Zionist organization",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Middle East Forum",
+   "domains": [
+    "meforum.org"
+   ],
+   "reason": "Islamophobic think tank",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Gatestone Institute",
+   "domains": [
+    "gatestoneinstitute.org"
+   ],
+   "reason": "Islamophobic think tank",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Jihad Watch",
+   "domains": [
+    "jihadwatch.org"
+   ],
+   "reason": "Islamophobic site",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Clarion Project",
+   "domains": [
+    "clarionproject.org"
+   ],
+   "reason": "Islamophobic organization",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Foundation for Defense of Democracies",
+   "domains": [
+    "fdd.org"
+   ],
+   "reason": "Pro-Israel think tank",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "HonestReporting",
+   "domains": [
+    "honestreporting.com"
+   ],
+   "reason": "Pro-Israel media watchdog",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "CAMERA",
+   "domains": [
+    "camera.org"
+   ],
+   "reason": "Pro-Israel media watchdog",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "The Jerusalem Post",
+   "domains": [
+    "jpost.com"
+   ],
+   "reason": "Israeli news outlet",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Israel Hayom",
+   "domains": [
+    "israelhayom.com"
+   ],
+   "reason": "Israeli news outlet",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Ynetnews",
+   "domains": [
+    "ynetnews.com"
+   ],
+   "reason": "Israeli news outlet",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "i24NEWS",
+   "domains": [
+    "i24news.tv"
+   ],
+   "reason": "Israeli news outlet",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Jewish News Syndicate",
+   "domains": [
+    "jns.org"
+   ],
+   "reason": "Zionist news outlet",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  }
+ ],
+ "support": [
+  {
+   "name": "Democratic Socialists of America",
+   "domains": [
+    "dsausa.org"
+   ],
+   "reason": "Supports Palestinian liberation",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "Students for Justice in Palestine",
+   "domains": [
+    "nationalsjp.org"
+   ],
+   "reason": "Supports Palestinian liberation",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "Jewish Voice for Peace",
+   "domains": [
+    "jewishvoiceforpeace.org",
+    "jvpaction.org"
+   ],
+   "reason": "Anti-Zionist Jewish organization",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "IfNotNow",
+   "domains": [
+    "ifnotnowmovement.org"
+   ],
+   "reason": "Jewish movement against the occupation",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "Democracy Now!",
+   "domains": [
+    "democracynow.org"
+   ],
+   "reason": "Independent news outlet",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "Al Jazeera",
+   "domains": [
+    "aljazeera.com",
+    "aljazeera.net"
+   ],
+   "reason": "News outlet",
+   "status": "named by Bryce, 2026-11-08"
+  },
+  {
+   "name": "BDS Movement",
+   "domains": [
+    "bdsmovement.net"
+   ],
+   "reason": "Palestinian-led BDS movement",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "AFSC",
+   "domains": [
+    "afsc.org"
+   ],
+   "reason": "Quaker organization; publishes the divestment database",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "US Campaign for Palestinian Rights",
+   "domains": [
+    "uscpr.org"
+   ],
+   "reason": "Supports Palestinian liberation",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Palestinian Youth Movement",
+   "domains": [
+    "palestinianyouthmovement.com"
+   ],
+   "reason": "Supports Palestinian liberation",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Adalah Justice Project",
+   "domains": [
+    "adalahjusticeproject.org"
+   ],
+   "reason": "Palestinian advocacy group",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Al-Haq",
+   "domains": [
+    "alhaq.org"
+   ],
+   "reason": "Palestinian human rights organization",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Addameer",
+   "domains": [
+    "addameer.org"
+   ],
+   "reason": "Palestinian prisoner rights organization",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Who Profits",
+   "domains": [
+    "whoprofits.org"
+   ],
+   "reason": "Research on corporate complicity",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "The Electronic Intifada",
+   "domains": [
+    "electronicintifada.net"
+   ],
+   "reason": "News outlet",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Mondoweiss",
+   "domains": [
+    "mondoweiss.net"
+   ],
+   "reason": "News outlet",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Middle East Eye",
+   "domains": [
+    "middleeasteye.net"
+   ],
+   "reason": "News outlet",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Drop Site News",
+   "domains": [
+    "dropsitenews.com"
+   ],
+   "reason": "News outlet",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  }
+ ]
+}

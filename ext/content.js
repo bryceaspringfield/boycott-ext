@@ -1,0 +1,65 @@
+// On each page: a banner on a listed or named site, and a blur over product cards naming a listed brand. Nothing leaves the browser.
+(async () => {
+  const db = await BX.loadDb();
+  const st = await BX.settings();
+  const c = BX.classify(location.href, db);
+
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+  const link = (href, text) => { const a = el('a', null, text); a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; };
+
+  if (st.banner && c && BX.wantsBanner(c, db) && window.top === window) {
+    const bar = el('div', 'bx-banner bx-' + c.level);
+    const it = c.item;
+    bar.append(el('strong', null, BX.label(c, db) + ': ' + it.name + '. '));
+    if (it.reason || it.note) bar.append(el('span', null, (it.reason || it.note) + ' '));
+    if (it.source_url) bar.append(link(it.source_url, 'Source' + (it.source_date ? ' (' + it.source_date + ')' : '')));
+    if ((it.alternatives || []).length) {
+      bar.append(el('span', null, ' Alternatives: '));
+      it.alternatives.forEach((x, i) => { if (i) bar.append(', '); bar.append(x.url ? link(x.url, x.name) : x.name); });
+    }
+    const x = el('button', 'bx-close', '×');
+    x.title = 'Hide on this page';
+    x.onclick = () => bar.remove();
+    bar.append(x);
+    document.documentElement.append(bar);
+  }
+
+  if (!st.blur || !db.brandRules.length) return;
+  const SEL = db.config.card_selectors.join(',');
+  const seen = new WeakSet();
+
+  function blur(card, r) {
+    card.classList.add('bx-blurred');
+    if (getComputedStyle(card).position === 'static') card.style.position = 'relative';
+    const ov = el('div', 'bx-overlay');
+    ov.append(el('div', 'bx-ov-title', db.kind_labels[r.entry.kind]));
+    const nm = r.entry.short || r.entry.name;
+    ov.append(el('div', 'bx-ov-name', nm + (nm.toLowerCase().includes(r.term.toLowerCase()) ? '' : ' (' + r.term + ')')));
+    if (r.entry.note) ov.append(el('div', 'bx-ov-note', r.entry.note));
+    const row = el('div', 'bx-ov-row');
+    if (r.entry.source_url) row.append(link(r.entry.source_url, 'Source'));
+    const alt = (r.entry.alternatives || [])[0];
+    if (alt) { row.append(' · Try '); row.append(alt.url ? link(alt.url, alt.name) : alt.name); }
+    const show = el('button', 'bx-show', 'Show');
+    show.onclick = e => { e.preventDefault(); e.stopPropagation(); card.classList.remove('bx-blurred'); ov.remove(); };
+    row.append(' ', show);
+    ov.append(row);
+    card.append(ov);
+  }
+
+  function scan() {
+    for (const card of document.querySelectorAll(SEL)) {
+      if (seen.has(card)) continue;
+      const text = (card.innerText || '').slice(0, 500);
+      if (!text.trim()) continue;
+      seen.add(card);
+      if (card.closest('.bx-blurred')) continue;
+      const r = BX.matchText(text, db);
+      if (r) blur(card, r);
+    }
+  }
+
+  let t = null;
+  new MutationObserver(() => { clearTimeout(t); t = setTimeout(scan, 400); }).observe(document.documentElement, { childList: true, subtree: true });
+  scan();
+})();

@@ -1,0 +1,23 @@
+{
+ "_note": "Editable, as named_orgs_bds.json.",
+ "include_proposed": true,
+ "warn": [],
+ "support": [
+  {
+   "name": "AFL-CIO",
+   "domains": [
+    "aflcio.org"
+   ],
+   "reason": "Publishes the union boycott list",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "Union Label and Service Trades Department",
+   "domains": [
+    "unionlabel.org"
+   ],
+   "reason": "Union-made product directory",
+   "status": "proposed, 2026-11-08; Bryce to confirm"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+.temp/
+dist/
+jobs/logs/
+__pycache__/

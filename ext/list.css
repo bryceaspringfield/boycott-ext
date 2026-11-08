@@ -1,0 +1,5 @@
+body { font: 14px/1.4 system-ui, sans-serif; margin: 20px; max-width: 1100px; }
+table { border-collapse: collapse; width: 100%; margin-bottom: 20px; }
+th, td { border-bottom: 1px solid #ddd; padding: 4px 6px; text-align: left; vertical-align: top; }
+th { background: #f4f4f4; }
+#q { width: 360px; padding: 4px; }

@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+"""Load each built extension in headless Chromium and Firefox and check badges, banners, and blurs on local test pages.
+
+    python3 -I tests/test_ext.py OUTDIR
+
+A local HTTP proxy answers every host, so a test visits www.sodastream.com or a .il address without leaving the node.
+Prints one table row per check and exits 1 when a check fails.
+"""
+import asyncio
+import json
+import os
+import socket
+import sys
+import tempfile
+import threading
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+
+from playwright.async_api import async_playwright
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = sys.argv[1]
+os.makedirs(OUT, exist_ok=True)
+PORT = 8765
+# Playwright's Firefox needs GLIBCXX_3.4.26, newer than Rocky 8's /lib64/libstdc++.so.6; a folder linking a newer copy goes first.
+STDCXX = '/home/baspring/.cache/local_llm/stdcxx'
+
+CARDS = {
+    'bds': ['HP DeskJet 2755e Wireless Printer', 'Brother HL-L2350DW Laser Printer', 'SodaStream Terra Sparkling Water Maker',
+            'Medjool Dates 1 lb, Product of Israel', 'Boat motor, 25 hp outboard', 'Coca-Cola Classic, 12 pack',
+            'Gaza Cola, 24 cans', 'Puma Suede Classic sneakers'],
+    'labor': ['Vuse Alto Power Unit', 'Hilton Long Beach, 701 W Ocean Blvd', 'Hilton Boston Back Bay', 'T-Mobile prepaid SIM kit',
+              'Juul starter kit'],
+}
+EXPECT_BLUR = {'bds': {0, 2, 3, 5}, 'labor': {0, 1, 3}}
+# host, expected badge, expected banner
+SITES = {
+    'bds': [('www.sodastream.com', '!', True), ('www.gov.il', '!', True), ('news.example.co.il', '!', True),
+            ('www.democracynow.org', '✓', False), ('www.google.com', '!', False), ('www.example.com', '', False),
+            ('www.adl.org', '!', True), ('www.jvpaction.org', '✓', False), ('investor.chevron.com', '!', True)],
+    'labor': [('www.t-mobile.com', '!', True), ('www.example.com', '', False), ('www.gov.il', '', False)],
+}
+
+
+class H(BaseHTTPRequestHandler):
+    def do_GET(self):
+        host = (self.headers.get('Host') or '').split(':')[0]
+        path = self.path.split(host, 1)[-1] if '://' in self.path else self.path
+        if path.startswith('/shop'):
+            lst = path.split('/')[-1]
+            body = '<h1>Shop</h1>' + ''.join('<div class="product-card" id="c%d" style="width:300px;height:80px;border:1px solid #999;margin:6px">'
+                                             '<h3>%s</h3><p>$19.99</p></div>' % (i, t) for i, t in enumerate(CARDS[lst]))
+        else:
+            body = '<h1>%s</h1><p>Test page.</p>' % host
+        b = ('<!doctype html><html><head><meta charset="utf-8"><title>%s</title></head><body>%s</body></html>' % (host, body)).encode()
+        self.send_response(200)
+        self.send_header('Content-Type', 'text/html; charset=utf-8')
+        self.send_header('Content-Length', str(len(b)))
+        self.end_headers()
+        self.wfile.write(b)
+
+    def log_message(self, *a):
+        pass
+
+
+async def page_state(page):
+    return await page.evaluate('''() => ({
+        banner: !!document.querySelector('.bx-banner'),
+        blurred: [...document.querySelectorAll('.bx-blurred')].map(e => +e.id.slice(1)).filter(n => !isNaN(n)).sort((a,b)=>a-b)})''')
+
+
+rows = []
+
+
+def check(browser, lst, what, got, want):
+    ok = got == want
+    rows.append((browser, lst, what, json.dumps(got, ensure_ascii=False), json.dumps(want, ensure_ascii=False), 'ok' if ok else 'FAIL'))
+
+
+async def run_chrome(pw, lst):
+    ext = os.path.join(ROOT, 'dist', '%s-chrome' % lst)
+    ctx = await pw.chromium.launch_persistent_context(
+        tempfile.mkdtemp(prefix='bxc_'), headless=True, channel='chromium',
+        proxy={'server': 'http://127.0.0.1:%d' % PORT},
+        args=['--disable-extensions-except=' + ext, '--load-extension=' + ext])
+    sw = ctx.service_workers[0] if ctx.service_workers else await ctx.wait_for_event('serviceworker', timeout=20000)
+    page = await ctx.new_page()
+    for host, badge, banner in SITES[lst]:
+        await page.goto('http://%s/' % host)
+        await page.wait_for_timeout(1200)
+        st = await page_state(page)
+        b = await sw.evaluate('''async (h) => { const [t] = await chrome.tabs.query({url: 'http://' + h + '/*'});
+                                   return t ? chrome.action.getBadgeText({tabId: t.id}) : 'no tab'; }''', host)
+        check('chrome', lst, host + ' badge', b, badge)
+        check('chrome', lst, host + ' banner', st['banner'], banner)
+    await page.goto('http://shop.example.com/shop/' + lst)
+    await page.wait_for_timeout(1500)
+    st = await page_state(page)
+    check('chrome', lst, 'shop blur', st['blurred'], sorted(EXPECT_BLUR[lst]))
+    await page.screenshot(path=os.path.join(OUT, 'shop_%s_chrome.png' % lst), full_page=True)
+    await page.goto('http://www.sodastream.com/' if lst == 'bds' else 'http://www.t-mobile.com/')
+    await page.wait_for_timeout(1000)
+    await page.screenshot(path=os.path.join(OUT, 'banner_%s_chrome.png' % lst))
+    ext_id = sw.url.split('/')[2]
+    await page.goto('chrome-extension://%s/list.html' % ext_id)
+    await page.wait_for_timeout(800)
+    check('chrome', lst, 'list page rows > 10', await page.evaluate("document.querySelectorAll('tr').length > 10"), True)
+    await page.goto('chrome-extension://%s/popup.html' % ext_id)
+    await page.wait_for_timeout(800)
+    check('chrome', lst, 'popup title', await page.evaluate("document.getElementById('title').textContent.length > 0"), True)
+    await ctx.close()
+
+
+async def rdp_install(port, path):
+    """Install a temporary add-on through Firefox's remote debugging protocol (length-prefixed JSON packets)."""
+    r, w = await asyncio.open_connection('127.0.0.1', port)
+
+    async def recv():
+        n = b''
+        while not n.endswith(b':'):
+            n += await r.readexactly(1)
+        return json.loads(await r.readexactly(int(n[:-1])))
+
+    def send(o):
+        d = json.dumps(o).encode()
+        w.write(str(len(d)).encode() + b':' + d)
+
+    await recv()
+    send({'to': 'root', 'type': 'getRoot'})
+    root = await recv()
+    send({'to': root['addonsActor'], 'type': 'installTemporaryAddon', 'addonPath': path})
+    res = await recv()
+    w.close()
+    return res
+
+
+async def run_firefox(pw, lst):
+    ext = os.path.join(ROOT, 'dist', '%s-firefox' % lst)
+    s = socket.socket(); s.bind(('127.0.0.1', 0)); dport = s.getsockname()[1]; s.close()
+    ctx = await pw.firefox.launch_persistent_context(
+        tempfile.mkdtemp(prefix='bxf_'), headless=True, proxy={'server': 'http://127.0.0.1:%d' % PORT},
+        args=['-start-debugger-server', str(dport)],
+        env=dict(os.environ, LD_LIBRARY_PATH=STDCXX + ':' + os.environ.get('LD_LIBRARY_PATH', '')),
+        firefox_user_prefs={'devtools.debugger.remote-enabled': True, 'devtools.debugger.prompt-connection': False,
+                            'devtools.chrome.enabled': True, 'extensions.manifestV3.enabled': True,
+                            'network.proxy.allow_hijacking_localhost': True})
+    res = None
+    for _ in range(20):
+        try:
+            res = await rdp_install(dport, ext); break
+        except OSError:
+            await asyncio.sleep(0.5)
+    check('firefox', lst, 'install', 'addon' in (res or {}), True)
+    page = await ctx.new_page()
+    for host, badge, banner in SITES[lst]:
+        await page.goto('http://%s/' % host)
+        await page.wait_for_timeout(1500)
+        st = await page_state(page)
+        check('firefox', lst, host + ' banner', st['banner'], banner)
+    await page.goto('http://shop.example.com/shop/' + lst)
+    await page.wait_for_timeout(2000)
+    st = await page_state(page)
+    check('firefox', lst, 'shop blur', st['blurred'], sorted(EXPECT_BLUR[lst]))
+    await page.screenshot(path=os.path.join(OUT, 'shop_%s_firefox.png' % lst), full_page=True)
+    await ctx.close()
+
+
+async def main():
+    srv = ThreadingHTTPServer(('127.0.0.1', PORT), H)
+    srv.handle_error = lambda *a: None  # Firefox's own background HTTPS requests hit the proxy and drop
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    async with async_playwright() as pw:
+        for lst in ('bds', 'labor'):
+            for fn in [f for f in (run_chrome, run_firefox) if os.environ.get('BX_ONLY', f.__name__[4:]) == f.__name__[4:]]:
+                try:
+                    await fn(pw, lst)
+                except Exception as e:
+                    rows.append((fn.__name__[4:], lst, 'run', repr(e)[-1500:], '', 'FAIL'))
+    for r in rows:
+        print('\t'.join(r))
+    bad = sum(r[-1] == 'FAIL' for r in rows)
+    print('%d checks, %d failed' % (len(rows), bad))
+    sys.exit(1 if bad else 0)
+
+
+asyncio.run(main())

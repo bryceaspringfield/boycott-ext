@@ -1,0 +1,14 @@
+.bx-banner { position: fixed; top: 0; left: 0; right: 0; z-index: 2147483647; padding: 8px 40px 8px 12px; font: 14px/1.4 system-ui, sans-serif;
+  color: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.3); }
+.bx-banner a { color: #fff; text-decoration: underline; }
+.bx-banner.bx-target { background: #b00020; }
+.bx-banner.bx-warn { background: #8a4500; }
+.bx-close { position: absolute; right: 8px; top: 4px; background: none; border: 0; color: #fff; font-size: 20px; cursor: pointer; }
+.bx-blurred > :not(.bx-overlay) { filter: blur(7px) grayscale(.6); pointer-events: none; }
+.bx-overlay { position: absolute; inset: 0; z-index: 50; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  overflow: hidden; background: rgba(255,255,255,.6); color: #111; font: 12px/1.25 system-ui, sans-serif; text-align: center; padding: 4px; }
+.bx-ov-name { font-weight: 600; max-height: 2.5em; overflow: hidden; }
+.bx-ov-note { font-size: 11px; max-height: 2.5em; overflow: hidden; }
+.bx-ov-title { font-weight: 700; color: #b00020; }
+.bx-overlay a { color: #0645ad; }
+.bx-show { padding: 0 8px; border: 1px solid #555; border-radius: 4px; background: #fff; cursor: pointer; font: inherit; }
