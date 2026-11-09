@@ -105,6 +105,114 @@
    "status": "named by Bryce, 2026-11-08"
   },
   {
+   "name": "US Democratic Party",
+   "domains": [
+    "democrats.org"
+   ],
+   "reason": "Zionist organization",
+   "status": "named by Bryce, 2026-11-09"
+  },
+  {
+   "name": "US Republican Party",
+   "domains": [
+    "gop.com"
+   ],
+   "reason": "Zionist organization",
+   "status": "named by Bryce, 2026-11-09"
+  },
+  {
+   "name": "US Democratic Party (state, territorial, and national committees)",
+   "domains": [
+    "alaskademocrats.org",
+    "aldemocrats.org",
+    "arkdems.org",
+    "asdems.com",
+    "azdem.org",
+    "bluedogdems.com",
+    "cadem.org",
+    "coloradodems.org",
+    "ctdems.org",
+    "dccc.org",
+    "dcdemocraticparty.org",
+    "deldems.org",
+    "demconvention.com",
+    "demnpl.com",
+    "democratsabroad.org",
+    "democratvi.org",
+    "dfl.org",
+    "dpo.org",
+    "floridadems.org",
+    "georgiademocrat.org",
+    "hawaiidemocrats.org",
+    "idahodems.org",
+    "ildems.com",
+    "indems.org",
+    "iowademocrats.org",
+    "kansasdems.org",
+    "kydemocrats.org",
+    "louisianadems.org",
+    "mainedems.org",
+    "massdems.org",
+    "mddems.org",
+    "michigandems.com",
+    "mississippidemocrats.org",
+    "missouridemocrats.org",
+    "montanademocrats.org",
+    "ncdp.org",
+    "nebraskademocrats.org",
+    "newdemocratcoalition.house.gov",
+    "nhdp.org",
+    "njdems.org",
+    "nmdemocrats.org",
+    "nvdems.com",
+    "nydems.org",
+    "ohiodems.org",
+    "okdemocrats.org",
+    "padems.org",
+    "prdems.org",
+    "ridemocrats.org",
+    "scdp.org",
+    "sddp.org",
+    "texasdemocrats.org",
+    "tndp.org",
+    "utahdemocrats.org",
+    "vademocrats.org",
+    "vtdemocrats.org",
+    "wadems.org",
+    "wisdems.org",
+    "wvdemocrats.com",
+    "wyodems.org"
+   ],
+   "reason": "Zionist organization",
+   "status": "named by Bryce, 2026-11-09; sites from Wikidata (official website of each item part of the party), 2026-11-09"
+  },
+  {
+   "name": "US Republican Party (state, territorial, and national committees)",
+   "domains": [
+    "algop.org",
+    "arkansasgop.org",
+    "az.gop",
+    "cagop.org",
+    "gop.gov",
+    "gopconvention.com",
+    "gopguam.org",
+    "goppr.org",
+    "greenvillegop.com",
+    "ilgop.org",
+    "indgop.org",
+    "iowagop.org",
+    "migop.org",
+    "ndgop.org",
+    "pagop.org",
+    "tarrantgop.org",
+    "thehawaiirepublicanparty.com",
+    "vtgop.org",
+    "yrnf.com"
+   ],
+   "reason": "Zionist organization",
+   "status": "named by Bryce, 2026-11-09; sites from Wikidata (official website of each item part of the party), 2026-11-09"
+  },
+  {
    "name": "StandWithUs",
    "domains": [
     "standwithus.com"
@@ -355,7 +463,7 @@
     "palestinianyouthmovement.com"
    ],
    "reason": "Supports Palestinian liberation",
-   "status": "proposed, 2026-11-08; Bryce to confirm"
+   "status": "named by Bryce, 2026-11-09"
   },
   {
    "name": "Adalah Justice Project",
@@ -476,6 +584,112 @@
    ],
    "reason": "Human rights organization",
    "status": "proposed, 2026-11-09; Bryce to confirm"
+  },
+  {
+   "name": "Council on American-Islamic Relations (CAIR)",
+   "domains": [
+    "cair.com"
+   ],
+   "reason": "Muslim civil rights organization; supports BDS",
+   "status": "named by Bryce, 2026-11-09"
+  },
+  {
+   "name": "Sinn Féin",
+   "domains": [
+    "sinnfein.ie"
+   ],
+   "reason": "Irish political party",
+   "status": "added 2026-11-09 under Bryce's \"political parties internationally\"; endorses BDS"
+  },
+  {
+   "name": "People Before Profit",
+   "domains": [
+    "pbp.ie",
+    "peoplebeforeprofit.ie"
+   ],
+   "reason": "Irish political party",
+   "status": "added 2026-11-09 under Bryce's \"political parties internationally\"; endorses BDS"
+  },
+  {
+   "name": "Green Party of the United States",
+   "domains": [
+    "gp.org"
+   ],
+   "reason": "US political party",
+   "status": "added 2026-11-09 under Bryce's \"political parties internationally\"; endorses BDS"
+  },
+  {
+   "name": "Party for Socialism and Liberation",
+   "domains": [
+    "pslweb.org",
+    "liberationnews.org"
+   ],
+   "reason": "US political party",
+   "status": "added 2026-11-09 under Bryce's \"political parties internationally\"; endorses BDS"
+  },
+  {
+   "name": "Green Party of England and Wales",
+   "domains": [
+    "greenparty.org.uk"
+   ],
+   "reason": "UK political party",
+   "status": "added 2026-11-09 under Bryce's \"political parties internationally\"; endorses BDS"
+  },
+  {
+   "name": "Scottish Greens",
+   "domains": [
+    "greens.scot"
+   ],
+   "reason": "Scottish political party",
+   "status": "added 2026-11-09 under Bryce's \"political parties internationally\"; endorses BDS"
+  },
+  {
+   "name": "Workers Party of Britain",
+   "domains": [
+    "workerspartybritain.org"
+   ],
+   "reason": "UK political party",
+   "status": "added 2026-11-09 under Bryce's \"political parties internationally\"; endorses BDS"
+  },
+  {
+   "name": "African National Congress",
+   "domains": [
+    "anc1912.org.za"
+   ],
+   "reason": "South African political party",
+   "status": "added 2026-11-09 under Bryce's \"political parties internationally\"; endorses BDS"
+  },
+  {
+   "name": "Economic Freedom Fighters",
+   "domains": [
+    "effonline.org"
+   ],
+   "reason": "South African political party",
+   "status": "added 2026-11-09 under Bryce's \"political parties internationally\"; endorses BDS"
+  },
+  {
+   "name": "Podemos",
+   "domains": [
+    "podemos.info"
+   ],
+   "reason": "Spanish political party",
+   "status": "added 2026-11-09 under Bryce's \"political parties internationally\"; endorses BDS"
+  },
+  {
+   "name": "American Muslims for Palestine",
+   "domains": [
+    "ampalestine.org"
+   ],
+   "reason": "Palestine advocacy organization",
+   "status": "proposed, 2026-11-09; Bryce to confirm"
+  }
+ ],
+ "warn_patterns": [
+  {
+   "name": "US Democratic or Republican Party (state or local)",
+   "reason": "Zionist organization",
+   "pattern": "(^|\\.)[a-z0-9-]*(dems|democrats|democraticparty|demparty|gop|republicans|republicanparty)\\.(org|com|net|us|info)$|\\.gop$",
+   "status": "named by Bryce, 2026-11-09"
   }
  ]
 }

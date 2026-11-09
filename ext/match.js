@@ -28,7 +28,7 @@
   }
 
   // Settings: banner and blur switch both features on or off. Each optional kind (pressure, divest) names the setting which
-  // adds its banner and blur; a kind in db.config.gated_kinds (the full AFSC database) is matched only while its setting is on.
+  // adds its banner and blur; a kind in db.config.gated_kinds (AFSC's full divestment database) is matched only while its setting is on.
   BX.defaults = db => Object.assign({ banner: true, blur: true, search: true, search_hide: false }, ...(db.config.options || []).map(o => ({ [o.key]: false })));
   BX.settings = db => new Promise(res => api.storage.local.get(BX.defaults(db), res));
   BX.kindOn = (kind, db, st) => !(kind in (db.config.gated_kinds || {})) || !!st[db.config.gated_kinds[kind]];
@@ -42,6 +42,7 @@
     let o = hit(db.orgs.support || []); if (o) return { level: 'support', item: o, host };
     o = hit(db.entries); if (o) return { level: 'target', item: o, host };
     o = hit(db.orgs.warn || []); if (o) return { level: 'warn', item: o, host };
+    o = (db.orgs.warn_patterns || []).find(p => new RegExp(p.pattern).test(host)); if (o) return { level: 'warn', item: o, host };
     if (db.config.warn_il && /\.il$/.test(host)) return { level: 'warn', item: db.config.il_item, host };
     return null;
   };
@@ -50,6 +51,9 @@
   BX.label = (c, db) => c.level === 'target' ? db.kind_labels[c.item.kind] || db.labels.target : db.labels[c.level];
   // A listed company's banner is red for a kind in red_kinds and yellow ("caution") for the rest; named orgs and .il sites stay orange.
   BX.tone = (c, db) => c.level !== 'target' ? c.level : db.config.red_kinds.includes(c.item.kind) ? 'target' : 'caution';
+  // On a site a listed company owns under another name (GitHub, of Microsoft): "GitHub is owned by Microsoft."
+  BX.ownedNote = c => { const o = (c.item && c.item.owned_sites) || {}; const d = Object.keys(o).find(d => BX.hostMatches(c.host, d));
+    return d ? o[d] + ' is owned by ' + c.item.owner + '.' : ''; };
   BX.wantsBanner = (c, db, st) => c.level === 'warn' || (c.level === 'target' && BX.kindActs(c.item.kind, 'banner_kinds', db, st));
 
   BX.matchText = (text, db, st) => {

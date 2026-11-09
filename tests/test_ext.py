@@ -42,7 +42,7 @@ SITES_OPT = {'bds': [('github.com', '!', True), ('www.google.com', '!', True)], 
 SITES = {
     'bds': [('www.sodastream.com', '!', True), ('www.gov.il', '!', True), ('news.example.co.il', '!', True),
             ('www.democracynow.org', '✓', False), ('www.google.com', '!', False), ('www.example.com', '', False),
-            ('www.adl.org', '!', True), ('www.jvpaction.org', '✓', False), ('investor.chevron.com', '!', True),
+            ('www.adl.org', '!', True), ('cookcountydems.org', '!', True), ('www.gopro.com', '', False), ('www.jvpaction.org', '✓', False), ('investor.chevron.com', '!', True),
             ('github.com', '!', False), ('www.microsoft.com', '!', False), ('www.xbox.com', '!', True)],
     'labor': [('www.t-mobile.com', '!', True), ('www.example.com', '', False), ('www.gov.il', '', False)],
 }
@@ -52,6 +52,9 @@ TONES = {'www.sodastream.com': 'bx-target', 'www.gov.il': 'bx-warn', 'github.com
 
 # Search results: the result's class, for a boycott target, a supportive site, and an unlisted site.
 SEARCH_EXPECT = ['bx-res bx-res-target', 'bx-res bx-res-support', '']
+
+# Banners showing the BDS graphic: priority, organic, and pressure targets (github.com is a Microsoft site).
+IMAGE_HOSTS = {'www.sodastream.com', 'github.com'}
 
 
 class H(BaseHTTPRequestHandler):
@@ -120,7 +123,7 @@ async def run_chrome(pw, lst):
             check('chrome', lst, host + ' banner' + tag, st['banner'], banner)
             if banner and host in TONES:
                 check('chrome', lst, host + ' banner color' + tag, st['tone'], TONES[host])
-                check('chrome', lst, host + ' banner image' + tag, st['img'], lst == 'bds' and TONES[host] == 'bx-target')
+                check('chrome', lst, host + ' banner image' + tag, st['img'], host in IMAGE_HOSTS)
 
     await sites(SITES[lst], '')
     await page.goto('http://shop.example.com/shop/' + lst)
@@ -151,6 +154,7 @@ async def run_chrome(pw, lst):
     await page.goto('chrome-extension://%s/popup.html' % ext_id)
     await page.wait_for_timeout(800)
     check('chrome', lst, 'popup title', await page.evaluate("document.getElementById('title').textContent.length > 0"), True)
+    check('chrome', lst, 'popup join and donate links', await page.evaluate("document.querySelectorAll('#give a').length"), 3 if lst == 'bds' else 7)
     check('chrome', lst, 'popup options', await page.evaluate("document.querySelectorAll('input[type=checkbox]').length"),
           4 + len(OPTIONS[lst]))
     await page.screenshot(path=os.path.join(OUT, 'popup_%s_chrome.png' % lst))
@@ -206,7 +210,7 @@ async def run_firefox(pw, lst):
         check('firefox', lst, host + ' banner', st['banner'], banner)
         if banner and host in TONES:
             check('firefox', lst, host + ' banner color', st['tone'], TONES[host])
-            check('firefox', lst, host + ' banner image', st['img'], lst == 'bds' and TONES[host] == 'bx-target')
+            check('firefox', lst, host + ' banner image', st['img'], host in IMAGE_HOSTS)
     if lst == 'bds':
         check('firefox', lst, 'search results', await search_state(page), SEARCH_EXPECT)
     await page.goto('http://shop.example.com/shop/' + lst)

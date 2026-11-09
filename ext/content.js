@@ -11,7 +11,7 @@
     const bar = el('div', 'bx-banner bx-' + BX.tone(c, db));
     const it = c.item;
     const ri = db.config.red_image;
-    if (ri && BX.tone(c, db) === 'target') {
+    if (ri && c.level === 'target' && db.config.image_kinds.includes(it.kind)) {
       const im = el('img', 'bx-img');
       im.alt = ri.alt; im.title = ri.alt + '. Click to enlarge.';
       im.onclick = () => im.classList.toggle('bx-big');
@@ -19,6 +19,7 @@
       bar.append(im);
     }
     bar.append(el('strong', null, BX.label(c, db) + ': ' + it.name + '. '));
+    if (BX.ownedNote(c)) bar.append(el('span', null, BX.ownedNote(c) + ' '));
     if (it.reason || it.note) bar.append(el('span', null, (it.reason || it.note) + ' '));
     if (it.source_url) bar.append(link(it.source_url, 'Source' + (it.source_date ? ' (' + it.source_date + ')' : '')));
     if ((it.alternatives || []).length) {
@@ -62,7 +63,7 @@
       const tone = c.level === 'support' ? 'support' : BX.tone(c, db);
       res.classList.add('bx-res', 'bx-res-' + tone);
       if (tone !== 'support' && st.search_hide) { res.classList.add('bx-res-hidden'); continue; }
-      const lab = el('div', 'bx-res-label bx-' + tone, (tone === 'support' ? '✓ ' : '') + BX.label(c, db) + (c.item.name && tone !== 'support' ? ': ' + c.item.name : ''));
+      const lab = el('div', 'bx-res-label bx-' + tone, (tone === 'support' ? '✓ ' : '') + BX.label(c, db) + (c.item.name && tone !== 'support' ? ': ' + c.item.name : '') + (BX.ownedNote(c) ? '. ' + BX.ownedNote(c) : ''));
       if (c.item.source_url) { lab.append(' '); lab.append(link(c.item.source_url, 'Source')); }
       res.prepend(lab);
     }

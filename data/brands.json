@@ -193,7 +193,15 @@
       "name": "Linux",
       "url": "https://ubuntu.com"
      }
-    ]
+    ],
+    "owner": "Microsoft",
+    "owned_sites": {
+     "github.com": "GitHub",
+     "linkedin.com": "LinkedIn",
+     "bing.com": "Bing",
+     "skype.com": "Skype",
+     "msn.com": "MSN"
+    }
    }
   },
   "Carrefour": {

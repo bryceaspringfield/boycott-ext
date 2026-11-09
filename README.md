@@ -4,13 +4,14 @@ Two browser extensions built from one codebase, for Firefox (first) and Chrome:
 
 | Extension | Lists | Source pages |
 |---|---|---|
-| BDS Boycott Helper | BDS consumer boycott, grassroots (organic) boycott, and pressure targets; the BDS divestment shortlist; AFSC's full company database (off by default); named organizations and outlets; every `.il` site | https://bdsmovement.net/Guide-to-BDS-Boycott, https://investigate.afsc.org/divest, https://investigate.afsc.org/all-companies, `data/named_orgs_bds.json` |
+| BDS Boycott Helper | BDS consumer boycott, grassroots (organic) boycott, and pressure targets; the BDS divestment shortlist; AFSC's full divestment database (off by default); named organizations and outlets; every `.il` site | https://bdsmovement.net/Guide-to-BDS-Boycott, https://investigate.afsc.org/divest, https://investigate.afsc.org/all-companies, `data/named_orgs_bds.json` |
 | Union Boycott Helper | The AFL-CIO boycott list | https://aflcio.org/boycott |
 
 What each extension does, with every match computed in the browser and no request sent anywhere:
 
 - **Badge.** A `!` on the toolbar icon on a listed company's site, a named organization or outlet, or any `.il` site; a checkmark on a supportive site.
-- **Banner.** A dismissible bar on consumer and grassroots boycott targets and on named organizations, with the entry's source link, source date, and alternatives. By default, pressure and divestment targets get the badge and the popup entry only; two popup options add their banner and blur, and a third adds AFSC's full company database.
+- **Banner.** A dismissible bar with the entry's source link, source date, and alternatives: red on priority and grassroots boycott targets, with BDS's target graphic; yellow on pressure and divestment targets, which get a banner and blur only when their popup option is on; orange on named organizations and `.il` sites. A third option adds AFSC's full divestment database.
+- **Search results.** On nine search engines, a result linking to a site which gets a banner is crossed out and labeled, or hidden when the user asks; a supportive site gets a green label.
 - **Blur.** Product cards on shopping and travel pages (Amazon, Walmart, Target, eBay, Best Buy, Booking, Expedia, Airbnb, and any page marking products with schema.org) naming a consumer or grassroots boycott brand are blurred, with the reason, the source, an alternative, and a Show button.
 - **Origin rule.** An entry limited to one country of manufacture (the AFL-CIO's Nabisco snacks made in Mexico) blurs a product unless the card, or the product page, states another country; a product stating no origin is blurred, with a note that the page does not say where it was made.
 - **Popup and list page.** The current site's standing and settings; the full list with a source link and date on every row.

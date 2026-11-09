@@ -38,21 +38,27 @@ LISTS = {
         'title': 'BDS Boycott Helper',
         'description': 'Flags BDS boycott, pressure, and divestment targets, named organizations, and .il sites, and suggests alternatives. All matching runs in the browser.',
         'sources': [('bds', 'BDS movement, Guide to BDS Boycott'), ('afsc', 'AFSC Investigate, BDS divestment shortlist'),
-                    ('afsc_all', 'AFSC Investigate, full company database')],
+                    ('afsc_all', 'AFSC Investigate, full divestment database')],
         'orgs': 'named_orgs_bds.json',
         'kind_labels': {'boycott': 'BDS consumer boycott target', 'organic': 'BDS-supported grassroots boycott',
                         'pressure': 'BDS pressure target', 'divest': 'BDS divestment target (AFSC)',
-                        'divest_db': 'In AFSC\'s company database'},
+                        'divest_db': 'AFSC divestment database'},
         # Popup options, off by default: each adds the banner and blur to a kind, or (gated) matches the kind at all.
-        'options': [('pressure', 'Also banner and blur pressure targets (e.g., Google, Amazon, GitHub)'),
+        'options': [('pressure', 'Also banner and blur pressure targets'),
                     ('divest', 'Also banner and blur divestment targets'),
-                    ('divest_db', 'Include AFSC\'s full company database ({n_divest_db} more companies)')],
+                    ('divest_db', 'Include AFSC\'s full divestment database ({n_divest_db} more companies)')],
         'optional_kinds': {'pressure': 'pressure', 'divest': 'divest', 'divest_db': 'divest'},
         'gated_kinds': {'divest_db': 'divest_db'},
         'banner_kinds': ['boycott', 'organic'],
         # Red banners for the priority consumer and grassroots (organic) boycotts; pressure and divestment targets get yellow ones (2026-11-09).
         'red_kinds': ['boycott', 'organic'],
         # A copy of BDS's target graphic, shown on every red banner; downloaded 2026-11-09 from the source below.
+        # The graphic shows the priority, organic, and pressure targets, so their banners show it (2026-11-09).
+        'image_kinds': ['boycott', 'organic', 'pressure'],
+        # Small text at the popup's foot (2026-11-09): joining DSA, and funds to give to.
+        'give': [('Join DSA', 'https://dsausa.org/join'), ('Palestine Children\'s Relief Fund', 'https://www.pcrf.net/donate'),
+                 ('UNRWA', 'https://www.unrwausa.org/donate')],
+        'give_tail': '.',
         'red_image': {'file': 'bds_targets.png', 'alt': 'BDS boycott targets, September 2025',
                       'source_url': 'https://bdsmovement.net/sites/default/files/inline-images/September%202025%20%281%29.png'},
         'blur_kinds': ['boycott', 'organic'],
@@ -70,9 +76,15 @@ LISTS = {
         'banner_kinds': ['labor'],
         'red_kinds': ['labor'],
         'red_image': None,
+        # Labor gifts go straight to unions, reform caucuses, and strike funds (2026-11-09).
+        'give': [('Join DSA', 'https://dsausa.org/join'), ('DSA Labor', 'https://act.dsausa.org/donate/strike_solidarity_fund_2022/'), ('UAW', 'https://uaw.org/'),
+                 ('UE', 'https://www.ueunion.org/'), ('SBWU', 'https://www.paypal.com/ncp/payment/5AFGEN89WKKCN'),
+                 ('ALU', 'https://secure.actblue.com/donate/alu-emailbutton'), ('TDU', 'https://www.tdu.org/donate')],
+        'give_tail': ', or local strike funds.',
+        'image_kinds': [],
         'blur_kinds': ['labor'],
         'warn_il': False,
-        'colors': ('#1d3c78', '#ffffff', '#1d3c78', '#f2b705'),
+        'colors': ('#000000', '#ffffff', '#000000', '#d40000'),
     },
 }
 LABELS = {'target': 'Listed company', 'warn': 'Warning', 'support': 'Supportive site'}
@@ -126,7 +138,8 @@ def entries_for(key, cfg, brands):
             if b and b.get('pressure_split'):
                 ps = b['pressure_split']
                 out.append(dict(e, kind='pressure', name=ps['name'], short=ps['name'], domains=ps['domains'], brands=ps['brands'],
-                                alternatives=ps.get('alternatives', []), note=''))
+                                alternatives=ps.get('alternatives', []), note='', owner=ps.get('owner', ''),
+                                owned_sites=ps.get('owned_sites', {})))
             if b and b.get('short'):
                 e['short'] = b['short']
             if b and b.get('note'):
@@ -136,7 +149,7 @@ def entries_for(key, cfg, brands):
 
 
 def png(size, colors, kind):
-    """A square icon: for BDS, three stripes and a triangle at the hoist; for labor, a disc on a field."""
+    """A square icon of three stripes and a triangle at the hoist, for BDS; the union icon is ext/img/labor_<size>.png."""
     c = [tuple(int(h[i:i + 2], 16) for i in (1, 3, 5)) for h in colors]
     rows = []
     for y in range(size):
@@ -147,8 +160,7 @@ def png(size, colors, kind):
                 if x < (size / 2) * (1 - abs(2 * y / size - 1)):
                     px = c[3]
             else:
-                r = ((x - size / 2 + .5) ** 2 + (y - size / 2 + .5) ** 2) ** .5
-                px = c[3] if r < size * .3 else c[0]
+                px = c[3] if x + y < size - 1 else c[0]  # unused: the union extension ships ext/img/labor_<size>.png
             row += bytes(px) + b'\xff'
         rows.append(bytes(row))
     raw = zlib.compress(b''.join(rows), 9)
@@ -194,9 +206,9 @@ def main():
             'list': key, 'title': cfg['title'], 'generated': generated,
             'sources': [{'name': n, 'url': s['url'], 'fetched': s['fetched']} for (k, n), s in zip(cfg['sources'], srcs)],
             'entries': entries_for(key, cfg, brands_all.get(key, {})),
-            'orgs': {'warn': keep(orgs['warn']), 'support': keep(orgs['support'])},
+            'orgs': {'warn': keep(orgs['warn']), 'support': keep(orgs['support']), 'warn_patterns': orgs.get('warn_patterns', [])},
             'labels': LABELS, 'kind_labels': cfg['kind_labels'],
-            'config': {'warn_il': cfg['warn_il'], 'il_item': IL_ITEM, 'banner_kinds': cfg['banner_kinds'], 'red_kinds': cfg['red_kinds'], 'red_image': cfg['red_image'],
+            'config': {'warn_il': cfg['warn_il'], 'il_item': IL_ITEM, 'banner_kinds': cfg['banner_kinds'], 'red_kinds': cfg['red_kinds'], 'red_image': cfg['red_image'], 'image_kinds': cfg['image_kinds'], 'give': cfg['give'], 'give_tail': cfg['give_tail'],
                        'blur_kinds': cfg['blur_kinds'], 'card_selectors': CARD_SELECTORS,
                        'product_page_selectors': PRODUCT_PAGE_SELECTORS, 'optional_kinds': cfg['optional_kinds'],
                        'gated_kinds': cfg['gated_kinds']},
@@ -212,7 +224,11 @@ def main():
             if cfg['red_image']:
                 shutil.copy(os.path.join(ROOT, 'ext', 'img', cfg['red_image']['file']), out)
             for s in (16, 32, 48, 128):
-                open(os.path.join(out, 'icons', '%d.png' % s), 'wb').write(png(s, cfg['colors'], key))
+                ico = os.path.join(ROOT, 'ext', 'img', '%s_%d.png' % (key, s))  # a drawn icon where one exists
+                if os.path.exists(ico):
+                    shutil.copy(ico, os.path.join(out, 'icons', '%d.png' % s))
+                else:
+                    open(os.path.join(out, 'icons', '%d.png' % s), 'wb').write(png(s, cfg['colors'], key))
             json.dump(db, open(os.path.join(out, 'db.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
             json.dump(manifest(key, cfg, browser, version), open(os.path.join(out, 'manifest.json'), 'w'), indent=1)
             z = os.path.join(DIST, '%s-%s-%s.%s' % (key, browser, version, 'xpi' if browser == 'firefox' else 'zip'))
