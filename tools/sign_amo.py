@@ -64,15 +64,16 @@ def upload(xpi):
 def sign(xpi):
     man = json.loads(zipfile.ZipFile(xpi).read('manifest.json'))
     guid = man['browser_specific_settings']['gecko']['id']
-    u = upload(xpi)
     req = urllib.request.Request(API + '/addons/addon/%s/' % guid, headers={'Authorization': 'JWT ' + jwt()})
     try:
-        urllib.request.urlopen(req, timeout=60)
-        v = call('POST', '/addons/addon/%s/versions/' % guid, {'upload': u})
+        a = json.load(urllib.request.urlopen(req, timeout=60))
+        v = a.get('latest_unlisted_version') or {}
+        if v.get('version') != man['version']:  # a version already uploaded is fetched, since Mozilla refuses it twice
+            v = call('POST', '/addons/addon/%s/versions/' % guid, {'upload': upload(xpi)})
     except urllib.error.HTTPError as e:
         if e.code != 404:
             raise
-        v = call('PUT', '/addons/addon/%s/' % guid, {'version': {'upload': u}})['latest_unlisted_version']
+        v = call('PUT', '/addons/addon/%s/' % guid, {'version': {'upload': upload(xpi)}})['latest_unlisted_version']
     for _ in range(120):  # signing an unlisted version is automatic, usually within minutes
         f = v.get('file') or {}
         if f.get('status') == 'public' and f.get('url'):
