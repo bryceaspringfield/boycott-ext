@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Find the official website of each AFSC company and cache it in data/company_domains.json.
+"""Find the official website of each AFSC company and cache it in 10_lists/output/company_domains.json.
 
-    python3 -I scraper/enrich_domains.py
+    python3 -I 10_lists/code/enrich_domains.py
 
 For each company not yet cached: read its stock tickers from its AFSC page (one request every 2 s), then ask Wikidata for the
 official website (P856) of the item listing that ticker (P414 qualifier P249); a company with no ticker match is searched by
-name, and a result is kept only when its description names a business. data/brands.json overrides any domain found here.
+name, and a result is kept only when its description names a business. 00_common/input/brands.json overrides any domain found here.
 """
 import html
 import json
@@ -16,8 +16,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, 'data')
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DATA = os.path.join(ROOT, '10_lists', 'output')
 CACHE = os.path.join(DATA, 'company_domains.json')
 UA = 'boycott-ext/0.1 (list refresh; private research)'
 BUSINESS = re.compile(r'compan|corporat|manufactur|bank|group|firm|conglomerate|contractor|retail|provider|insur|holding|'

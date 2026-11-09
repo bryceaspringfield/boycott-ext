@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Load each built extension in headless Chromium and Firefox and check badges, banners, and blurs on local test pages.
 
-    python3 -I tests/test_ext.py OUTDIR
+    python3 -I 20_extension/code/test_ext.py OUTDIR
 
 A local HTTP proxy answers every host, so a test visits www.sodastream.com or a .il address without leaving the node.
 Prints one table row per check and exits 1 when a check fails.
@@ -17,7 +17,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 from playwright.async_api import async_playwright
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = sys.argv[1]
 os.makedirs(OUT, exist_ok=True)
 PORT = 8765
@@ -105,7 +105,7 @@ def check(browser, lst, what, got, want):
 
 
 async def run_chrome(pw, lst):
-    ext = os.path.join(ROOT, 'dist', '%s-chrome' % lst)
+    ext = os.path.join(ROOT, '20_extension', 'output', '%s-chrome' % lst)
     ctx = await pw.chromium.launch_persistent_context(
         tempfile.mkdtemp(prefix='bxc_'), headless=True, channel='chromium',
         proxy={'server': 'http://127.0.0.1:%d' % PORT},
@@ -185,7 +185,7 @@ async def rdp_install(port, path):
 
 
 async def run_firefox(pw, lst):
-    ext = os.path.join(ROOT, 'dist', '%s-firefox' % lst)
+    ext = os.path.join(ROOT, '20_extension', 'output', '%s-firefox' % lst)
     s = socket.socket(); s.bind(('127.0.0.1', 0)); dport = s.getsockname()[1]; s.close()
     ctx = await pw.firefox.launch_persistent_context(
         tempfile.mkdtemp(prefix='bxf_'), headless=True, proxy={'server': 'http://127.0.0.1:%d' % PORT},

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Fetch the three source lists and write data/source_<name>.json, each entry with its source URL and the date fetched.
+"""Fetch the three source lists and write 10_lists/output/source_<name>.json, each entry with its source URL and the date fetched.
 
-    python3 -I scraper/refresh.py [--from-dir DIR]     (--from-dir parses saved HTML files instead of fetching)
+    python3 -I 10_lists/code/refresh.py [--from-dir DIR]     (--from-dir parses saved HTML files instead of fetching)
 
 A parse returning under half the entries of the previous file keeps the previous file and exits 2, since a changed page
 layout would otherwise empty a list in the shipped extensions.
@@ -15,8 +15,8 @@ import sys
 import time
 import urllib.request
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, 'data')
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DATA = os.path.join(ROOT, '10_lists', 'output')
 UA = 'Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0'
 SOURCES = {
     'bds': 'https://bdsmovement.net/Guide-to-BDS-Boycott',

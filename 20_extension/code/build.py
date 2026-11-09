@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Build the two extensions for Firefox and Chrome from ext/ and data/.
+"""Build the two extensions for Firefox and Chrome from 20_extension/code/ext/, 00_common/input/, and 10_lists/output/.
 
-    python3 -I build.py        writes dist/<list>-<browser>/ and dist/<list>-<browser>-<version>.zip
+    python3 -I 20_extension/code/build.py   writes 20_extension/output/<list>-<browser>/ and 20_extension/output/<list>-<browser>-<version>.zip
 
 The version is the date of the lists (YYYY.M.D), so each daily refresh which changes a list yields a new version.
 """
@@ -15,9 +15,10 @@ import sys
 import zipfile
 import zlib
 
-ROOT = os.path.dirname(os.path.abspath(__file__))
-DATA = os.path.join(ROOT, 'data')
-DIST = os.path.join(ROOT, 'dist')
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DATA = os.path.join(ROOT, '10_lists', 'output')  # the fetched lists
+INP = os.path.join(ROOT, '00_common', 'input')  # the hand-edited files
+DIST = os.path.join(ROOT, '20_extension', 'output')
 EXT_FILES = ['match.js', 'background.js', 'content.js', 'content.css', 'popup.html', 'popup.js', 'popup.css',
              'list.html', 'list.js', 'list.css']
 
@@ -193,14 +194,14 @@ def manifest(key, cfg, browser, version):
 
 
 def main():
-    brands_all = json.load(open(os.path.join(DATA, 'brands.json')))
+    brands_all = json.load(open(os.path.join(INP, 'brands.json')))
     built = []
     for key, cfg in LISTS.items():
         srcs = [json.load(open(os.path.join(DATA, 'source_%s.json' % s))) for s, _ in cfg['sources']]
         generated = max(s['fetched'] for s in srcs)
         d = dt.date.fromisoformat(generated)
         version = '%d.%d.%d' % (d.year, d.month, d.day)
-        orgs = json.load(open(os.path.join(DATA, cfg['orgs'])))
+        orgs = json.load(open(os.path.join(INP, cfg['orgs'])))
         keep = lambda rows: [r for r in rows if orgs.get('include_proposed', True) or not r['status'].startswith('proposed')]
         db = {
             'list': key, 'title': cfg['title'], 'generated': generated,
@@ -220,11 +221,11 @@ def main():
             shutil.rmtree(out, ignore_errors=True)
             os.makedirs(os.path.join(out, 'icons'))
             for f in EXT_FILES:
-                shutil.copy(os.path.join(ROOT, 'ext', f), out)
+                shutil.copy(os.path.join(ROOT, '20_extension', 'code', 'ext', f), out)
             if cfg['red_image']:
-                shutil.copy(os.path.join(ROOT, 'ext', 'img', cfg['red_image']['file']), out)
+                shutil.copy(os.path.join(ROOT, '20_extension', 'code', 'ext', 'img', cfg['red_image']['file']), out)
             for s in (16, 32, 48, 128):
-                ico = os.path.join(ROOT, 'ext', 'img', '%s_%d.png' % (key, s))  # a drawn icon where one exists
+                ico = os.path.join(ROOT, '20_extension', 'code', 'ext', 'img', '%s_%d.png' % (key, s))  # a drawn icon where one exists
                 if os.path.exists(ico):
                     shutil.copy(ico, os.path.join(out, 'icons', '%d.png' % s))
                 else:

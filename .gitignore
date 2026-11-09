@@ -1,4 +1,4 @@
 .temp/
-dist/
-jobs/logs/
+20_extension/output/
+99_overall/output/logs/
 __pycache__/

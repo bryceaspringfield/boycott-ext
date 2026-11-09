@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Have Mozilla sign each Firefox package as an unlisted add-on (signed, never shown in the add-on store), through the AMO API v5.
 
-    python3 -I tools/sign_amo.py dist/bds-firefox-2026.11.8.xpi [dist/labor-firefox-2026.11.8.xpi ...]
+    python3 -I 20_extension/code/sign_amo.py 20_extension/output/bds-firefox-2026.11.8.xpi [20_extension/output/labor-firefox-2026.11.8.xpi ...]
 
 Reads the API key from ~/.config/amo_api.json ({"issuer": "user:...", "secret": "..."}, mode 600; made at
 https://addons.mozilla.org/developers/addon/api/key/). Writes each signed file beside its input as <name>-signed.xpi.
