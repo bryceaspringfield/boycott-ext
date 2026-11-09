@@ -12,7 +12,7 @@ What each extension does, with every match computed in the browser and no reques
 - **Badge.** A `!` on the toolbar icon on a listed company's site, a named organization or outlet, or any `.il` site; a checkmark on a supportive site.
 - **Banner.** A dismissible bar on consumer and grassroots boycott targets and on named organizations, with the entry's source link, source date, and alternatives. By default, pressure and divestment targets get the badge and the popup entry only; two popup options add their banner and blur, and a third adds AFSC's full company database.
 - **Blur.** Product cards on shopping and travel pages (Amazon, Walmart, Target, eBay, Best Buy, Booking, Expedia, Airbnb, and any page marking products with schema.org) naming a consumer or grassroots boycott brand are blurred, with the reason, the source, an alternative, and a Show button.
-- **Origin rule.** An entry limited to one country of manufacture (the AFL-CIO's Nabisco snacks made in Mexico) blurs a product only when the card, or the product page, states that country; a product stating no origin gets a small "check the label" tag, or a blur when the user turns that option on.
+- **Origin rule.** An entry limited to one country of manufacture (the AFL-CIO's Nabisco snacks made in Mexico) blurs a product unless the card, or the product page, states another country; a product stating no origin is blurred, with a note that the page does not say where it was made.
 - **Popup and list page.** The current site's standing and settings; the full list with a source link and date on every row.
 
 ## Files

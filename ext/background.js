@@ -32,9 +32,13 @@ const updateAll = () => BX.api.tabs.query({}, ts => ts.forEach(t => update(t.id,
 BX.api.runtime.onInstalled.addListener(updateAll);
 BX.api.storage.onChanged.addListener(updateAll);
 
-let raw = null;
+let raw = null, img = null;
+const imgUrl = () => BX.rawDb().then(db => db.config.red_image ? fetch(BX.api.runtime.getURL(db.config.red_image.file))
+  .then(r => r.arrayBuffer()).then(b => { const u = new Uint8Array(b); let s = '';
+    for (let i = 0; i < u.length; i += 32768) s += String.fromCharCode.apply(null, u.subarray(i, i + 32768));
+    return 'data:image/png;base64,' + btoa(s); }) : null);
 BX.api.runtime.onMessage.addListener((msg, sender, reply) => {
-  if (!msg || msg.type !== 'bx-db') return;
-  (raw || (raw = BX.rawDb())).then(reply);
-  return true;
+  if (msg && msg.type === 'bx-db') { (raw || (raw = BX.rawDb())).then(reply); return true; }
+  // The banner's image goes to the page as a data URL, since a file listed as web-accessible lets any page detect the extension.
+  if (msg && msg.type === 'bx-img') { (img || (img = imgUrl())).then(reply); return true; }
 });

@@ -294,6 +294,38 @@
    "status": "named by Bryce, 2026-11-08"
   },
   {
+   "name": "Amnesty International",
+   "domains": [
+    "amnesty.org",
+    "amnestyusa.org",
+    "amnesty.org.uk",
+    "amnesty.ca"
+   ],
+   "reason": "Human rights organization; found Israel commits apartheid and genocide",
+   "status": "named by Bryce, 2026-11-09"
+  },
+  {
+   "name": "Human Rights Watch",
+   "domains": [
+    "hrw.org"
+   ],
+   "reason": "Human rights organization; found Israel commits apartheid",
+   "status": "named by Bryce, 2026-11-09"
+  },
+  {
+   "name": "United Nations",
+   "domains": [
+    "un.org",
+    "ohchr.org",
+    "unrwa.org",
+    "ochaopt.org",
+    "unocha.org",
+    "icj-cij.org"
+   ],
+   "reason": "UN bodies, including its human rights office, UNRWA, OCHA, and the International Court of Justice",
+   "status": "named by Bryce, 2026-11-09"
+  },
+  {
    "name": "BDS Movement",
    "domains": [
     "bdsmovement.net"
@@ -388,6 +420,62 @@
    ],
    "reason": "News outlet",
    "status": "proposed, 2026-11-08; Bryce to confirm"
+  },
+  {
+   "name": "B'Tselem",
+   "domains": [
+    "btselem.org"
+   ],
+   "reason": "Israeli human rights organization",
+   "status": "proposed, 2026-11-09; Bryce to confirm"
+  },
+  {
+   "name": "Breaking the Silence",
+   "domains": [
+    "breakingthesilence.org.il"
+   ],
+   "reason": "Israeli veterans against the occupation",
+   "status": "proposed, 2026-11-09; Bryce to confirm"
+  },
+  {
+   "name": "Palestinian Centre for Human Rights",
+   "domains": [
+    "pchrgaza.org"
+   ],
+   "reason": "Palestinian human rights organization",
+   "status": "proposed, 2026-11-09; Bryce to confirm"
+  },
+  {
+   "name": "Al Mezan",
+   "domains": [
+    "mezan.org"
+   ],
+   "reason": "Palestinian human rights organization",
+   "status": "proposed, 2026-11-09; Bryce to confirm"
+  },
+  {
+   "name": "Medical Aid for Palestinians",
+   "domains": [
+    "map.org.uk"
+   ],
+   "reason": "Medical aid charity",
+   "status": "proposed, 2026-11-09; Bryce to confirm"
+  },
+  {
+   "name": "Center for Constitutional Rights",
+   "domains": [
+    "ccrjustice.org"
+   ],
+   "reason": "Legal advocacy for Palestinian rights",
+   "status": "proposed, 2026-11-09; Bryce to confirm"
+  },
+  {
+   "name": "DAWN",
+   "domains": [
+    "dawnmena.org"
+   ],
+   "reason": "Human rights organization",
+   "status": "proposed, 2026-11-09; Bryce to confirm"
   }
  ]
 }

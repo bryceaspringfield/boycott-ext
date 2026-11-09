@@ -29,7 +29,7 @@
 
   // Settings: banner and blur switch both features on or off. Each optional kind (pressure, divest) names the setting which
   // adds its banner and blur; a kind in db.config.gated_kinds (the full AFSC database) is matched only while its setting is on.
-  BX.defaults = db => Object.assign({ banner: true, blur: true }, ...(db.config.options || []).map(o => ({ [o.key]: false })));
+  BX.defaults = db => Object.assign({ banner: true, blur: true, search: true, search_hide: false }, ...(db.config.options || []).map(o => ({ [o.key]: false })));
   BX.settings = db => new Promise(res => api.storage.local.get(BX.defaults(db), res));
   BX.kindOn = (kind, db, st) => !(kind in (db.config.gated_kinds || {})) || !!st[db.config.gated_kinds[kind]];
   BX.kindActs = (kind, list, db, st) => db.config[list].includes(kind) || !!st[(db.config.optional_kinds || {})[kind]];
@@ -48,6 +48,8 @@
 
   // The label of a classification: a listed company's label follows its kind (consumer boycott, divestment, ...).
   BX.label = (c, db) => c.level === 'target' ? db.kind_labels[c.item.kind] || db.labels.target : db.labels[c.level];
+  // A listed company's banner is red for a kind in red_kinds and yellow ("caution") for the rest; named orgs and .il sites stay orange.
+  BX.tone = (c, db) => c.level !== 'target' ? c.level : db.config.red_kinds.includes(c.item.kind) ? 'target' : 'caution';
   BX.wantsBanner = (c, db, st) => c.level === 'warn' || (c.level === 'target' && BX.kindActs(c.item.kind, 'banner_kinds', db, st));
 
   BX.matchText = (text, db, st) => {

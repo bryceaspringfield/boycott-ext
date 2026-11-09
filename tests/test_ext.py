@@ -33,10 +33,9 @@ CARDS = {
               'Juul starter kit', 'Nabisco Oreo Chocolate Sandwich Cookies. Made in Mexico', 'Nabisco Ritz Crackers',
               'Nabisco Wheat Thins. Made in USA'],
 }
-EXPECT_BLUR = {'bds': {0, 2, 3, 5}, 'labor': {0, 1, 3, 5}}
-EXPECT_FLAG = {'bds': [], 'labor': [6]}
+EXPECT_BLUR = {'bds': {0, 2, 3, 5}, 'labor': {0, 1, 3, 5, 6}}
 # Chrome only: the popup options turned on, then the shop page and sites again.
-OPTIONS = {'bds': {'pressure': True, 'divest': True, 'divest_db': True}, 'labor': {'origin_unknown_blur': True}}
+OPTIONS = {'bds': {'pressure': True, 'divest': True, 'divest_db': True}, 'labor': {}}
 EXPECT_BLUR_OPT = {'bds': {0, 2, 3, 5, 8, 9, 10, 11}, 'labor': {0, 1, 3, 5, 6}}
 SITES_OPT = {'bds': [('github.com', '!', True), ('www.google.com', '!', True)], 'labor': []}
 # host, expected badge, expected banner
@@ -48,12 +47,21 @@ SITES = {
     'labor': [('www.t-mobile.com', '!', True), ('www.example.com', '', False), ('www.gov.il', '', False)],
 }
 
+# host, expected banner class: red for priority boycott targets, yellow (caution) for pressure targets, orange (warn) for .il sites
+TONES = {'www.sodastream.com': 'bx-target', 'www.gov.il': 'bx-warn', 'github.com': 'bx-caution', 'www.t-mobile.com': 'bx-target'}
+
+# Search results: the result's class, for a boycott target, a supportive site, and an unlisted site.
+SEARCH_EXPECT = ['bx-res bx-res-target', 'bx-res bx-res-support', '']
+
 
 class H(BaseHTTPRequestHandler):
     def do_GET(self):
         host = (self.headers.get('Host') or '').split(':')[0]
         path = self.path.split(host, 1)[-1] if '://' in self.path else self.path
-        if path.startswith('/shop'):
+        if path.startswith('/search'):  # a results page in Google's markup: a boycott target, a supportive site, an unlisted site
+            body = ''.join('<div class="MjjYud" id="r%d"><div class="g"><a href="%s"><h3>Result %d</h3></a></div></div>' % (i, u, i)
+                           for i, u in enumerate(['http://www.sodastream.com/x', 'https://www.democracynow.org/', 'http://www.example.com/']))
+        elif path.startswith('/shop'):
             lst = path.split('/')[-1]
             body = '<h1>Shop</h1>' + ''.join('<div class="product-card" id="c%d" style="width:300px;height:110px;border:1px solid #999;margin:6px">'
                                              '<h3>%s</h3><p>$19.99</p></div>' % (i, t) for i, t in enumerate(CARDS[lst]))
@@ -70,11 +78,19 @@ class H(BaseHTTPRequestHandler):
         pass
 
 
+async def search_state(page):
+    await page.goto('http://www.google.com/search?q=test')
+    await page.wait_for_timeout(1500)
+    return await page.evaluate("[0, 1, 2].map(i => document.getElementById('r' + i).className.replace('MjjYud', '').trim())")
+
+
 async def page_state(page):
     return await page.evaluate('''() => ({
         banner: !!document.querySelector('.bx-banner'),
+        img: !!(document.querySelector('.bx-img') || {}).naturalWidth,
+        tone: (document.querySelector('.bx-banner') || {className: ''}).className.replace('bx-banner', '').trim(),
         blurred: [...document.querySelectorAll('.bx-blurred')].map(e => +e.id.slice(1)).filter(n => !isNaN(n)).sort((a,b)=>a-b),
-        flagged: [...document.querySelectorAll('.bx-flag')].map(e => +e.parentElement.id.slice(1)).sort((a,b)=>a-b)})''')
+        })''')
 
 
 rows = []
@@ -102,13 +118,20 @@ async def run_chrome(pw, lst):
                                        return t ? chrome.action.getBadgeText({tabId: t.id}) : 'no tab'; }''', host)
             check('chrome', lst, host + ' badge' + tag, b, badge)
             check('chrome', lst, host + ' banner' + tag, st['banner'], banner)
+            if banner and host in TONES:
+                check('chrome', lst, host + ' banner color' + tag, st['tone'], TONES[host])
+                check('chrome', lst, host + ' banner image' + tag, st['img'], lst == 'bds' and TONES[host] == 'bx-target')
 
     await sites(SITES[lst], '')
     await page.goto('http://shop.example.com/shop/' + lst)
     await page.wait_for_timeout(1500)
     st = await page_state(page)
     check('chrome', lst, 'shop blur', st['blurred'], sorted(EXPECT_BLUR[lst]))
-    check('chrome', lst, 'shop flag', st['flagged'], EXPECT_FLAG[lst])
+    if lst == 'bds':
+        check('chrome', lst, 'search results', await search_state(page), SEARCH_EXPECT)
+        await sw.evaluate('() => chrome.storage.local.set({search_hide: true})')
+        check('chrome', lst, 'search results hidden', (await search_state(page))[0], 'bx-res bx-res-target bx-res-hidden')
+        await sw.evaluate('() => chrome.storage.local.set({search_hide: false})')
     await sw.evaluate('(o) => chrome.storage.local.set(o)', OPTIONS[lst])
     await sites(SITES_OPT[lst], ' (options on)')
     await page.goto('http://shop.example.com/shop/' + lst)
@@ -129,7 +152,7 @@ async def run_chrome(pw, lst):
     await page.wait_for_timeout(800)
     check('chrome', lst, 'popup title', await page.evaluate("document.getElementById('title').textContent.length > 0"), True)
     check('chrome', lst, 'popup options', await page.evaluate("document.querySelectorAll('input[type=checkbox]').length"),
-          2 + len(OPTIONS[lst]))
+          4 + len(OPTIONS[lst]))
     await page.screenshot(path=os.path.join(OUT, 'popup_%s_chrome.png' % lst))
     await ctx.close()
 
@@ -181,11 +204,15 @@ async def run_firefox(pw, lst):
         await page.wait_for_timeout(1500)
         st = await page_state(page)
         check('firefox', lst, host + ' banner', st['banner'], banner)
+        if banner and host in TONES:
+            check('firefox', lst, host + ' banner color', st['tone'], TONES[host])
+            check('firefox', lst, host + ' banner image', st['img'], lst == 'bds' and TONES[host] == 'bx-target')
+    if lst == 'bds':
+        check('firefox', lst, 'search results', await search_state(page), SEARCH_EXPECT)
     await page.goto('http://shop.example.com/shop/' + lst)
     await page.wait_for_timeout(2000)
     st = await page_state(page)
     check('firefox', lst, 'shop blur', st['blurred'], sorted(EXPECT_BLUR[lst]))
-    check('firefox', lst, 'shop flag', st['flagged'], EXPECT_FLAG[lst])
     await page.screenshot(path=os.path.join(OUT, 'shop_%s_firefox.png' % lst), full_page=True)
     await ctx.close()
 

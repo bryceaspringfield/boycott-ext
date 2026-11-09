@@ -50,6 +50,11 @@ LISTS = {
         'optional_kinds': {'pressure': 'pressure', 'divest': 'divest', 'divest_db': 'divest'},
         'gated_kinds': {'divest_db': 'divest_db'},
         'banner_kinds': ['boycott', 'organic'],
+        # Red banners for the priority consumer and grassroots (organic) boycotts; pressure and divestment targets get yellow ones (2026-11-09).
+        'red_kinds': ['boycott', 'organic'],
+        # A copy of BDS's target graphic, shown on every red banner; downloaded 2026-11-09 from the source below.
+        'red_image': {'file': 'bds_targets.png', 'alt': 'BDS boycott targets, September 2025',
+                      'source_url': 'https://bdsmovement.net/sites/default/files/inline-images/September%202025%20%281%29.png'},
         'blur_kinds': ['boycott', 'organic'],
         'warn_il': True,
         'colors': ('#000000', '#ffffff', '#149954', '#e4312b'),
@@ -60,9 +65,11 @@ LISTS = {
         'sources': [('aflcio', 'AFL-CIO Boycott List')],
         'orgs': 'named_orgs_labor.json',
         'kind_labels': {'labor': 'AFL-CIO boycott'},
-        'options': [('origin_unknown_blur', 'Blur Nabisco snacks when the page does not say where they were made')],
+        'options': [],
         'optional_kinds': {}, 'gated_kinds': {},
         'banner_kinds': ['labor'],
+        'red_kinds': ['labor'],
+        'red_image': None,
         'blur_kinds': ['labor'],
         'warn_il': False,
         'colors': ('#1d3c78', '#ffffff', '#1d3c78', '#f2b705'),
@@ -189,7 +196,7 @@ def main():
             'entries': entries_for(key, cfg, brands_all.get(key, {})),
             'orgs': {'warn': keep(orgs['warn']), 'support': keep(orgs['support'])},
             'labels': LABELS, 'kind_labels': cfg['kind_labels'],
-            'config': {'warn_il': cfg['warn_il'], 'il_item': IL_ITEM, 'banner_kinds': cfg['banner_kinds'],
+            'config': {'warn_il': cfg['warn_il'], 'il_item': IL_ITEM, 'banner_kinds': cfg['banner_kinds'], 'red_kinds': cfg['red_kinds'], 'red_image': cfg['red_image'],
                        'blur_kinds': cfg['blur_kinds'], 'card_selectors': CARD_SELECTORS,
                        'product_page_selectors': PRODUCT_PAGE_SELECTORS, 'optional_kinds': cfg['optional_kinds'],
                        'gated_kinds': cfg['gated_kinds']},
@@ -202,6 +209,8 @@ def main():
             os.makedirs(os.path.join(out, 'icons'))
             for f in EXT_FILES:
                 shutil.copy(os.path.join(ROOT, 'ext', f), out)
+            if cfg['red_image']:
+                shutil.copy(os.path.join(ROOT, 'ext', 'img', cfg['red_image']['file']), out)
             for s in (16, 32, 48, 128):
                 open(os.path.join(out, 'icons', '%d.png' % s), 'wb').write(png(s, cfg['colors'], key))
             json.dump(db, open(os.path.join(out, 'db.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
