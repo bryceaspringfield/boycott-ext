@@ -145,6 +145,8 @@ def dedupe(entries):
 
 def entries_for(key, cfg, brands):
     out, seen = [], set()
+    wd_path = os.path.join(DATA, 'wikidata_brands.json')
+    wd = json.load(open(wd_path)) if os.path.exists(wd_path) else {}  # enrich_brands.py: subsidiaries and brands from Wikidata
     domains = json.load(open(os.path.join(DATA, 'company_domains.json'))) if os.path.exists(os.path.join(DATA, 'company_domains.json')) else {}
     for src, _ in cfg['sources']:
         for e in json.load(open(os.path.join(DATA, 'source_%s.json' % src)))['entries']:
@@ -162,6 +164,14 @@ def entries_for(key, cfg, brands):
             else:
                 e['domains'] = b['domains'] if b else []
                 e['brands'] = b['brands'] if b else default_brands(e['name'])
+            w = wd.get(e['name'])
+            if w and b:  # the hand-kept names come first, Wikidata's after them
+                b = dict(b, brands=b['brands'] + w['brands'], domains=b['domains'] + w['domains'])
+                if b.get('pressure_split'):
+                    ps0 = b['pressure_split']
+                    b['pressure_split'] = dict(ps0, brands=ps0['brands'] + w['brands'], domains=ps0['domains'] + w['domains'])
+                if not b.get('pressure_split'):  # a split company's gaming entry keeps its own names; Wikidata's go to the pressure entry
+                    e['domains'], e['brands'] = b['domains'], b['brands']
             e['alternatives'] = (b or {}).get('alternatives', [])
             for k in ('origin', 'origin_pattern'):
                 if b and b.get(k):
