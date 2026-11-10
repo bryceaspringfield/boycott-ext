@@ -3,6 +3,7 @@ if (typeof importScripts === 'function' && typeof BX === 'undefined') importScri
 
 const BADGE = {
   target: { text: '!', color: '#b00020' },
+  caution: { text: '!', color: '#f6c343', dark: true },  // pressure and divestment targets, yellow as their banners
   warn: { text: '!', color: '#c25e00' },
   support: { text: '✓', color: '#1b7f3b' },
 };
@@ -17,10 +18,10 @@ async function update(tabId, url) {
     a.setTitle({ tabId, title: db.title });
     return;
   }
-  const b = BADGE[c.level];
+  const b = BADGE[c.level === 'target' ? BX.tone(c, db) : c.level];
   a.setBadgeText({ tabId, text: b.text });
   a.setBadgeBackgroundColor({ tabId, color: b.color });
-  if (a.setBadgeTextColor) a.setBadgeTextColor({ tabId, color: '#ffffff' });
+  if (a.setBadgeTextColor) a.setBadgeTextColor({ tabId, color: b.dark ? '#1a1a1a' : '#ffffff' });
   a.setTitle({ tabId, title: db.title + ': ' + c.item.name + ' (' + BX.label(c, db) + ')' });
 }
 
