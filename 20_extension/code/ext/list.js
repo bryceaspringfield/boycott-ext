@@ -20,8 +20,8 @@
       for (const r of hit) {
         const tr = t.insertRow();
         tr.insertCell().textContent = r.name;
-        tr.insertCell().textContent = [r.location, r.category, r.reason, r.note].filter(Boolean).join('; ');
-        tr.insertCell().textContent = [...(r.brands || []), ...(r.domains || [])].join(', ');
+        tr.insertCell().textContent = [r.location, r.category, r.reason, r.description, r.note].filter(Boolean).join('; ');
+        tr.insertCell().textContent = [...(r.brands || []), ...(r.domains || [])].join(', ') + (r.same_as ? ((r.brands || []).length + (r.domains || []).length ? '; ' : '') + 'Also listed as ' + r.same_as.join(', ') : '');
         const td = tr.insertCell();
         if (r.source_url) { const a = document.createElement('a'); a.href = r.source_url; a.target = '_blank'; a.textContent = r.source_date || 'link'; td.append(a); }
       }

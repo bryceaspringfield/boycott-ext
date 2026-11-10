@@ -58,7 +58,7 @@ def parse_bds(t, url):
         for m in item.finditer(t, a, b):
             name, desc = text(m.group(1)), text(m.group(2))
             if name:
-                out.append({'name': name, 'kind': kind, 'description': desc[:600], 'source_url': url, 'source_date': TODAY})
+                out.append({'name': name, 'kind': kind, 'description': desc, 'source_url': url, 'source_date': TODAY})
     seg = t[i2:i3]
     seg = seg[seg.find('<ul'):]
     for li in re.findall(r'(?s)<li[^>]*>(.*?)</li>', seg[:seg.find('</ul>')]):
@@ -72,9 +72,9 @@ def parse_afsc(t, url, whole=False):
     out = []
     i = 0 if whole else t.find('BDS divestment shortlist </div>')
     if i < 0:
-        i = t.find('list-of-companies')
+        i = max(t.find('list-of-companies'), 0)  # the shortlist page no longer marks its start (2026-11-10): every row is read
     for row in t[i:].split('<div class="views-row">')[1:]:
-        m = re.search(r'<a href="(/company/[^"]+)"[^>]*>(.*?)</a>', row)
+        m = re.search(r'<a href="(?:/index%2Ephp)?(/company/[^"]+)"[^>]*>(.*?)</a>', row)
         if not m:
             continue
         hq = re.search(r'(?s)field-company-headquarters.*?field-content">(.*?)</div>', row)
@@ -86,12 +86,38 @@ def parse_afsc(t, url, whole=False):
     for e in out:
         if e['name'] not in seen:
             seen.add(e['name']); uniq.append(e)
-    return uniq
+    return afsc_reasons(uniq)
+
+
+def afsc_reasons(entries):
+    """AFSC's reasons for each company: the issue tags on its company page (e.g., Gaza Genocide; Weapons and Military Equipment),
+    cached in afsc_tags.json by page URL, since a company's tags rarely change; 4 pages at once, 0.25 s apart."""
+    from concurrent.futures import ThreadPoolExecutor
+    path = os.path.join(DATA, 'afsc_tags.json')
+    cache = json.load(open(path)) if os.path.exists(path) else {}
+    def one(u):
+        time.sleep(0.25)
+        try:
+            h = fetch(u)
+        except Exception:
+            return u, None
+        i = h.find('field--name-field-tags')
+        return u, [text(x) for x in re.findall(r'<a href="/tags/[^"]*"[^>]*>(.*?)</a>', h[i:i + 3000])] if i >= 0 else []
+    todo = sorted({e['source_url'] for e in entries} - set(cache))
+    with ThreadPoolExecutor(4) as ex:
+        for u, tags in ex.map(one, todo):
+            if tags is not None:
+                cache[u] = tags
+    json.dump(cache, open(path + '.tmp', 'w'), indent=1, ensure_ascii=False); os.replace(path + '.tmp', path)
+    for e in entries:
+        if cache.get(e['source_url']):
+            e['reason'] = 'AFSC issues: ' + '; '.join(cache[e['source_url']]) + '.'
+    return entries
 
 
 def parse_afsc_all(t, url):
     """AFSC's full company database, one page listing every company; the shortlist's companies appear here too."""
-    out = parse_afsc(t, url, whole=True)
+    out = parse_afsc(t, url, whole=True)  # parse_afsc has added the reasons
     for e in out:
         e['kind'] = 'divest_db'
     return out

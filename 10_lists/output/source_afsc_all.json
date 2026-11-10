@@ -10,6 +10,7 @@
    "description": "One of the world's largest shipping companies, Maersk is one of the main shippers of weapons and military equipment to Israel. It also ships for export products made in Israel's illegal settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/maersk",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Military Contractors/Suppliers/Logistics; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -19,6 +20,7 @@
    "description": "A Swedish-Swiss multinational corporation that manufactures robotics, electrification equipment, and automation technology. Its equipment has been used at solar energy fields in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/abb",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -28,6 +30,7 @@
    "description": "A Chinese-owned Israeli chemical pesticide manufacturer that supports agriculture in illegal Israeli settlements in the occupied West Bank and Golan Heights. Its products have also been used by the Israeli military to maintain the blockade on the Gaza Strip.",
    "source_url": "https://investigate.afsc.org/company/adama",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -37,6 +40,7 @@
    "description": "Makes killer drones through a join venture with Elbit Systems and has provided them to the Israel",
    "source_url": "https://investigate.afsc.org/company/adani-enterprises",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -46,6 +50,7 @@
    "description": "An Israeli company specializing in control and automation technologies that is involved in several projects in the occupied Palestinian territory and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/afcon-holdings",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine.",
    "first_seen": "2026-11-08"
   },
   {
@@ -55,6 +60,7 @@
    "description": "A private Israeli manufacturer of tactical gear and body armor. Its equipment has been used by the Israeli military in the Gaza genocide.",
    "source_url": "https://investigate.afsc.org/company/agilite",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -64,6 +70,7 @@
    "description": "A private Swedish manufacturer of firearms optics that have been used by the Israeli military in the Gaza genocide.",
    "source_url": "https://investigate.afsc.org/company/aimpoint",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -73,6 +80,7 @@
    "description": "A major manufacturer of industrial gases that supplies the Israeli military",
    "source_url": "https://investigate.afsc.org/company/air-products-chemicals",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -82,6 +90,7 @@
    "description": "A US company that lists rental properties in illegal Israeli settlements in the occupied Palestinian and Syrian territories.",
    "source_url": "https://investigate.afsc.org/company/airbnb",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -100,6 +109,7 @@
    "description": "A US manufacturer of transmissions for multiple Israeli military armored vehicles.",
    "source_url": "https://investigate.afsc.org/company/allison-transmission",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -109,6 +119,7 @@
    "description": "A investment firm. Its subsidiary Energix Renewable Energy has projects in the occupied West Bank and Golan Heights. Another subsidiary, Amot Investments , owns an industrial building in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/alony-hetz",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -118,6 +129,7 @@
    "description": "Google’s parent company. It provides cloud computing services and other technologies to the Israeli and US militaries, US immigration authorities, and electronic monitoring companies.",
    "source_url": "https://investigate.afsc.org/company/alphabet",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Discrimination; Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -136,6 +148,7 @@
    "description": "A multinational telecommunications company. Its Israeli subsidiary HOT has facilities in and provides telecommunication services to most illegal settlements in the occupied West Bank and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/altice",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -145,6 +158,7 @@
    "description": "A private US manufacturer of military vehicles that have been used by the Israeli military in the Gaza genocide.",
    "source_url": "https://investigate.afsc.org/company/am-general",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -154,6 +168,7 @@
    "description": "An Israeli company that specializes in consultancy, management, logistics, and software. Its subsidiary Sysnet Software provides support for Israeli military systems that surveil the Palestinian civilian population.",
    "source_url": "https://investigate.afsc.org/company/amanet-management",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -163,6 +178,7 @@
    "description": "The world’s largest online retailer and cloud storage provider. It is the main provider of cloud infrastructure and services for the Israeli government and military, US immigration authorities, and US prisons and police.",
    "source_url": "https://investigate.afsc.org/company/amazon",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -181,6 +197,7 @@
    "description": "An Israeli agricultural company that operates branches in two illegal settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/amir-marketing-inv",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -190,6 +207,7 @@
    "description": "An Israeli real estate investment firm. Owns an industrial building in an illegal settlement industrial zone in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/amot-investments",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -199,6 +217,7 @@
    "description": "A US asset management firm whose portfolio includes Atlas Air , a private, New York–based cargo and passenger charter airline that has transported weapons from the US to Israel during the Gaza genocide.",
    "source_url": "https://investigate.afsc.org/company/apollo-asset-management",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -208,6 +227,7 @@
    "description": "An Israeli weapons manufacturer that makes munitions and components for Israel’s battle tanks.",
    "source_url": "https://investigate.afsc.org/company/ashot-ashkelon",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -217,6 +237,7 @@
    "description": "One of Israel's largest construction and real estate companies. It has constructed housing units and large-scale infrastructure in illegal Israeli settlements, as well as parts of Israel's separation wall. It also operates a quarry and concrete plant in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/ashtrom-group",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources; Settlement Industry; Wall and Checkpoints in Palestine; Israel's illegal settlement enterprise; military checkpoints at Israel's separation wall.",
    "first_seen": "2026-11-08"
   },
   {
@@ -226,6 +247,7 @@
    "description": "A Polish multinational software company that owns Formula Systems and Matrix IT , both of which provide multiple services to illegal Israeli settlements, the Israeli military, and the Israeli Ministry of Defense.",
    "source_url": "https://investigate.afsc.org/company/asseco-poland",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -235,6 +257,7 @@
    "description": "A privately owned US cargo and passenger charter airline that has transported weapons from the US to Israel during the Gaza genocide.",
    "source_url": "https://investigate.afsc.org/company/atlas-air",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -244,6 +267,7 @@
    "description": "A Swedish multinational manufacturer of industrial tools and equipment. Some of its products were used in the construction of the Tel Aviv–Jerusalem railway, which cuts through the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/atlas-copco",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -271,6 +295,7 @@
    "description": "A US manufacturer of Tasers and other less-lethal weapons, used by the Israeli military and police and by US law and immigration enforcement authorities.",
    "source_url": "https://investigate.afsc.org/company/axon",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Military Contractors/Suppliers/Logistics; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -280,6 +305,7 @@
    "description": "Israel's largest real estate firm, Azrieli owns ZMH Hammerman , which has built multiple residential and commercial projects in illegal settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/azrieli-group",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -289,6 +315,7 @@
    "description": "An Israeli company operating in the agriculture, retail, financial services, and real estate sectors. Its subsidiaries provide services to and operate facilities in illegal Israeli settlements in the occupied Palestinian and Syrian territories.",
    "source_url": "https://investigate.afsc.org/company/b-gaon-holdings",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources; Settlement Industry; illegal Israeli settlements; illegal Israeli settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -298,6 +325,7 @@
    "description": "The world's seventh-largest military contractor, which manufactures multiple weapon systems routinely used in war crimes against Palestinians.",
    "source_url": "https://investigate.afsc.org/company/bae-systems",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -307,6 +335,7 @@
    "description": "One of Israel's largest banks, which is deeply involved in the expansion of Israel's illegal settlements in the occupied West Bank and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/bank-hapoalim",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal settlement enterprise.",
    "first_seen": "2026-11-08"
   },
   {
@@ -316,6 +345,7 @@
    "description": "One of Israel's largest banks. It is deeply involved in the expansion of Israel's illegal settlements in the occupied Palestinian and Syrian territories.",
    "source_url": "https://investigate.afsc.org/company/bank-leumi-le-israel",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal settlement enterprise.",
    "first_seen": "2026-11-08"
   },
   {
@@ -325,6 +355,7 @@
    "description": "An Israeli bank that is deeply involved in the expansion of Israel's illegal settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/bank-jerusalem",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal settlement enterprise.",
    "first_seen": "2026-11-08"
   },
   {
@@ -334,6 +365,7 @@
    "description": "An Israeli engineering company that participated in the construction of the Tel Aviv–Jerusalem railway, which cuts through the occupied Palestinian territory. It is involved in the displacement of Palestinians and in construction projects for the Israeli military and police.",
    "source_url": "https://investigate.afsc.org/company/baran-group",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -343,6 +375,7 @@
    "description": "Provides engine parts and maintenance services to the Israeli Air Force",
    "source_url": "https://investigate.afsc.org/company/bet-shemesh-engines",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -352,6 +385,7 @@
    "description": "Israel's largest telecommunications provider. It has infrastructure throughout the occupied West Bank and Golan Heights and provides telecommunication services to illegal Israeli settlements, military bases, and checkpoints.",
    "source_url": "https://investigate.afsc.org/company/bezeq-israeli-telecom",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine; illegal Israeli settlements; checkpoints.",
    "first_seen": "2026-11-08"
   },
   {
@@ -361,6 +395,7 @@
    "description": "The world's third-largest military company. It manufactures multiple weapon systems that are routinely used in war crimes against Palestinian civilians and previously designed the smart/virtual wall on the U.S.-Mexico border.",
    "source_url": "https://investigate.afsc.org/company/boeing",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -370,6 +405,7 @@
    "description": "A US travel technology company that owns and operates several travel fare search and booking engines. Its subsidiary Booking.com lists accommodations located in the occupied Palestinian territory and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/booking-holdings",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal Israeli settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -388,6 +424,7 @@
    "description": "A Chinese-owned dairy company whose Israeli subsidiary, Tnuva, sources milk from illegal Israeli settlements in the occupied West Bank and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/bright-dairy-food-co",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal Israeli settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -397,6 +434,7 @@
    "description": "A Canadian manufacturer of recreational vehicles that provides all-terrain vehicles to the Israeli military.",
    "source_url": "https://investigate.afsc.org/company/brp",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -406,6 +444,7 @@
    "description": "An Israeli outsourcing company for secure communications systems. Its systems are installed at military bases and checkpoints in the occupied West Bank and in weapons systems used by the Israeli military.",
    "source_url": "https://investigate.afsc.org/company/c-mer-industries",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine; Weapons and Military Equipment; illegal checkpoints.",
    "first_seen": "2026-11-08"
   },
   {
@@ -415,6 +454,7 @@
    "description": "The owner of Safariland and Defense Technology, which manufacture tear gas and other crowd control weapons that are used by Israeli police and military authorities against Palestinians and by immigration, prison, and law enforcement agencies in the US and around the world.",
    "source_url": "https://investigate.afsc.org/company/cadre-hldgs",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -424,6 +464,7 @@
    "description": "A Japanese manufacturer of cameras and film equipment. Its subsidiary Briefcam provides video surveillance tools to the Israeli occupation authorities in East Jerusalem.",
    "source_url": "https://investigate.afsc.org/company/canon",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -433,6 +474,7 @@
    "description": "A venture capital investment firm. One of its holdings, Meytag High Tech Ventures, is located at Katzrin, an illegal Israeli settlement in the occupied Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/capital-point",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -442,6 +484,7 @@
    "description": "A French multinational retailer with grocery stores located in illegal Israeli settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/carrefour",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -451,6 +494,7 @@
    "description": "Israel's largest fashion company. Operates stores in illegal settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/castro-model",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -460,6 +504,7 @@
    "description": "A US-based multinational manufacturer of construction machinery and equipment. Its products are weaponized for the Israeli military and are used in home demolitions; in the construction of illegal settlement infrastructure, border walls, and military checkpoints; and in military assaults against Palestinians.",
    "source_url": "https://investigate.afsc.org/company/caterpillar",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Settlement Industry; Wall and Checkpoints in Palestine; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -469,6 +514,7 @@
    "description": "The largest Israeli cellular communications provider. It operates hundreds of antennas that serve illegal Israeli settlements in the occupied Palestinian and Syrian territories.",
    "source_url": "https://investigate.afsc.org/company/cellcom-israel",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Israel's illegal settlement enterprise.",
    "first_seen": "2026-11-08"
   },
   {
@@ -478,6 +524,7 @@
    "description": "An Israeli digital intelligence firm that supplies police, prison, and immigration authorities, as well as repressive regimes around the world, with hacking technologies.",
    "source_url": "https://investigate.afsc.org/company/cellebrite",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -487,6 +534,7 @@
    "description": "A Mexican building materials company that has provided concrete for numerous illegal Israeli construction projects in the occupied Palestinian territory and that operates production plants there, despite having formally sold them.",
    "source_url": "https://investigate.afsc.org/company/cemex",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine; Israel's illegal separation wall and military checkpoints; illegal Israeli settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -505,6 +553,7 @@
    "description": "A US-based apparel and accessories retailer that has stores in Atarot and Ramot, two illegal Israeli settlements in East Jerusalem in the occupied West Bank. The stores are operated by its Israeli licensee, Fox-Wizel .",
    "source_url": "https://investigate.afsc.org/company/childrens-place",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -523,6 +572,7 @@
    "description": "A US-based digital communications company that provides technologies to the Israeli military, police, and prisons, and to illegal Israeli settlements in the occupied Palestinian territory.",
    "source_url": "https://investigate.afsc.org/company/cisco",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -532,6 +582,7 @@
    "description": "One of Israel's largest insurance companies. It routinely finances and insures construction projects in Israel's illegal settlements throughout the occupied Palestinian territory.",
    "source_url": "https://investigate.afsc.org/company/clal-insurance",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Israel's illegal settlement enterprise.",
    "first_seen": "2026-11-08"
   },
   {
@@ -541,6 +592,7 @@
    "description": "A multinational manufacturer of agricultural and construction equipment. Its construction equipment has been used in demolitions of Palestinians' homes and in construction on illegal Israeli settlements and the Separation Wall.",
    "source_url": "https://investigate.afsc.org/company/cnh-industrial",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine; Weapons and Military Equipment; illegal settlement enterprise; Israel's illegal separation wall.",
    "first_seen": "2026-11-08"
   },
   {
@@ -550,6 +602,7 @@
    "description": "A US multinational beverage company. Its Israeli licensee has a logistics center in an illegal settlement in the occupied West Bank, and it makes wine from grapes that are grown in illegal settlements in the West Bank and Syrian Golan.",
    "source_url": "https://investigate.afsc.org/company/coca-cola",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -559,6 +612,7 @@
    "description": "A manufacturer of firearms and ammunition for military, law enforcement, and commercial markets in Israel, the U.S., and around the world.",
    "source_url": "https://investigate.afsc.org/company/colt",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -568,6 +622,7 @@
    "description": "Combined Systems Inc provides less-lethal weapons, including tear gas, and other equipment under its Combined Tactical Systems (CTS) brand to military forces and law enforcement agencies around the world.",
    "source_url": "https://investigate.afsc.org/company/combined-systems",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -577,6 +632,7 @@
    "description": "A Spanish manufacturer of railway vehicles and buses. It is involved in the construction, expansion, operation, and maintenance of the Jerusalem Light Rail, which is part of Israel's illegal settlement enterprise in the occupied Palestinian territory.",
    "source_url": "https://investigate.afsc.org/company/caf",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Israel's illegal settlement enterprise.",
    "first_seen": "2026-11-08"
   },
   {
@@ -586,6 +642,7 @@
    "description": "Developed an AI-powered facial recognition tool for the Israeli military to surveil Palestinians during the Gaza genocide.",
    "source_url": "https://investigate.afsc.org/company/corsight",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -595,6 +652,7 @@
    "description": "A Korean state-owned fossil fuel company that explores for fossil gas off the coast of Gaza.",
    "source_url": "https://investigate.afsc.org/company/dana-petroleum",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources.",
    "first_seen": "2026-11-08"
   },
   {
@@ -604,6 +662,7 @@
    "description": "An Israeli construction company controlled by Africa Israel and its parent company, Lapidoth Capital . It is involved in several construction and infrastructure projects in illegal Israeli settlements in the occupied Palestinian territory.",
    "source_url": "https://investigate.afsc.org/company/danya-cebus",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal Israeli settlements; underground wall.",
    "first_seen": "2026-11-08"
   },
   {
@@ -613,6 +672,7 @@
    "description": "A private US munitions manufacturer. It operates a munitions plant in Iowa that has been the source of many of the artillery munitions used by the Israeli military during the Gaza genocide.",
    "source_url": "https://investigate.afsc.org/company/day-zimmermann",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -622,6 +682,7 @@
    "description": "An Israeli conglomerate that operates in the occupied West Bank, supplies the Israeli military, and partially owns Israel’s largest fossil gas field.",
    "source_url": "https://investigate.afsc.org/company/delek-group",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Military Contractors/Suppliers/Logistics; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -640,6 +701,7 @@
    "description": "An Israeli textile manufacturer with branches in illegal Israeli settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/delta-galil-industries",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal Israeli settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -649,6 +711,7 @@
    "description": "Provides heavy machinery to the Israeli military, which uses it illegally in the occupied Palestinian territory.",
    "source_url": "https://investigate.afsc.org/company/doosan-bobcat",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -658,6 +721,7 @@
    "description": "The parent company of Doosan Enerbility and of Doosan Bobcat , which provides heavy machinery to the Israeli military.",
    "source_url": "https://investigate.afsc.org/company/doosan",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -667,6 +731,7 @@
    "description": "The parent company of Doosan Bobcat , which provides heavy machinery to the Israeli military.",
    "source_url": "https://investigate.afsc.org/company/doosan-enerbility",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -676,6 +741,7 @@
    "description": "An Israeli holding company with subsidiaries that develop, construct, and operate gas stations as well as market fuel products. It operates gas stations and convenience stores in multiple illegal Israeli settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/dor-alon-energy",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -685,6 +751,7 @@
    "description": "A US-Israeli developer of killer drones for the Israeli military",
    "source_url": "https://investigate.afsc.org/company/duke-robotics",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -694,6 +761,7 @@
    "description": "One of the world’s largest digital travel companies. Listed rental properties in illegal Israeli settlements.",
    "source_url": "https://investigate.afsc.org/company/edreams-odigeo",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal Israeli settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -703,6 +771,7 @@
    "description": "Israel’s largest weapons manufacturer. Its weapons are routinely used in war crimes against Palestinians and its surveillance systems are used in Palestine and along the U.S.–Mexico border.",
    "source_url": "https://investigate.afsc.org/company/elbit-systems",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Wall and Checkpoints in Palestine; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -712,6 +781,7 @@
    "description": "An Israeli holding company with multiple business operations in illegal Israeli settlements in the occupied West Bank and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/elco",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -721,6 +791,7 @@
    "description": "An Israeli construction company that builds and maintains infrastructure projects in and around illegal Israeli settlements in the occupied West Bank and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/electra",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: illegal settlement enterprise.",
    "first_seen": "2026-11-08"
   },
   {
@@ -730,6 +801,7 @@
    "description": "A private Israeli firearms manufacturer that supplies guns to the Israeli military and other security forces.",
    "source_url": "https://investigate.afsc.org/company/emtan",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -739,6 +811,7 @@
    "description": "An Israeli renewable energy company. Owns a solar farm in an illegal settlement industrial zone in the occupied West Bank. Developed a wind farm project in the occupied Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/energix",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources.",
    "first_seen": "2026-11-08"
   },
   {
@@ -757,6 +830,7 @@
    "description": "An Israeli renewable energy company that develops, constructs, and operates solar and wind power plants in the occupied Golan Heights as well as the Negev.",
    "source_url": "https://investigate.afsc.org/company/enlight-renewable-energy",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources.",
    "first_seen": "2026-11-08"
   },
   {
@@ -766,6 +840,7 @@
    "description": "A US digital tourism and travel company that owns and operates several search and booking websites. Its flagship websites Expedia.com and Hotels.com list locations in occupied Palestinian and Syrian lands.",
    "source_url": "https://investigate.afsc.org/company/expedia-group",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -775,6 +850,7 @@
    "description": "The parent company of Bank of Jerusalem , an Israeli bank that finances construction projects and operates branches in illegal settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/export-investment",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -784,6 +860,7 @@
    "description": "The world’s largest publicly-traded oil & gas company. Provides Israel with fuel for fighter jets used by the Israeli air force against Palestinian civilians.",
    "source_url": "https://investigate.afsc.org/company/exxon-mobil",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -793,6 +870,7 @@
    "description": "The parent company of First International Bank of Israel , which finances construction projects, operates branches in, and provides financial services to illegal Israeli settlements in the occupied Palestinian and Syrian territory.",
    "source_url": "https://investigate.afsc.org/company/f-i-b-i-holding",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -802,6 +880,7 @@
    "description": "A manufacturer of industrial robots that are used to produce weapons, including in Israel.",
    "source_url": "https://investigate.afsc.org/company/fanuc",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -811,6 +890,7 @@
    "description": "Transported weapons components from the U.S. to Israel, including during the Gaza genocide.",
    "source_url": "https://investigate.afsc.org/company/fedex",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -820,6 +900,7 @@
    "description": "One of Israel's largest banks. It is deeply involved in the expansion of Israel's illegal settlements in the occupied Palestinian territory.",
    "source_url": "https://investigate.afsc.org/company/first-intl-bank-israel",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal settlement enterprise.",
    "first_seen": "2026-11-08"
   },
   {
@@ -829,6 +910,7 @@
    "description": "A US-based manufacturer of solar energy systems. Provides solar panels for a solar farm in an illegal Israeli settlement in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/first-solar",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -838,6 +920,7 @@
    "description": "A private US manufacturer of military tactical vehicles. Its Flyer 72 vehicles, developed in partnership with General Dynamics , have been tested and purchased by Israel.",
    "source_url": "https://investigate.afsc.org/company/flyer-defense",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -847,6 +930,7 @@
    "description": "A Belgian state-owned manufacturer of weapons used by the Israeli military and police",
    "source_url": "https://investigate.afsc.org/company/fn-browning",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -856,6 +940,7 @@
    "description": "A US-based apparel and accessories retailer that has a store in Ma’ale Adumim, an illegal Israeli settlement in the occupied West Bank. The store is operated by its Israeli licensee, Fox-Wizel .",
    "source_url": "https://investigate.afsc.org/company/foot-locker",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -865,6 +950,7 @@
    "description": "A US-based vehicle manufacturer that provides commercial and specialized vehicles to Israeli occupation authorities and US police and immigration agencies.",
    "source_url": "https://investigate.afsc.org/company/ford",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -874,6 +960,7 @@
    "description": "A subsidiary of multinational software company Asseco and parent company of Matrix IT and other subsidiaries that provide security systems and IT services to illegal Israeli settlements, the Israeli military, and the Israeli Ministry of Defense.",
    "source_url": "https://investigate.afsc.org/company/formula-sys-1985",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -883,6 +970,7 @@
    "description": "A Chinese multinational conglomerate that owns AHAVA, which operates in an illegal Israeli settlement despite its denial.",
    "source_url": "https://investigate.afsc.org/company/fosun-international",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -892,6 +980,7 @@
    "description": "An Israeli apparel and accessories retailer that has stores in multiple illegal settlements in the occupied West Bank under its brands Fox, Foot Locker , Fox, Laline, and The Children's Place , according to Who Profits .",
    "source_url": "https://investigate.afsc.org/company/fox-wizel",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -901,6 +990,7 @@
    "description": "One of Israel's largest private security firms and a former subsidiary of G4S. It provides security services and equipment to illegal Israeli settlements, the Israeli military, and the Israeli police and prison systems.",
    "source_url": "https://investigate.afsc.org/company/g1-secure-solutions",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine; illegal Israeli settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -910,6 +1000,7 @@
    "description": "One of the world's largest weapons companies. It manufactures engines for multiple weapon systems that are routinely used in war crimes against Palestinian civilians and infrastructure for a power plant in the occupied Syrian Golan.",
    "source_url": "https://investigate.afsc.org/company/ge-aero",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources; Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -919,6 +1010,7 @@
    "description": "Genasys, formerly the Long Range Acoustic Device (LRAD) Corporation, specializes in manufacturing acoustic hailing systems. Its flagship product, the Long Range Acoustic Device (LRAD), is used by police, military personnel, and immigration authorities in the US and abroad.",
    "source_url": "https://investigate.afsc.org/company/genasys",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -928,6 +1020,7 @@
    "description": "The fifth-largest military contractor in the world. It manufactures weapons that are used by the Israeli military against Palestinian civilians and surveillance technology that is used to monitor and surveil the U.S.–Mexico border and immigrant communities.",
    "source_url": "https://investigate.afsc.org/company/general-dynamics",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -937,6 +1030,7 @@
    "description": "A US automaker whose engines power vehicles used by the Israeli military and whose trucks have been used by Israeli military and police forces to surveil Palestinians and for other occupation-related purposes. It supplies vehicles to US police, prison, and immigration authorities.",
    "source_url": "https://investigate.afsc.org/company/general-motors",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Wall and Checkpoints in Palestine.",
    "first_seen": "2026-11-08"
   },
   {
@@ -946,6 +1040,7 @@
    "description": "An Israeli company that manufactures products for bathrooms and kitchens. It operates a factory in an illegal Israeli settlement in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/hamat-group",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -955,6 +1050,7 @@
    "description": "A Chinese manufacturer of surveillance cameras and software, AI systems, access control technology, and other products. Its equipment is used to surveil Palestinians in the occupied West Bank and by prison and police agencies worldwide.",
    "source_url": "https://investigate.afsc.org/company/hangzhou-hik-vision",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine.",
    "first_seen": "2026-11-08"
   },
   {
@@ -964,6 +1060,7 @@
    "description": "One of Israel's largest insurance companies. It routinely finances and insures construction projects in Israel's illegal settlements throughout the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/harel-insurance-inv",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal settlement enterprise; exploitation of natural resources.",
    "first_seen": "2026-11-08"
   },
   {
@@ -973,6 +1070,7 @@
    "description": "The parent company of Korea Shipbuilding and its subsidiary Hyundai Heavy Industries , whose products are used to demolish homes and to construct illegal settlements in the occupied West Bank and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/hd-hyundai",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -982,6 +1080,7 @@
    "description": "The world's largest shipbuilding company and a major heavy equipment manufacturer. Its products are used to demolish homes and to construct illegal settlements in the occupied West Bank and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/hd-hyundai-heavy",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Weapons and Military Equipment; illegal Israeli settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -991,6 +1090,7 @@
    "description": "The parent company of HD Hyundai Heavy Industries , whose products are used to demolish homes and to construct illegal settlements in the occupied West Bank and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/hd-korea-shipbuilding",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1000,6 +1100,7 @@
    "description": "The world's largest cement producer and a leader in the production of aggregates. Operates quarries and manufacturing facilities in the occupied West Bank. Its products have been used to build and expand illegal settlements.",
    "source_url": "https://investigate.afsc.org/company/heidelberg-materials",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1009,6 +1110,7 @@
    "description": "A US multinational high tech company, previously part of the Hewlett-Packard Company. Provides equipment to the discriminatory Israeli population registry and prison system.",
    "source_url": "https://investigate.afsc.org/company/hewlett-packard",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Discrimination.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1018,6 +1120,7 @@
    "description": "An Israeli IT company that operates multiple projects supporting the Israeli occupation of Palestine. It operates in illegal settlements and manages parts of Israel's discriminatory population registry system.",
    "source_url": "https://investigate.afsc.org/company/hilan",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1027,6 +1130,7 @@
    "description": "A Japanese multinational conglomerate in the communications, infrastructure, electronics, transportation, heavy machinery, and financial industries, among others. Provides equipment that Israel uses to demolish homes in the occupied Palestinian territory.",
    "source_url": "https://investigate.afsc.org/company/hitachi",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1036,6 +1140,7 @@
    "description": "A US manufacturer of components that are integrated into multiple weapons systems used in war crimes.",
    "source_url": "https://investigate.afsc.org/company/honeywell",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1045,6 +1150,7 @@
    "description": "A private US government contractor, based in Florida, that recruited employees to work for the Department of Defense's \"Tiger Team,\" which was assembled after October 7, 2023, to \"expedite weapons exports to Israel.\"",
    "source_url": "https://investigate.afsc.org/company/hoplite-group",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1054,6 +1160,7 @@
    "description": "One of Israel's largest companies, which makes fertilizers and chemicals from minerals that it extracts from the Dead Sea. It has provided services to and conducted agricultural experiments in illegal Israeli settlements in the occupied West Bank and Golan Heights. The products that it manufactures have been used in multiple illegal settlements.",
    "source_url": "https://investigate.afsc.org/company/icl-group",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1072,6 +1179,7 @@
    "description": "A private Israeli manufacturer of GPS protection and navigation systems for drones. It has provided these systems to the Israeli military for use in Gaza.",
    "source_url": "https://investigate.afsc.org/company/infinidome",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1099,6 +1207,7 @@
    "description": "One of the largest IT companies in the world. It provides technologies to the Israeli military and operates Israel’s discriminatory population registry.",
    "source_url": "https://investigate.afsc.org/company/ibm",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Discrimination; Weapons and Military Equipment; illegal settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1108,6 +1217,7 @@
    "description": "Israel's 2nd largest weapon company. Makes surveillance and killer drones and other weapon systems used against civilians. Has facilities in illegal settlements in the occupied West Bank and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/IAI",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Settlement Industry; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1117,6 +1227,7 @@
    "description": "One of Israel's largest banks. Financed the construction of housing projects in multiple illegal settlements in the occupied Palestinian territory. Has branches in illegal settlements.",
    "source_url": "https://investigate.afsc.org/company/israel-discount-bank",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1126,6 +1237,7 @@
    "description": "A Chinese manufacturer of solar energy systems. Provides solar panels for a solar farm in an illegal Israeli settlement in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/ja-solar-technology",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1135,6 +1247,7 @@
    "description": "An Indian multinational manufacturing company. Its subsidiary NaanDan Jain Irrigation carries out irrigation projects in and provides services to illegal Israeli settlements in the occupied West Bank and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/jain-irrigation-systems",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1144,6 +1257,7 @@
    "description": "A manufacturer of construction equipment whose heavy machinery has been used for years by Israeli authorities to demolish Palestinian homes, farmland, and infrastructure; construct illegal Israeli settlements in the occupied West Bank; build checkpoints and parts of the wall around Gaza; and carry out \" urban warfare .\"",
    "source_url": "https://investigate.afsc.org/company/jcb",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1153,6 +1267,7 @@
    "description": "A privately owned US cargo airline that has transported weapons from the US to Israel during the Gaza genocide.",
    "source_url": "https://investigate.afsc.org/company/kalitta-air",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1162,6 +1277,7 @@
    "description": "A Dutch investment company that develops and manages assets and projects in real estate and water infrastructure. Through its subsidiary TAHAL Group, the company has carried out multiple projects in illegal Israeli settlements in the occupied Palestinian territory.",
    "source_url": "https://investigate.afsc.org/company/kardan",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal Israeli settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1171,6 +1287,7 @@
    "description": "A Norwegian multinational company operating in the marine, weapons, aerospace, oil and gas, and utilities industries. Its subsidiary Kongsberg Defence & Aerospace owns 25% of Norwegian weapons manufacturer Nammo .",
    "source_url": "https://investigate.afsc.org/company/kongsberg-gruppen",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1180,6 +1297,7 @@
    "description": "A US weapons manufacturer that provides phone tracking devices and other equipment to the Israeli military and US immigration authorities. It used to provide surveillance technologies for use along the US–Mexico border and at Israeli military checkpoints.",
    "source_url": "https://investigate.afsc.org/company/l3harris",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1189,6 +1307,7 @@
    "description": "A large Israeli construction, infrastructure, and drilling company. Its subsidiaries Africa Israel and Danya Cebus are involved in several construction and infrastructure projects in illegal Israeli settlements in the occupied Palestinian territory.",
    "source_url": "https://investigate.afsc.org/company/lapidoth-capital",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1198,6 +1317,7 @@
    "description": "An Italian weapons manufacturer that provides the Israeli Navy with warship guns.",
    "source_url": "https://investigate.afsc.org/company/leonardo",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1207,6 +1327,7 @@
    "description": "An Israeli construction and development company that has provided services and infrastructure to illegal Israeli settlements and military checkpoints in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/lesico",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1216,6 +1337,7 @@
    "description": "A privately owned, Oregon-based US manufacturer of scopes, sights, and binoculars. Its telescopic rifle scopes are widely used by Israeli military sniper units.",
    "source_url": "https://investigate.afsc.org/company/leupold-stevens",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1234,6 +1356,7 @@
    "description": "The parent company of TripAdvisor , an American online travel and tourism company whose flagship website, TripAdvisor.com, lists accommodations and activities in illegal Israeli settlements on occupied Palestinian and Syrian land.",
    "source_url": "https://investigate.afsc.org/company/liberty-tripadvisor-hldgs",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1243,6 +1366,7 @@
    "description": "An Israeli company that specializes in quick deployments of illegal settlement outposts in the occupied West Bank and participated in demolitions of residential neighborhoods in the Gaza Strip in 2024.",
    "source_url": "https://investigate.afsc.org/company/libi-construction",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1252,6 +1376,7 @@
    "description": "An arms manufacturer that has provided the Israeli military with robotic dogs used in the Gaza genocide.",
    "source_url": "https://investigate.afsc.org/company/lig-defense-aerospace",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1261,6 +1386,7 @@
    "description": "The world’s largest military company. It manufactures weapons that are routinely used by the Israeli military against Palestinian civilians and reconnaissance aircraft that are used by US immigration authorities to monitor the US–Mexico border.",
    "source_url": "https://investigate.afsc.org/company/lockheed-martin",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1270,6 +1396,7 @@
    "description": "A Swiss manufacturer of computer peripherals. The Israeli military uses its gaming controllers to fly killer drones.",
    "source_url": "https://investigate.afsc.org/company/logitech",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1279,6 +1406,7 @@
    "description": "An Israeli IT company that operates in an illegal Israeli settlement in the occupied Palestinian territory and conducts projects for the Israeli military.",
    "source_url": "https://investigate.afsc.org/company/malam-team",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1288,6 +1416,7 @@
    "description": "A French heavy equipment manufacturer. It makes cranes that have been used in the construction and maintenance of the separation wall in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/manitou-bf",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Wall and Checkpoints in Palestine.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1297,6 +1426,7 @@
    "description": "An Israeli IT service management company and subsidiary of Formula Systems . It provides services and technology to illegal Israeli settlements, the Israeli military, and the Israel Police and Prison Services, and operates one branch in an illegal settlement in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/matrix-it",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Weapons and Military Equipment; illegal Israeli settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1306,6 +1436,7 @@
    "description": "A private US manufacturer—owned by Israeli company Shladot—of David Urban Light Armored Vehicles. These vehicles are used by the Israeli military and are routinely used in human rights violations in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/mdt-armor",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1315,6 +1446,7 @@
    "description": "An Israeli real estate firm. Develops shopping malls in illegal settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/mega-or-holdings",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1324,6 +1456,7 @@
    "description": "Israel's largest grower and exporter of various fruits and vegetables. It owns and operates dozens of orchards and facilities in the occupied West Bank and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/mehadrin",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1333,6 +1466,7 @@
    "description": "The Israeli national state-owned water company, which operates throughout the occupied Palestinian and Syrian territories, extracting water in occupied territories and providing water to Israel's illegal settlement enterprise.",
    "source_url": "https://investigate.afsc.org/company/mekorot",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1342,6 +1476,7 @@
    "description": "One of Israel's largest insurance companies. It routinely finances construction projects in Israel's illegal settlements throughout the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/menorah-mivtachim-holdings",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal settlement enterprise; exploitation of natural resources.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1351,6 +1486,7 @@
    "description": "A German multinational automotive company that supplies the Israeli military with tank transporters.",
    "source_url": "https://investigate.afsc.org/company/mercedes-benz-group",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1360,6 +1496,7 @@
    "description": "An Israeli development, construction and real estate company. Builds residential and commercial projects in illegal settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/meshulam-levinstein",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1369,6 +1506,7 @@
    "description": "The parent company of Facebook, Instagram, WhatsApp, and other platforms. Its social media platforms discriminate against Palestinians and have been implicated in the surveillance of Palestinian civilians.",
    "source_url": "https://investigate.afsc.org/company/meta-platforms",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Discrimination; illegal Israeli settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1378,6 +1516,7 @@
    "description": "One of the world's largest companies. Its technologies are used by the Israeli military and police and by US government agencies to surveil immigrant communities and manage prisons.",
    "source_url": "https://investigate.afsc.org/company/microsoft",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1387,6 +1526,7 @@
    "description": "One of Israel's largest insurance companies. It routinely finances and insures construction projects in Israel's illegal settlements throughout the occupied West Bank and provides financial services to illegal settlement councils.",
    "source_url": "https://investigate.afsc.org/company/migdal-insurance-finl",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal settlement enterprise.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1396,6 +1536,7 @@
    "description": "A US-based multinational minerals company. Its products are used in the construction of a water system for illegal settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/minerals-technologies",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1414,6 +1555,7 @@
    "description": "One of Israel's largest real estate companies, specializes in properties for industrial or commercial use. Owns multiple industrial spaces in the occupied West Bank and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/mivne-real-estate-kd",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1423,6 +1565,7 @@
    "description": "A major Israeli bank. Financed the construction of multiple illegal settlements in the occupied Palestinian territory. Has branches in illegal settlements. Discriminates against Palestinian citizens of Israel.",
    "source_url": "https://investigate.afsc.org/company/mizrahi-tefahot-bank",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Discrimination; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1432,6 +1575,7 @@
    "description": "An Israeli construction and real estate development company that constructs residential and commercial projects in illegal Israeli settlements in the occupied Palestinian territory.",
    "source_url": "https://investigate.afsc.org/company/mordechai-aviv-taasiot",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1441,6 +1585,7 @@
    "description": "A US-based communications and surveillance company. Its surveillance products are used in US prisons, along the US–Mexico border, and by US police departments. Its equipment is installed in illegal Israeli settlements and along the separation wall in the occupied West Bank and is used by the Israeli military, police, and prison service.",
    "source_url": "https://investigate.afsc.org/company/motorola-solns",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1450,6 +1595,7 @@
    "description": "A privately owned US cargo and passenger airline that has transported weapons from the US to Israel during the Gaza genocide.",
    "source_url": "https://investigate.afsc.org/company/national-airlines",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1459,6 +1605,7 @@
    "description": "An Italian furniture manufacturer that has a store in an illegal settlement in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/natuzzi",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1468,6 +1615,7 @@
    "description": "Partners with Chevron and other companies to extract fossil gas from the Eastern Mediterranean Sea and partially owns the East Mediterranean Gas Pipeline which illegally runs through Gaza’s waters.",
    "source_url": "https://investigate.afsc.org/company/newmed-energy",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1477,6 +1625,7 @@
    "description": "An Israeli infrastructure company that operates a wind energy project in the occupied Golan Heights and has provided communication infrastructure to the Israeli military.",
    "source_url": "https://investigate.afsc.org/company/nextcom",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1486,6 +1635,7 @@
    "description": "An Israeli startup that manufactures cameras for weapons systems used by the Israeli military.",
    "source_url": "https://investigate.afsc.org/company/nextvision",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1495,6 +1645,7 @@
    "description": "A public-private Norwegian-Finnish weapons company that manufactures munitions used by the Israeli military.",
    "source_url": "https://investigate.afsc.org/company/nammo",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1504,6 +1655,7 @@
    "description": "The world’s third-largest military company. It manufactures weapons that are used by the Israeli military against Palestinian civilians and surveillance technologies used by US immigration authorities to monitor the US–Mexico border.",
    "source_url": "https://investigate.afsc.org/company/northrop-grumman",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1513,6 +1665,7 @@
    "description": "The world’s largest manufacturer of AI hardware. The Israeli military uses several Nvidia products and services.",
    "source_url": "https://investigate.afsc.org/company/nvidia",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1522,6 +1675,7 @@
    "description": "A manufacturer of drones for the Israeli military",
    "source_url": "https://investigate.afsc.org/company/ondas",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1531,6 +1685,7 @@
    "description": "One of Israel's largest IT companies. Its subsidiary Tescom has facilities in an illegal settlement in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/one-software-technologies",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1540,6 +1695,7 @@
    "description": "An Israeli manufacturer of security and perimeter protection technology. Its equipment is installed in illegal Israeli settlements and the separation wall in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/orad",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine; separation wall.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1549,6 +1705,7 @@
    "description": "A Mexican company (formerly Mexichem) operating in the materials, agriculture, and infrastructure industries. Its Israeli subsidiary Netafim, which specializes in precision-irrigation technologies, provides its products and services to several illegal settlements in the occupied Palestinian territory.",
    "source_url": "https://investigate.afsc.org/company/orbia",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1558,6 +1715,7 @@
    "description": "An Israeli development and engineering firm. Operates a quarry and factory in the occupied West Bank and involved in illegal settlement construction.",
    "source_url": "https://investigate.afsc.org/company/oron-group",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1567,6 +1725,7 @@
    "description": "An American industrial company that provides specialty trucks and military vehicles to the Israeli military.",
    "source_url": "https://investigate.afsc.org/company/oshkosh",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Settlement Industry; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1576,6 +1735,7 @@
    "description": "A US-based manufacturer of security and inspection systems, which are used at US border checkpoints and Israeli military checkpoints in the occupied Palestinian territory.",
    "source_url": "https://investigate.afsc.org/company/osi-systems",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Wall and Checkpoints in Palestine.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1585,6 +1745,7 @@
    "description": "A Spanish engineering firm that worked as a subcontractor for Israeli company Oron to expand the \"Tunnel Road\" (Route 60), which serves the Gush Etzion illegal settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/ossa",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1594,6 +1755,7 @@
    "description": "A private Florida-based shipping company, owned by Saltchuk Resources, Inc., that has contracted with the Israeli government to deliver JP-8 aviation fuel from Valero 's refinery in Texas to the Israeli Air Force during the Gaza genocide.",
    "source_url": "https://investigate.afsc.org/company/overseas-shipholding-group",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1603,6 +1765,7 @@
    "description": "A militarized high-tech data analytics firm that enables Israeli war crimes, US deportations and military operations, and controversial policing tactics",
    "source_url": "https://investigate.afsc.org/company/palantir",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1612,6 +1775,7 @@
    "description": "One of the largest Israeli providers of cellular phone services. Has hundreds of antennas and other communications facilities in the occupied West Bank and Golan Heights. Services illegal settlements and military bases in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/partner-communications-co",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1621,6 +1785,7 @@
    "description": "A global leader in online payments and money transfers. Discriminates against Palestinians in its services.",
    "source_url": "https://investigate.afsc.org/company/paypal-holdings",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Discrimination.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1630,6 +1795,7 @@
    "description": "Israel's largest fuel and gas retailer, supplying Israel's illegal settlements, military, police, and prisons.",
    "source_url": "https://investigate.afsc.org/company/paz",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1648,6 +1814,7 @@
    "description": "One of Israel's largest insurance companies. It routinely finances and insures construction and infrastructure projects in Israel's illegal settlements throughout the occupied West Bank and Golan Heights and provides financial services to illegal settlement councils.",
    "source_url": "https://investigate.afsc.org/company/phoenix-financial",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal settlement enterprise; exploitation of natural resources.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1657,6 +1824,7 @@
    "description": "A private Israeli manufacturer of military vehicles. Its armored vehicles have been used by the Israeli military in the Gaza genocide.",
    "source_url": "https://investigate.afsc.org/company/plasan",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1666,6 +1834,7 @@
    "description": "Headquartered in Medina, Minnesota, Polaris provides all-terrain vehicles to the Israeli military, illegal settlements, as well as US police and border patrol.",
    "source_url": "https://investigate.afsc.org/company/polaris",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Military Contractors/Suppliers/Logistics; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1684,6 +1853,7 @@
    "description": "An Israeli state-owned weapons manufacturer that makes missiles, drones, and other weapons systems for the Israeli military.",
    "source_url": "https://investigate.afsc.org/company/rafael",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1693,6 +1863,7 @@
    "description": "Israel’s third largest grocery store chain. Owns real estate and operates stores in multiple illegal settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/rami-levi-chain-stores",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1702,6 +1873,7 @@
    "description": "Contributes to Israeli energy apartheid and bid to explore fossil gas in Palestinian territorial waters.",
    "source_url": "https://investigate.afsc.org/company/ratio-energies",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1711,6 +1883,7 @@
    "description": "One of the world’s largest real estate companies. Sells and rents real estate in multiple illegal settlements in the occupied West Bank. Has a franchised office in a settlement.",
    "source_url": "https://investigate.afsc.org/company/remax-hldgs",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1720,6 +1893,7 @@
    "description": "A German company that makes transmissions for Israel's Merkava battle tank and Namer armored personnel carrier.",
    "source_url": "https://investigate.afsc.org/company/renk-group",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1729,6 +1903,7 @@
    "description": "A weapons manufacturer that provides Israel with bombs used in war crimes",
    "source_url": "https://investigate.afsc.org/company/repkon",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1738,6 +1913,7 @@
    "description": "A Montana-based company that specializes in AI-based tactical situational awareness and provided its Farsight product to the Israeli military in 2024, during its genocidal war on the occupied Gaza Strip.",
    "source_url": "https://investigate.afsc.org/company/reveal-technology",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1747,6 +1923,7 @@
    "description": "Germany’s largest weapons manufacturer has deep collaborations with Israeli weapons manufacturers and makes components for the F-35 fighter jet. There is inconclusive evidence over Israel receiving Rheinmetall tank ammunition in 2024.",
    "source_url": "https://investigate.afsc.org/company/rheinmetall",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1756,6 +1933,7 @@
    "description": "A French furniture manufacturer that has a store in an illegal settlement in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/roche-bobois",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1765,6 +1943,7 @@
    "description": "The UK's second largest weapons manufacturer. Its German subsidiary MTU makes the engines for Israel's battle tanks, armored personnel carriers, and warships.",
    "source_url": "https://investigate.afsc.org/company/rolls-royce-hldgs",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1774,6 +1953,7 @@
    "description": "An Israeli agricultural technology company that provides climate management technologies to illegal Israeli settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/roots-sustainable",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1783,6 +1963,7 @@
    "description": "An Israeli construction company that has built residential housing projects in illegal Israeli settlements in the occupied West Bank. It previously constructed facilities for the Israeli military.",
    "source_url": "https://investigate.afsc.org/company/rotshtein-realestate",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1792,6 +1973,7 @@
    "description": "The world's second-largest military company, formerly known as Raytheon Technologies. It makes missiles, bombs, components for fighter jets, and other weapon systems used by the Israeli military against Palestinian civilians. Its surveillance technology is also used to monitor the U.S.–Mexico border.",
    "source_url": "https://investigate.afsc.org/company/rtx",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1801,6 +1983,7 @@
    "description": "A maritime defense and ocean research company that provides naval drones to the Israeli Navy.",
    "source_url": "https://investigate.afsc.org/company/saildrone",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1810,6 +1993,7 @@
    "description": "Israel's largest commercial bakery , which has a retail location in Gilo, an illegal Israeli settlement neighborhood of occupied East Jerusalem.",
    "source_url": "https://investigate.afsc.org/company/salomon-angel",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1819,6 +2003,7 @@
    "description": "An Israeli construction and infrastructure firm that operates the Natuf quarry and concrete plant in the occupied West Bank and involved in several development projects in illegal settlements.",
    "source_url": "https://investigate.afsc.org/company/shapir-eng-industry",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1837,6 +2022,7 @@
    "description": "A private US drone manufacturer. It claims that joint US and Israeli forces have named its autonomous Nova 2 drone the world's \"Most Mission Capable Indoor Drone.\" Israel has used Nova 2 drones for \"close-quarters indoor combat\" during the Gaza genocide.",
    "source_url": "https://investigate.afsc.org/company/shield-ai",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1846,6 +2032,7 @@
    "description": "An Israeli infrastructure and construction company. Builds infrastructure and residential projects in multiple illegal settlements in the occupied West Bank and has a factory a factory in a settlement. Involved in building military checkpoints and the Gaza wall.",
    "source_url": "https://investigate.afsc.org/company/shikun-binui",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1855,6 +2042,7 @@
    "description": "One of the largest grocery store chains in Israel. It operates branches and manufactures food products in illegal Israeli settlements in the occupied West Bank and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/shufersal",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1864,6 +2052,7 @@
    "description": "A Chinese solar energy company. Its solar panels are used in illegal Israeli settlements in the occupied West Bank and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/shunfeng-intl-clean",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1873,6 +2062,7 @@
    "description": "A German multinational conglomerate with links to the Israeli occupation, the Israeli military and arms industry, and the Israeli energy sector.",
    "source_url": "https://investigate.afsc.org/company/siemens",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Military Contractors/Suppliers/Logistics; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1882,6 +2072,7 @@
    "description": "A private contractor that recruited employees for the Israel Significant Initiatives Group, a program established after Oct. 7, 2023, by the US Army Office of Defense Exports and Cooperation to facilitate arms transfers to Israel.",
    "source_url": "https://investigate.afsc.org/company/sigmatech",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1891,6 +2082,7 @@
    "description": "A private Israeli company that owns several manufacturers of weapons and technologies—including firearms, missile and patrol boats, and radar tools—used by the Israeli military.",
    "source_url": "https://investigate.afsc.org/company/sk-group",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1900,6 +2092,7 @@
    "description": "A private drone manufacturer that has sent more than 100 short-range reconnaissance drones to the Israeli military, \"with more to come,\" since the beginning of the Gaza genocide. These autonomous drones are used to navigate and produce 3D scans of buildings in \"complex urban environments.\"",
    "source_url": "https://investigate.afsc.org/company/skydio",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1909,6 +2102,7 @@
    "description": "A German-owned solar energy equipment supplier whose equipment has been used at a solar field in an illegal Israeli settlement in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/sma-solar-tech",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1918,6 +2112,7 @@
    "description": "A private Israeli company whose 'smart sight' tracking technology is used by the Israeli military.",
    "source_url": "https://investigate.afsc.org/company/smartshooter",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1927,6 +2122,7 @@
    "description": "An Israeli solar power company. Its systems are installed in illegal settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/solaredge-technologies",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1936,6 +2132,7 @@
    "description": "A Belgian multinational chemical company whose products were used in the construction of a water system for illegal settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/solvay",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources; Settlement Industry; illegal Israeli settlements; Exploiting natural resources; is forbidden.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1945,6 +2142,7 @@
    "description": "A Japanese multinational conglomerate that specializes in developing and manufacturing electronic equipment, gaming consoles, instruments, and software. Its cameras are used in surveillance systems in the occupied West Bank and Gaza Strip.",
    "source_url": "https://investigate.afsc.org/company/sony-group",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1954,6 +2152,7 @@
    "description": "A private Israeli drone startup whose Viper \"suicide drones\" are used by the Israeli military.",
    "source_url": "https://investigate.afsc.org/company/spearuav",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1972,6 +2171,7 @@
    "description": "A US-based manufacturer of firearms and tactical gear. It sells its products to law enforcement agencies, the US military, and foreign militaries, including the Israeli military, which uses Ruger weapons to target Palestinians.",
    "source_url": "https://investigate.afsc.org/company/sturm-ruger-company",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1981,6 +2181,7 @@
    "description": "A private Chinese commercial drone manufacturer. The Israeli military has used its drones for multiple purposes, including as small \" assassin drones ,\" during the Gaza genocide.",
    "source_url": "https://investigate.afsc.org/company/dji",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -1990,6 +2191,7 @@
    "description": "Co-owns the Tamar fossil gas field in the eastern Mediterranean, which produces gas for the Israeli domestic market and exports to Egypt and Jordan.",
    "source_url": "https://investigate.afsc.org/company/tamar-petroleum",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2008,6 +2210,7 @@
    "description": "An Indian multinational automobile manufacturer that supplies Land Rover vehicles to the Israeli military for use in the occupied Palestinian territory.",
    "source_url": "https://investigate.afsc.org/company/tata-motors",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Weapons and Military Equipment; illegal Israeli settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2017,6 +2220,7 @@
    "description": "An Israeli solar energy company with projects in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/tera-light",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Exploitation of Natural Resources; Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2026,6 +2230,7 @@
    "description": "A US manufacturer of machinery and lift equipment for construction and infrastructure projects. Its equipment has been used in home demolitions and in the construction of Israel's separation wall, the Tel Aviv–Jerusalem railway, and military checkpoints.",
    "source_url": "https://investigate.afsc.org/company/terex",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine; Weapons and Military Equipment; illegal Israeli settlement; separation wall.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2044,6 +2249,7 @@
    "description": "A US-based military contractor, known for its Beechcraft, Bell, Cessna, and Hawker aircraft, some of which are used to monitor the US–Mexico border and by the Israeli military.",
    "source_url": "https://investigate.afsc.org/company/textron",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2053,6 +2259,7 @@
    "description": "An Israeli real estate, construction, and development company that builds housing and commercial projects in the occupied Palestinian territory.",
    "source_url": "https://investigate.afsc.org/company/themis-gren",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2062,6 +2269,7 @@
    "description": "A German engineering company that has provided the Israeli Navy with warships and submarines",
    "source_url": "https://investigate.afsc.org/company/thyssenkrupp",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2071,6 +2279,7 @@
    "description": "An Israeli staffing agency for the private security industry. Its subsidiary Reshef Security provides security services to illegal Israeli settlements, infrastructure projects, and military checkpoints in the occupied West Bank and Golan Heights.",
    "source_url": "https://investigate.afsc.org/company/tigbur",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine; illegal Israeli settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2080,6 +2289,7 @@
    "description": "A Dutch technology company whose surveillance cameras are used to surveil Palestinians in the occupied West Bank and by prison and police agencies worldwide.",
    "source_url": "https://investigate.afsc.org/company/tkh",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine; illegal Israeli settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2098,6 +2308,7 @@
    "description": "One of the world's largest automakers. Its vehicles are routinely and extensively used by the Israeli military in committing human rights violations in the occupied Palestinian and Syrian territories.",
    "source_url": "https://investigate.afsc.org/company/toyota",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Settlement Industry; Weapons and Military Equipment; illegal settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2107,6 +2318,7 @@
    "description": "A German manufacturer of commercial vehicles and engineering equipment, majority-owned by Volkswagen . It provides Israel with MAN vehicles, which are converted there into The Skunk , a crowd control weapon designed specifically for the military occupation. In addition, MAN buses are used by Egged , a large Israeli bus company that serves many illegal settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/traton",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2116,6 +2328,7 @@
    "description": "An American digital travel and tourism company that owns and operates several search and booking websites. Its flagship website, TripAdvisor.com, lists many accommodations in illegal settlements on occupied Palestinian and Syrian land.",
    "source_url": "https://investigate.afsc.org/company/tripadvisor",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal Israeli settlements; in violation of international law.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2125,6 +2338,7 @@
    "description": "A US multinational oil & gas company. Provides Israel with fuel for aircraft used by the Israeli air force against Palestinian civilians.",
    "source_url": "https://investigate.afsc.org/company/valero-energy",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2134,6 +2348,7 @@
    "description": "An Israeli company that operates in construction, real estate, and archive services fields. It owns and operates industrial offices, rental properties, and archival facilities in several illegal Israeli settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/villar-international",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal Israeli settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2143,6 +2358,7 @@
    "description": "VINCI's subsidiary SEMI led the project to electrify the Tel Aviv-Jerusalem railway, which crosses into the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/vinci",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2152,6 +2368,7 @@
    "description": "A German manufacturer of commercial vehicles and engineering equipment. Its subsidiary Traton provides Israel with MAN vehicles, which are converted into The Skunk , a crowd control weapon designed specifically for the military occupation. In addition, MAN buses are used by Egged , a large Israeli bus company that serves many illegal settlements in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/volkswagen",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2161,6 +2378,7 @@
    "description": "A Swedish multinational manufacturer of trucks, buses, construction equipment, and industrial systems. Its vehicles and equipment have been used in demolitions of Palestinians' homes and in the construction of illegal Israeli settlements and settlement infrastructure in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/volvo",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; Wall and Checkpoints in Palestine; Weapons and Military Equipment; illegal Israeli settlements; military checkpoints; separation wall.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2170,6 +2388,7 @@
    "description": "A privately owned US commercial cargo airline that has transported weapons from the US to Israel during the Gaza genocide.",
    "source_url": "https://investigate.afsc.org/company/western-global-airlines",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2179,6 +2398,7 @@
    "description": "A US weapons manufacturer that makes components for multiple weapons systems used by Israel to target civilians.",
    "source_url": "https://investigate.afsc.org/company/woodward",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2188,6 +2408,7 @@
    "description": "A Canadian management and consultancy services firm that is involved in several transportation projects in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/wsp-global",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry; illegal Israeli settlements.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2197,6 +2418,7 @@
    "description": "A US-based owner and operator of hotels and resorts that has a hotel in an illegal settlement in the occupied West Bank.",
    "source_url": "https://investigate.afsc.org/company/wyndham-hotels-resorts",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2206,6 +2428,7 @@
    "description": "A private Israeli company that makes drones for the Israeli and US Xtend",
    "source_url": "https://investigate.afsc.org/company/xtend",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Gaza Genocide; Weapons and Military Equipment.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2215,6 +2438,7 @@
    "description": "An Israeli construction and infrastructure company that conducts projects in illegal Israeli settlements in the occupied Palestinian territory. Its subsidiary GreenNet operates a waste management facility in an illegal settlement in occupied East Jerusalem.",
    "source_url": "https://investigate.afsc.org/company/yaacobi-brothers-group",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Settlement Industry.",
    "first_seen": "2026-11-08"
   },
   {
@@ -2224,6 +2448,7 @@
    "description": "Israel's largest shipping company and one of the main shippers of weapons and military equipment to Israel.",
    "source_url": "https://investigate.afsc.org/company/zim",
    "source_date": "2026-11-10",
+   "reason": "AFSC issues: Military Contractors/Suppliers/Logistics.",
    "first_seen": "2026-11-08"
   },
   {

@@ -6,14 +6,25 @@
     "chevron.com",
     "chevronwithtechron.com",
     "caltex.com",
-    "texaco.com"
+    "texaco.com",
+    "chevron.ca",
+    "caltex.com.au",
+    "caltex.co.za",
+    "chevron.co.uk",
+    "havoline.com",
+    "delo.com",
+    "chevronphillips.com"
    ],
    "brands": [
     "Chevron",
     "Caltex",
     "Texaco",
     "Havoline",
-    "Delo"
+    "Delo",
+    "Chevron Phillips",
+    "Techron",
+    "Chevron Corporation",
+    "Caltex Australia"
    ],
    "alternatives": [
     {
@@ -24,10 +35,20 @@
   },
   "Intel": {
    "domains": [
-    "intel.com"
+    "intel.com",
+    "mobileye.com",
+    "intel.co.uk",
+    "intel.de",
+    "intel.in",
+    "intel.cn"
    ],
    "brands": [
-    "Intel"
+    "Intel",
+    "Intel Core",
+    "Xeon",
+    "Intel Arc",
+    "Mobileye",
+    "Intel Gaudi"
    ],
    "alternatives": [
     {
@@ -42,11 +63,25 @@
   "DELL": {
    "domains": [
     "dell.com",
-    "alienware.com"
+    "alienware.com",
+    "dell.ca",
+    "dell.co.uk",
+    "dell.de",
+    "dell.in",
+    "dellemc.com",
+    "vmware.com",
+    "delltechnologies.com"
    ],
    "brands": [
     "Dell",
-    "Alienware"
+    "Alienware",
+    "Dell Technologies",
+    "Dell XPS",
+    "Dell Latitude",
+    "Dell Inspiron",
+    "Dell Precision",
+    "Dell EMC",
+    "VMware"
    ],
    "alternatives": [
     {
@@ -67,10 +102,20 @@
    "domains": [
     "siemens.com",
     "siemens-home.bsh-group.com",
-    "siemens-healthineers.com"
+    "siemens-healthineers.com",
+    "siemens.de",
+    "siemens.co.uk",
+    "siemens-energy.com",
+    "siemensgamesa.com",
+    "mobility.siemens.com"
    ],
    "brands": [
-    "Siemens"
+    "Siemens",
+    "Siemens Healthineers",
+    "Siemens Mobility",
+    "Siemens Gamesa",
+    "Siemens Digital Industries",
+    "Siemens Smart Infrastructure"
    ],
    "alternatives": [
     {
@@ -147,9 +192,8 @@
      "name": "Nintendo Switch or PlayStation in place of Xbox"
     }
    ],
-   "note": "The consumer boycott covers Xbox and Microsoft gaming; other Microsoft sites carry the pressure label",
    "pressure_split": {
-    "name": "Microsoft (beyond Xbox and gaming)",
+    "name": "Microsoft",
     "domains": [
      "microsoft.com",
      "bing.com",
@@ -202,7 +246,9 @@
      "skype.com": "Skype",
      "msn.com": "MSN"
     }
-   }
+   },
+   "boycott_name": "Xbox and Microsoft gaming",
+   "boycott_description": "The BDS movement, in collaboration with allied Microsoft workers (No Azure for Apartheid), is calling for pressure on Microsoft wherever possible when reasonable alternatives exist, including boycotting Microsoft’s Xbox and gaming."
   },
   "Carrefour": {
    "domains": [
@@ -212,10 +258,24 @@
     "carrefour.it",
     "carrefour.be",
     "carrefour.com.br",
-    "carrefouruae.com"
+    "carrefouruae.com",
+    "carrefour.pl",
+    "carrefour.ro",
+    "carrefour.com.ar",
+    "carrefour.com.tw",
+    "carrefour.com.eg",
+    "carrefour.ae",
+    "carrefour.sa",
+    "atacadao.com.br"
    ],
    "brands": [
-    "Carrefour"
+    "Carrefour",
+    "Carrefour City",
+    "Carrefour Express",
+    "Carrefour Market",
+    "Carrefour Hypermarket",
+    "Atacadão",
+    "Carrefour Bio"
    ],
    "alternatives": [
     {
@@ -233,10 +293,16 @@
     "axa.be",
     "axa.it",
     "axa.es",
-    "axaxl.com"
+    "axaxl.com",
+    "axa-im.com",
+    "axa.com.hk"
    ],
    "brands": [
-    "AXA"
+    "AXA",
+    "AXA XL",
+    "AXA Assistance",
+    "AXA Health",
+    "AXA Investment Managers"
    ],
    "alternatives": [
     {
@@ -246,10 +312,18 @@
   },
   "Reebok": {
    "domains": [
-    "reebok.com"
+    "reebok.com",
+    "reebok.co.uk",
+    "reebok.ca",
+    "reebok.eu",
+    "reebok.com.au",
+    "reebok.in"
    ],
    "brands": [
-    "Reebok"
+    "Reebok",
+    "Reebok Classic",
+    "Reebok Nano",
+    "Reebok Club C"
    ],
    "alternatives": [
     {
@@ -268,7 +342,9 @@
   },
   "Disney+": {
    "domains": [
-    "disneyplus.com"
+    "disneyplus.com",
+    "disney.com",
+    "hotstar.com"
    ],
    "brands": [
     "Disney+",
@@ -288,10 +364,21 @@
    "domains": [
     "tevapharm.com",
     "tevausa.com",
-    "tevagenerics.com"
+    "tevagenerics.com",
+    "tevapharm.co.uk",
+    "tevacanada.com",
+    "teva.de",
+    "tevaeurope.com",
+    "actavis.com",
+    "copaxone.com"
    ],
    "brands": [
-    "Teva"
+    "Teva",
+    "Teva Pharmaceuticals",
+    "Actavis Generics",
+    "Copaxone",
+    "Ajovy",
+    "Austedo"
    ],
    "alternatives": [
     {
@@ -301,11 +388,20 @@
   },
   "SodaStream": {
    "domains": [
-    "sodastream.com"
+    "sodastream.com",
+    "sodastream.co.uk",
+    "sodastream.ca",
+    "sodastream.com.au",
+    "sodastream.de",
+    "sodastream.fr",
+    "sodastreamusa.com"
    ],
    "brands": [
     "SodaStream",
-    "Soda Stream"
+    "Soda Stream",
+    "SodaStream Terra",
+    "SodaStream Art",
+    "SodaStream Duo"
    ],
    "alternatives": [
     {
@@ -322,11 +418,18 @@
    "domains": [
     "remax.com",
     "remax.ca",
-    "remax.net"
+    "remax.net",
+    "remax.co.uk",
+    "remax.com.au",
+    "remax.com.mx",
+    "remax.eu",
+    "remax-israel.co.il"
    ],
    "brands": [
     "RE/MAX",
-    "REMAX"
+    "REMAX",
+    "RE/MAX Collection",
+    "REMAX Realty"
    ],
    "alternatives": [
     {
@@ -352,12 +455,31 @@
   },
   "McDonald’s": {
    "domains": [
-    "mcdonalds.com"
+    "mcdonalds.com",
+    "mcdonalds.ca",
+    "mcdonalds.co.uk",
+    "mcdonalds.com.au",
+    "mcdonalds.fr",
+    "mcdonalds.de",
+    "mcdonalds.es",
+    "mcdonalds.it",
+    "mcdelivery.com",
+    "mcdonalds.co.in",
+    "mcdonalds.com.mx"
    ],
    "brands": [
     "McDonald's",
     "McDonald’s",
-    "McDonalds"
+    "McDonalds",
+    "McCafé",
+    "McCafe",
+    "Big Mac",
+    "Happy Meal",
+    "McFlurry",
+    "McNuggets",
+    "Chicken McNuggets",
+    "Egg McMuffin",
+    "McDelivery"
    ],
    "alternatives": [
     {
@@ -369,13 +491,41 @@
    "domains": [
     "coca-cola.com",
     "coca-colacompany.com",
-    "coke.com"
+    "coke.com",
+    "sprite.com",
+    "fanta.com",
+    "powerade.com",
+    "minutemaid.com",
+    "smartwater.com",
+    "costa.co.uk",
+    "costacoffee.com",
+    "innocentdrinks.co.uk",
+    "coca-cola.co.uk",
+    "coca-cola.ca",
+    "cocacola.es",
+    "coca-cola.com.au"
    ],
    "brands": [
     "Coca-Cola",
     "Coca Cola",
     "Coke Zero",
-    "Diet Coke"
+    "Diet Coke",
+    "Sprite",
+    "Fanta",
+    "Dasani",
+    "Minute Maid",
+    "Powerade",
+    "Fuze Tea",
+    "Smartwater",
+    "Vitaminwater",
+    "Glacéau",
+    "Costa Coffee",
+    "Schweppes",
+    "Honest Tea",
+    "Innocent",
+    "Georgia Coffee",
+    "Diet Coke Zero",
+    "Coke Cherry"
    ],
    "alternatives": [
     {
@@ -388,10 +538,21 @@
    "domains": [
     "bk.com",
     "burgerking.com",
-    "burgerking.co.uk"
+    "burgerking.co.uk",
+    "burgerking.ca",
+    "burgerking.fr",
+    "burgerking.de",
+    "burgerking.es",
+    "burgerking.com.au",
+    "burgerking.in",
+    "burgerking.com.br",
+    "bk.ca"
    ],
    "brands": [
-    "Burger King"
+    "Burger King",
+    "Whopper",
+    "Burger King Express",
+    "BK"
    ],
    "alternatives": [
     {
@@ -401,12 +562,18 @@
   },
   "Papa John’s": {
    "domains": [
-    "papajohns.com"
+    "papajohns.com",
+    "papajohns.co.uk",
+    "papajohns.ca",
+    "papajohns.com.mx",
+    "papajohns.ae",
+    "papajohns.in"
    ],
    "brands": [
     "Papa John's",
     "Papa John’s",
-    "Papa Johns"
+    "Papa Johns",
+    "Papa Johns Pizza"
    ],
    "alternatives": [
     {
@@ -416,10 +583,16 @@
   },
   "Pizza Hut": {
    "domains": [
-    "pizzahut.com"
+    "pizzahut.com",
+    "pizzahut.co.uk",
+    "pizzahut.ca",
+    "pizzahut.com.au",
+    "pizzahut.in",
+    "pizzahut.com.mx"
    ],
    "brands": [
-    "Pizza Hut"
+    "Pizza Hut",
+    "Pizza Hut Express"
    ],
    "alternatives": [
     {
@@ -431,11 +604,20 @@
    "domains": [
     "dominos.com",
     "dominos.co.uk",
-    "dominos.ca"
+    "dominos.ca",
+    "dominos.com.au",
+    "dominos.fr",
+    "dominos.in",
+    "dominos.co.in",
+    "dominos.com.mx",
+    "dominos.ie",
+    "dominospizza.com"
    ],
    "brands": [
     "Domino's",
-    "Domino’s"
+    "Domino’s",
+    "Dominos",
+    "Dominos Pizza"
    ],
    "alternatives": [
     {
@@ -446,10 +628,19 @@
   "WIX": {
    "domains": [
     "wix.com",
-    "wixsite.com"
+    "wixsite.com",
+    "wixstudio.com",
+    "wixanswers.com",
+    "editor.wix.com",
+    "wix.us"
    ],
    "brands": [
-    "Wix"
+    "Wix",
+    "Wix.com",
+    "Wix Studio",
+    "Wix Editor",
+    "Wix Stores",
+    "Wix Bookings"
    ],
    "alternatives": [
     {
@@ -476,7 +667,28 @@
     "amazon.co.jp",
     "ring.com",
     "audible.com",
-    "wholefoodsmarket.com"
+    "wholefoodsmarket.com",
+    "google.co.uk",
+    "google.ca",
+    "google.de",
+    "google.fr",
+    "google.cloud",
+    "cloud.google.com",
+    "waze.com",
+    "fitbit.com",
+    "nest.com",
+    "amazon.com.au",
+    "amazon.es",
+    "amazon.it",
+    "amazon.com.mx",
+    "amazon.com.br",
+    "aws.amazon.com",
+    "primevideo.com",
+    "twitch.tv",
+    "imdb.com",
+    "zappos.com",
+    "amazonfresh.com",
+    "music.amazon.com"
    ],
    "brands": [
     "Google Pixel",
@@ -489,7 +701,29 @@
     "Kindle",
     "Fire TV",
     "Ring Video Doorbell",
-    "Blink Outdoor"
+    "Blink Outdoor",
+    "Google",
+    "Google Cloud",
+    "YouTube",
+    "Gmail",
+    "Google Maps",
+    "Waze",
+    "Amazon",
+    "Amazon Prime",
+    "Prime Video",
+    "Amazon Web Services",
+    "AWS",
+    "Whole Foods",
+    "Whole Foods Market",
+    "Audible",
+    "Twitch",
+    "IMDb",
+    "Zappos",
+    "Alexa",
+    "Ring",
+    "Blink",
+    "Amazon Fresh",
+    "Amazon Music"
    ],
    "alternatives": [
     {
@@ -516,9 +750,39 @@
     "kayak.com",
     "agoda.com",
     "hotels.com",
-    "vrbo.com"
+    "vrbo.com",
+    "opentable.com",
+    "trivago.com",
+    "orbitz.com",
+    "travelocity.com",
+    "hotwire.com",
+    "cheaptickets.com",
+    "booking.cn",
+    "airbnb.com.au",
+    "airbnb.de",
+    "airbnb.fr",
+    "airbnb.es",
+    "airbnb.it",
+    "expedia.co.uk",
+    "expedia.ca",
+    "expedia.de"
    ],
-   "brands": [],
+   "brands": [
+    "Booking.com",
+    "Airbnb",
+    "Expedia",
+    "Hotels.com",
+    "Vrbo",
+    "Kayak",
+    "Priceline",
+    "Agoda",
+    "OpenTable",
+    "Trivago",
+    "Orbitz",
+    "Travelocity",
+    "Hotwire",
+    "CheapTickets"
+   ],
    "alternatives": [
     {
      "name": "Book directly with the hotel"

@@ -113,6 +113,36 @@ def legal_base(name):
     return name
 
 
+def norm(x):
+    return x.lower().replace('\u2019', "'").strip()
+
+
+def dedupe(entries):
+    """One company, one row. Repeats inside an entry go (case and apostrophe style ignored). A name or domain an entry shares with an
+    entry of a higher rank (boycott, organic, pressure, then the divestment lists) is dropped from the lower one, which records
+    `same_as` and keeps AFSC's reason; a lower entry left with neither brands nor domains stays as a listed company."""
+    rank = {'boycott': 0, 'organic': 1, 'pressure': 2, 'divest': 3, 'divest_db': 4}
+    held_b, held_d = {}, {}
+    for e in sorted(entries, key=lambda e: rank.get(e['kind'], 9)):
+        for k, held in (('brands', held_b), ('domains', held_d)):
+            keep, seen = [], set()
+            for x in e.get(k, []):
+                n = norm(x)
+                if n in seen:
+                    continue
+                seen.add(n)
+                if n in held and held[n] != e['name']:
+                    e.setdefault('same_as', [])
+                    if held[n] not in e['same_as']:
+                        e['same_as'].append(held[n])
+                    continue
+                keep.append(x)
+            e[k] = keep
+            for x in keep:
+                held.setdefault(norm(x), e['name'])
+    return entries
+
+
 def entries_for(key, cfg, brands):
     out, seen = [], set()
     domains = json.load(open(os.path.join(DATA, 'company_domains.json'))) if os.path.exists(os.path.join(DATA, 'company_domains.json')) else {}
@@ -145,8 +175,10 @@ def entries_for(key, cfg, brands):
                 e['short'] = b['short']
             if b and b.get('note'):
                 e['note'] = b['note']
+            if b and b.get('boycott_name'):  # the boycott part of a split company (Xbox), worded as the BDS page words it
+                e['name'], e['short'], e['description'] = b['boycott_name'], b['boycott_name'], b['boycott_description']
             out.append(e)
-    return out
+    return dedupe(out)
 
 
 def png(size, colors, kind):

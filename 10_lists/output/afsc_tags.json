@@ -1,0 +1,902 @@
+{
+ "https://investigate.afsc.org/company/asseco-poland": [
+  "Settlement Industry",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/bank-jerusalem": [
+  "Settlement Industry",
+  "illegal settlement enterprise"
+ ],
+ "https://investigate.afsc.org/company/first-intl-bank-israel": [
+  "Settlement Industry",
+  "illegal settlement enterprise"
+ ],
+ "https://investigate.afsc.org/company/formula-systems-1985": [
+  "Settlement Industry",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/ge-aero": [
+  "Exploitation of Natural Resources",
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/genasys": [
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/general-dynamics": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/honeywell": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/ibm": [
+  "Discrimination",
+  "Weapons and Military Equipment",
+  "illegal settlements"
+ ],
+ "https://investigate.afsc.org/company/kongsberg-gruppen": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/l3harris": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/lapidoth-capital": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine"
+ ],
+ "https://investigate.afsc.org/company/leonardo": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/lig-defense-aerospace": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/lockheed-martin": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/newmed-energy": [
+  "Exploitation of Natural Resources"
+ ],
+ "https://investigate.afsc.org/company/nextvision": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/northrop-grumman": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/ondas": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/oshkosh": [
+  "Gaza Genocide",
+  "Settlement Industry",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/palantir": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/paz": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/renk-group": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/rheinmetall": [
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/rolls-royce-hldgs": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/rtx": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/sturm-ruger-company": [
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/textron": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/thyssenkrupp": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/valero-energy": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/woodward": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/IAI": [
+  "Gaza Genocide",
+  "Settlement Industry",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/abb": [
+  "Exploitation of Natural Resources",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/adama": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/adani-enterprises": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/afcon-holdings": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine"
+ ],
+ "https://investigate.afsc.org/company/agilite": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/aig": [],
+ "https://investigate.afsc.org/company/aimpoint": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/air-products-chemicals": [
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/airbnb": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/allianz": [],
+ "https://investigate.afsc.org/company/allison-transmission": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/alony-hetz": [
+  "Exploitation of Natural Resources",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/alphabet": [
+  "Discrimination",
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/alstom": [],
+ "https://investigate.afsc.org/company/altice": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/am-general": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/amanet-management": [
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/amazon": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/amir-marketing-inv": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/amot-investments": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/apollo-asset-management": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/ashot-ashkelon": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/ashtrom-group": [
+  "Exploitation of Natural Resources",
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine",
+  "Israel's illegal settlement enterprise",
+  "military checkpoints at Israel's separation wall"
+ ],
+ "https://investigate.afsc.org/company/atlas-air": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/atlas-copco": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/aviva": [],
+ "https://investigate.afsc.org/company/axa": [],
+ "https://investigate.afsc.org/company/axon": [
+  "Military Contractors/Suppliers/Logistics",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/azrieli-group": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/b-gaon-holdings": [
+  "Exploitation of Natural Resources",
+  "Settlement Industry",
+  "illegal Israeli settlements",
+  "illegal Israeli settlements"
+ ],
+ "https://investigate.afsc.org/company/bae-systems": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/bank-hapoalim": [
+  "Settlement Industry",
+  "illegal settlement enterprise"
+ ],
+ "https://investigate.afsc.org/company/bank-leumi-le-israel": [
+  "Settlement Industry",
+  "illegal settlement enterprise"
+ ],
+ "https://investigate.afsc.org/company/baran-group": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/bet-shemesh-engines": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/bezeq-israeli-telecom": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine",
+  "illegal Israeli settlements",
+  "checkpoints"
+ ],
+ "https://investigate.afsc.org/company/boeing": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/booking-holdings": [
+  "Settlement Industry",
+  "illegal Israeli settlements"
+ ],
+ "https://investigate.afsc.org/company/bp": [],
+ "https://investigate.afsc.org/company/bright-dairy-food-co": [
+  "Settlement Industry",
+  "illegal Israeli settlements"
+ ],
+ "https://investigate.afsc.org/company/brp": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/c-mer-industries": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine",
+  "Weapons and Military Equipment",
+  "illegal checkpoints"
+ ],
+ "https://investigate.afsc.org/company/cadre-hldgs": [
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/caf": [
+  "Settlement Industry",
+  "Israel's illegal settlement enterprise"
+ ],
+ "https://investigate.afsc.org/company/canon": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/capital-point": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/carrefour": [
+  "Settlement Industry",
+  "illegal settlements"
+ ],
+ "https://investigate.afsc.org/company/castro-model": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/caterpillar": [
+  "Gaza Genocide",
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/cellcom-israel": [
+  "Settlement Industry",
+  "Israel's illegal settlement enterprise"
+ ],
+ "https://investigate.afsc.org/company/cellebrite": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/cemex": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine",
+  "Israel's illegal separation wall and military checkpoints",
+  "illegal Israeli settlements"
+ ],
+ "https://investigate.afsc.org/company/chevron": [],
+ "https://investigate.afsc.org/company/childrens-place": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/chubb": [],
+ "https://investigate.afsc.org/company/cisco": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/clal-insurance": [
+  "Settlement Industry",
+  "Israel's illegal settlement enterprise"
+ ],
+ "https://investigate.afsc.org/company/cnh-industrial": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine",
+  "Weapons and Military Equipment",
+  "illegal settlement enterprise",
+  "Israel's illegal separation wall"
+ ],
+ "https://investigate.afsc.org/company/coca-cola": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/colt": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/combined-systems": [
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/corsight": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/dana-petroleum": [
+  "Exploitation of Natural Resources"
+ ],
+ "https://investigate.afsc.org/company/danya-cebus": [
+  "Settlement Industry",
+  "illegal Israeli settlements",
+  "underground wall"
+ ],
+ "https://investigate.afsc.org/company/day-zimmermann": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/delek-group": [
+  "Military Contractors/Suppliers/Logistics",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/dell-technologies": [],
+ "https://investigate.afsc.org/company/delta-galil-industries": [
+  "Settlement Industry",
+  "illegal Israeli settlements"
+ ],
+ "https://investigate.afsc.org/company/dji": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/doosan": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/doosan-bobcat": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/doosan-enerbility": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/dor-alon-energy": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/duke-robotics": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/edreams-odigeo": [
+  "Settlement Industry",
+  "illegal Israeli settlements"
+ ],
+ "https://investigate.afsc.org/company/elbit-systems": [
+  "Gaza Genocide",
+  "Wall and Checkpoints in Palestine",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/elco": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/electra": [
+  "illegal settlement enterprise"
+ ],
+ "https://investigate.afsc.org/company/emtan": [
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/energix": [
+  "Exploitation of Natural Resources"
+ ],
+ "https://investigate.afsc.org/company/eni": [],
+ "https://investigate.afsc.org/company/enlight-renewable-energy": [
+  "Exploitation of Natural Resources"
+ ],
+ "https://investigate.afsc.org/company/expedia-group": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/export-investment": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/exxon-mobil": [
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/f-i-b-i-holding": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/fanuc": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/fedex": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/first-solar": [
+  "Exploitation of Natural Resources",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/flyer-defense": [
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/fn-browning": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/foot-locker": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/ford": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/formula-sys-1985": [
+  "Settlement Industry",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/fosun-international": [
+  "Exploitation of Natural Resources",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/fox-wizel": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/g1-secure-solutions": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine",
+  "illegal Israeli settlements"
+ ],
+ "https://investigate.afsc.org/company/general-motors": [
+  "Gaza Genocide",
+  "Wall and Checkpoints in Palestine"
+ ],
+ "https://investigate.afsc.org/company/hamat-group": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/hangzhou-hik-vision": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine"
+ ],
+ "https://investigate.afsc.org/company/harel-insurance-inv": [
+  "Settlement Industry",
+  "illegal settlement enterprise",
+  "exploitation of natural resources"
+ ],
+ "https://investigate.afsc.org/company/hd-hyundai": [
+  "Settlement Industry",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/hd-hyundai-heavy": [
+  "Settlement Industry",
+  "Weapons and Military Equipment",
+  "illegal Israeli settlements"
+ ],
+ "https://investigate.afsc.org/company/hd-korea-shipbuilding": [
+  "Settlement Industry",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/heidelberg-materials": [
+  "Exploitation of Natural Resources",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/hewlett-packard": [
+  "Discrimination"
+ ],
+ "https://investigate.afsc.org/company/hilan": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/hitachi": [
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/hoplite-group": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/icl-group": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/indorama-ventures": [],
+ "https://investigate.afsc.org/company/infinidome": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/intact-financial": [],
+ "https://investigate.afsc.org/company/intel": [],
+ "https://investigate.afsc.org/company/israel-discount-bank": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/ja-solar-technology": [
+  "Exploitation of Natural Resources",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/jain-irrigation-systems": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/jcb": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/kalitta-air": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/kardan": [
+  "Settlement Industry",
+  "illegal Israeli settlements"
+ ],
+ "https://investigate.afsc.org/company/lesico": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine"
+ ],
+ "https://investigate.afsc.org/company/leupold-stevens": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/liberty-mutual": [],
+ "https://investigate.afsc.org/company/liberty-tripadvisor-hldgs": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/libi-construction": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/logitech": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/maersk": [
+  "Military Contractors/Suppliers/Logistics",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/malam-team": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/manitou-bf": [
+  "Wall and Checkpoints in Palestine"
+ ],
+ "https://investigate.afsc.org/company/matrix-it": [
+  "Settlement Industry",
+  "Weapons and Military Equipment",
+  "illegal Israeli settlements"
+ ],
+ "https://investigate.afsc.org/company/mdt-armor": [
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/mega-or-holdings": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/mehadrin": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/mekorot": [
+  "Exploitation of Natural Resources",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/menorah-mivtachim-holdings": [
+  "Settlement Industry",
+  "illegal settlement enterprise",
+  "exploitation of natural resources"
+ ],
+ "https://investigate.afsc.org/company/mercedes-benz-group": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/meshulam-levinstein": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/meta-platforms": [
+  "Discrimination",
+  "illegal Israeli settlements"
+ ],
+ "https://investigate.afsc.org/company/microsoft": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/migdal-insurance-finl": [
+  "Settlement Industry",
+  "illegal settlement enterprise"
+ ],
+ "https://investigate.afsc.org/company/minerals-technologies": [
+  "Exploitation of Natural Resources",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/mitsubishi": [],
+ "https://investigate.afsc.org/company/mivne-real-estate-kd": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/mizrahi-tefahot-bank": [
+  "Discrimination",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/mordechai-aviv-taasiot": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/motorola-solns": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/nammo": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/national-airlines": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/natuzzi": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/nextcom": [
+  "Exploitation of Natural Resources"
+ ],
+ "https://investigate.afsc.org/company/nvidia": [
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/one-software-technologies": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/orad": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine",
+  "separation wall"
+ ],
+ "https://investigate.afsc.org/company/orbia": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/oron-group": [
+  "Exploitation of Natural Resources",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/osi-systems": [
+  "Wall and Checkpoints in Palestine"
+ ],
+ "https://investigate.afsc.org/company/ossa": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/overseas-shipholding-group": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/partner-communications-co": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/paypal-holdings": [
+  "Discrimination"
+ ],
+ "https://investigate.afsc.org/company/perrigo": [],
+ "https://investigate.afsc.org/company/phoenix-financial": [
+  "Settlement Industry",
+  "illegal settlement enterprise",
+  "exploitation of natural resources"
+ ],
+ "https://investigate.afsc.org/company/plasan": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/polaris": [
+  "Military Contractors/Suppliers/Logistics",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/qbe": [],
+ "https://investigate.afsc.org/company/rafael": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/rami-levi-chain-stores": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/ratio-energies": [
+  "Exploitation of Natural Resources"
+ ],
+ "https://investigate.afsc.org/company/remax-hldgs": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/repkon": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/reveal-technology": [
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/roche-bobois": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/roots-sustainable": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/rotshtein-realestate": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/saildrone": [
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/salomon-angel": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/shapir-eng-industry": [
+  "Exploitation of Natural Resources",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/shell": [],
+ "https://investigate.afsc.org/company/shield-ai": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/shikun-binui": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine"
+ ],
+ "https://investigate.afsc.org/company/shufersal": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/shunfeng-intl-clean": [
+  "Exploitation of Natural Resources",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/siemens": [
+  "Military Contractors/Suppliers/Logistics",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/sigmatech": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/sk-group": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/skydio": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/sma-solar-tech": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/smartshooter": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/socar": [],
+ "https://investigate.afsc.org/company/solaredge-technologies": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/solvay": [
+  "Exploitation of Natural Resources",
+  "Settlement Industry",
+  "illegal Israeli settlements",
+  "Exploiting natural resources",
+  "is forbidden"
+ ],
+ "https://investigate.afsc.org/company/sony-group": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine"
+ ],
+ "https://investigate.afsc.org/company/spearuav": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/tamar-petroleum": [
+  "Exploitation of Natural Resources"
+ ],
+ "https://investigate.afsc.org/company/taro-pharmaceutical-indus": [],
+ "https://investigate.afsc.org/company/tata-motors": [
+  "Weapons and Military Equipment",
+  "illegal Israeli settlements"
+ ],
+ "https://investigate.afsc.org/company/tera-light": [
+  "Exploitation of Natural Resources",
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/terex": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine",
+  "Weapons and Military Equipment",
+  "illegal Israeli settlement",
+  "separation wall"
+ ],
+ "https://investigate.afsc.org/company/teva-pharmaceutical-indus": [],
+ "https://investigate.afsc.org/company/themis-gren": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/tigbur": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine",
+  "illegal Israeli settlements"
+ ],
+ "https://investigate.afsc.org/company/tkh": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine",
+  "illegal Israeli settlements"
+ ],
+ "https://investigate.afsc.org/company/totalenergies": [],
+ "https://investigate.afsc.org/company/toyota": [
+  "Gaza Genocide",
+  "Settlement Industry",
+  "Weapons and Military Equipment",
+  "illegal settlements"
+ ],
+ "https://investigate.afsc.org/company/traton": [
+  "Settlement Industry",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/tripadvisor": [
+  "Settlement Industry",
+  "illegal Israeli settlements",
+  "in violation of international law"
+ ],
+ "https://investigate.afsc.org/company/villar-international": [
+  "Settlement Industry",
+  "illegal Israeli settlements"
+ ],
+ "https://investigate.afsc.org/company/vinci": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/volkswagen": [
+  "Settlement Industry",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/volvo": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine",
+  "Weapons and Military Equipment",
+  "illegal Israeli settlements",
+  "military checkpoints",
+  "separation wall"
+ ],
+ "https://investigate.afsc.org/company/western-global-airlines": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/wsp-global": [
+  "Settlement Industry",
+  "illegal Israeli settlements"
+ ],
+ "https://investigate.afsc.org/company/wyndham-hotels-resorts": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/xtend": [
+  "Gaza Genocide",
+  "Weapons and Military Equipment"
+ ],
+ "https://investigate.afsc.org/company/yaacobi-brothers-group": [
+  "Settlement Industry"
+ ],
+ "https://investigate.afsc.org/company/zim": [
+  "Military Contractors/Suppliers/Logistics"
+ ],
+ "https://investigate.afsc.org/company/zurich": []
+}
