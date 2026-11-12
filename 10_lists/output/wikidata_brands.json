@@ -557,5 +557,66 @@
    "tevausa.com",
    "tevacanada.com"
   ]
+ },
+ "SodaStream": {
+  "brands": [],
+  "domains": []
+ },
+ "Coca Cola": {
+  "brands": [
+   "Coca-Cola Beverages Africa",
+   "Fuze Beverage",
+   "Energy Brands",
+   "Coca-Cola Nederland",
+   "Coca-Cola İçecek",
+   "Coca-Cola Amatil",
+   "Costa Coffee",
+   "Blue Sky Beverage Company",
+   "Coca-Cola Andina",
+   "Coca-Cola Bottlers Japan",
+   "Coca-Cola HBC Belarus",
+   "FV Japan",
+   "Coca-Cola Norge AS",
+   "Equatorial Coca-Cola Bottling Company",
+   "Coca-Cola HBC Bulgaria",
+   "Chi Limited",
+   "Innocent Drinks",
+   "Minute Maid",
+   "Coca-Cola HBC",
+   "Coca-Cola Bottlers Japan Holdings",
+   "Coca-Cola Enterprises Norge",
+   "Coca-Cola Europacific Partners",
+   "Coca-Cola Consolidated, Inc.",
+   "Coca-Cola Europacific Aboitiz Philippines"
+  ],
+  "domains": [
+   "ccbagroup.com",
+   "fuzebev.com",
+   "energybrands.com",
+   "coca-cola.com",
+   "cci.com.tr",
+   "ccamatil.com",
+   "costa.co.uk",
+   "drinkbluesky.com",
+   "kyusai.co.jp",
+   "koandina.com",
+   "ccbji.co.jp",
+   "by.coca-colahellenic.com",
+   "fvj.co.jp",
+   "coca-cola.no",
+   "eccbc.com",
+   "bg.coca-colahellenic.com",
+   "houseofchi.com",
+   "chivitahollandia.com",
+   "chivitajuices.com",
+   "hollandiadairy.ng",
+   "innocentdrinks.co.uk",
+   "minutemaid.com",
+   "coca-colahellenic.com",
+   "ccbj-holdings.com",
+   "ccen.no",
+   "cocacolaep.com",
+   "cokeconsolidated.com"
+  ]
  }
 }
