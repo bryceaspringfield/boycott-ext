@@ -5,8 +5,8 @@ parent organization (P749), directly or through other subsidiaries (a minority s
     python3 -I 10_lists/code/enrich_brands.py     writes 10_lists/output/wikidata_brands.json
 
 The company is found by name search and the choice is printed; TARGETS pins the item where the search picks wrongly. build.py adds
-these names and domains to the entry (00_common/input/brands.json keeps its own, which are listed first). Wikidata allows about
-1 request a second, and a 429 waits 65 s.
+these names and domains to the entry (00_common/input/brands.json keeps its own, which are listed first). Every request goes through
+the rate-limit broker (wb_gate) at 1 a second an address, and a 429 waits 65 s.
 """
 import json
 import os
@@ -17,9 +17,13 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+sys.path.insert(0, os.path.expanduser('~/.claude/skills/efficiency'))
+import wb_gate  # noqa: E402  every request waits for the rate-limit broker's grant
+
+MAX_DEPTH, MAX_ITEMS = 8, 3000  # ownership levels walked, and items seen, before a walk stops
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, '10_lists', 'output', 'wikidata_brands.json')
-UA = 'boycott-ext/0.1 (list refresh; private research)'
+UA = 'boycott-ext/0.1 (https://github.com/bryceaspringfield/boycott-ext; list refresh)'  # Wikimedia answers 429 to an agent naming no URL or contact
 # entry name in brands.json -> Wikidata item (or the search text)
 TARGETS = {
     'Microsoft': 'Q2283', 'Google and Amazon (US)': ['Q20800404', 'Q3884'], 'Intel': 'Q248', 'DELL': 'Q27500963',
@@ -39,7 +43,8 @@ EXCLUDE = {'Microsoft': ('travelocity', 'trivago', 'hotels.com', 'orbitz', 'vrbo
 def get(url):
     for i in range(6):
         try:
-            return json.load(urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/json'}), timeout=90))
+            return json.load(wb_gate.urlopen(urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/json'}),
+                                             timeout=90, gap=1.0, inflight=1))
         except urllib.error.HTTPError as e:
             if e.code not in (429, 503, 504):
                 raise
@@ -59,12 +64,25 @@ def qid(text):
 
 
 def owned(root):
-    rows = []
-    for pattern in ('?x wdt:P749+ wd:%s' % root, 'wd:%s wdt:P355+ ?x' % root):  # two light queries in place of one UNION, which timed out
-        q = ('SELECT DISTINCT ?x ?xLabel ?site WHERE { %s . ?x wdt:P856 ?site . FILTER NOT EXISTS { ?x wdt:P576 [] } '
-             'SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } } LIMIT 600' % pattern)
-        rows += get('https://query.wikidata.org/sparql?format=json&query=' + urllib.parse.quote(q))['results']['bindings']
-        time.sleep(2)
+    """Walk the ownership tree a level each query, since a transitive path (P355+, P749+) timed out at Wikidata for large companies."""
+    rows, seen, frontier = [], {root}, [root]
+    for _ in range(MAX_DEPTH):
+        nxt = []
+        for i in range(0, len(frontier), 150):
+            values = ' '.join('wd:' + q for q in frontier[i:i + 150])
+            q = ('SELECT DISTINCT ?x ?xLabel ?site ?ended WHERE { VALUES ?p { %s } { ?p wdt:P355 ?x } UNION { ?x wdt:P749 ?p } '
+                 'OPTIONAL { ?x wdt:P856 ?site } OPTIONAL { ?x wdt:P576 ?ended } '
+                 'SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }' % values)
+            for b in get('https://query.wikidata.org/sparql?format=json&query=' + urllib.parse.quote(q))['results']['bindings']:
+                x = b['x']['value'].rsplit('/', 1)[-1]
+                if x not in seen:
+                    seen.add(x)
+                    nxt.append(x)
+                if 'site' in b and 'ended' not in b:
+                    rows.append(b)
+        if not nxt or len(seen) > MAX_ITEMS:
+            break
+        frontier = nxt
     return rows
 
 

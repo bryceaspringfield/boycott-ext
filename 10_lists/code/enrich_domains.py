@@ -19,7 +19,7 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DATA = os.path.join(ROOT, '10_lists', 'output')
 CACHE = os.path.join(DATA, 'company_domains.json')
-UA = 'boycott-ext/0.1 (list refresh; private research)'
+UA = 'boycott-ext/0.1 (https://github.com/bryceaspringfield/boycott-ext; list refresh)'  # Wikimedia answers 429 to an agent naming no URL or contact
 BUSINESS = re.compile(r'compan|corporat|manufactur|bank|group|firm|conglomerate|contractor|retail|provider|insur|holding|'
                       r'enterprise|producer|developer|operator|airline|shipping|investment|business|maker|supplier', re.I)
 SUFFIX = re.compile(r'\s*\b(inc|corp|co|ltd|plc|ag|sa|s\.a\.|spa|nv|se|asa|bm|lp|a/s|ab|oyj|sab de cv|holdings?|hldgs|'
