@@ -618,5 +618,144 @@
    "cocacolaep.com",
    "cokeconsolidated.com"
   ]
+ },
+ "Chevron (including Caltex and Texaco brands)": {
+  "brands": [
+   "Partnership Initiatives in the Niger Delta",
+   "Chevron Lubricants Lanka",
+   "Noble Energy",
+   "ExtraMile"
+  ],
+  "domains": [
+   "pindfoundation.org",
+   "chevron.lk",
+   "chevron.com",
+   "chevron.ca",
+   "nobleenergyinc.com",
+   "chevronextramile.com"
+  ]
+ },
+ "Reebok": {
+  "brands": [],
+  "domains": [
+   "jofa.se"
+  ]
+ },
+ "Disney+": {
+  "brands": [],
+  "domains": []
+ },
+ "McDonald’s": {
+  "brands": [
+   "McDonald's New Zealand",
+   "McDonald's Denmark",
+   "McCafé",
+   "McDonald's Japan",
+   "Arcos Dorados Holdings",
+   "McDonald's Australia",
+   "McDonald’s Malaysia",
+   "McDonald's France",
+   "McDonald's Philippines"
+  ],
+  "domains": [
+   "mcdonalds.com",
+   "mcdonalds.ca",
+   "mcdonalds.co.nz",
+   "mcdonalds.co.il",
+   "mcdonalds.co.jp",
+   "arcosdorados.com",
+   "mcdonalds.com.au",
+   "mcdonalds.com.my",
+   "mcdonalds.fr",
+   "mcdonalds.com.ph"
+  ]
+ },
+ "Burger King": {
+  "brands": [],
+  "domains": []
+ },
+ "Papa John’s": {
+  "brands": [],
+  "domains": []
+ },
+ "Pizza Hut": {
+  "brands": [
+   "Pizza Hut UK"
+  ],
+  "domains": [
+   "pizzahut.co.uk"
+  ]
+ },
+ "Domino's Pizza": {
+  "brands": [
+   "Domino's Pizza Group plc",
+   "Domino's Pizza Deutschland"
+  ],
+  "domains": [
+   "dominos.co.il",
+   "dominos.co.uk",
+   "dominos.de"
+  ]
+ },
+ "WIX": {
+  "brands": [],
+  "domains": []
+ },
+ "Booking/Airbnb/Expedia": {
+  "brands": [
+   "Rentalcars.com",
+   "HotelsCombined",
+   "booking.com",
+   "OpenTable",
+   "priceline.com",
+   "kayak.com",
+   "DailyBooth",
+   "Findatour.co",
+   "Ebookers.com",
+   "expedia.com",
+   "Travelocity",
+   "Trivago",
+   "Hotels.com",
+   "Orbitz",
+   "HomeAway",
+   "Hotwire.com",
+   "CheapTickets",
+   "Expedia Cruises",
+   "Abritel",
+   "wotif.com",
+   "FeWo-direkt.de"
+  ],
+  "domains": [
+   "rentalcars.com",
+   "hotelscombined.com",
+   "agoda.com",
+   "booking.com",
+   "opentable.com",
+   "priceline.com",
+   "kayak.co.uk",
+   "kayak.com",
+   "kayak.com.ar",
+   "dailybooth.com",
+   "findatour.co",
+   "ebookers.com",
+   "expedia.com",
+   "travelocity.com",
+   "trivago.com",
+   "hotels.com",
+   "orbitz.com",
+   "vrbo.com",
+   "homeaway.it",
+   "hotwire.com",
+   "cheaptickets.com",
+   "stayz.com.au",
+   "expediacruises.com",
+   "abritel.fr",
+   "wotif.com",
+   "fewo-direkt.de"
+  ]
+ },
+ "RE/MAX": {
+  "brands": [],
+  "domains": []
  }
 }
