@@ -898,5 +898,13 @@
  "https://investigate.afsc.org/company/zim": [
   "Military Contractors/Suppliers/Logistics"
  ],
- "https://investigate.afsc.org/company/zurich": []
+ "https://investigate.afsc.org/company/zurich": [],
+ "https://investigate.afsc.org/company/hikvision": [
+  "Settlement Industry",
+  "Wall and Checkpoints in Palestine"
+ ],
+ "https://investigate.afsc.org/company/valero": [
+  "Gaza Genocide",
+  "Military Contractors/Suppliers/Logistics"
+ ]
 }

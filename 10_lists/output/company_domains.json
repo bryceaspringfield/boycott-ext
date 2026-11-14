@@ -1702,6 +1702,20 @@
   "method": "wikidata ticker",
   "checked": "2026-11-08"
  },
+ "https://investigate.afsc.org/company/hikvision": {
+  "name": "Hangzhou Hik-Vision Digital Technology Co Ltd",
+  "tickers": [
+   [
+    "SHE",
+    "002415"
+   ]
+  ],
+  "domains": [],
+  "method": "none",
+  "wikidata": null,
+  "wikidata_description": "",
+  "checked": "2026-11-14"
+ },
  "https://investigate.afsc.org/company/hilan": {
   "name": "Hilan Ltd",
   "tickers": [
@@ -3515,6 +3529,20 @@
   ],
   "method": "wikidata ticker",
   "checked": "2026-11-08"
+ },
+ "https://investigate.afsc.org/company/valero": {
+  "name": "Valero Energy Corp",
+  "tickers": [
+   [
+    "NYSE",
+    "VLO"
+   ]
+  ],
+  "domains": [
+   "valero.com"
+  ],
+  "method": "wikidata ticker",
+  "checked": "2026-11-14"
  },
  "https://investigate.afsc.org/company/valero-energy": {
   "name": "Valero Energy Corp",
