@@ -28,7 +28,7 @@
   add('div', it.name).className = 'name';
   if (BX.ownedNote(c)) add('div', BX.ownedNote(c));
   for (const k of ['location', 'category', 'reason', 'note']) if (it[k]) add('div', it[k]);
-  if (it.description) add('div', it.description.slice(0, 280) + (it.description.length > 280 ? '…' : '')).className = 'desc';
+  if (it.description) add('div', it.description).className = 'desc';  // the source's full text, never cut
   if (it.source_url) { const a = add('a', 'Source' + (it.source_date ? ', ' + it.source_date : '')); a.href = it.source_url; a.target = '_blank'; }
   if ((it.alternatives || []).length) {
     add('div', 'Alternatives:').className = 'lvl';

@@ -1,4 +1,4 @@
-body { width: 320px; font: 13px/1.4 system-ui, sans-serif; margin: 10px; }
+body { width: 380px; font: 13px/1.4 system-ui, sans-serif; margin: 10px; }
 h1 { font-size: 15px; margin: 0 0 8px; }
 #status { padding: 8px; border-radius: 6px; margin-bottom: 8px; }
 #status.target { background: #fde8eb; } #status.warn { background: #fff0e0; } #status.support { background: #e6f4ea; } #status.none { background: #f2f2f2; }
